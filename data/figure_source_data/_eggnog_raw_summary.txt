@@ -1,0 +1,34 @@
+# reconstructed for v5.1 from preserved v5 S3 SVG (upstream _eggnog_raw_summary deleted)
+# COG counts are exact rendered integers; scheme with_* counts are RECOVERED from
+# the displayed integer percentages of total_annotated (reproduce the same integer %).
+COG	S	141672
+COG	E	62665
+COG	G	60204
+COG	M	58945
+COG	L	54428
+COG	C	54343
+COG	P	50117
+COG	K	49959
+COG	J	38964
+COG	T	33545
+COG	H	30478
+COG	I	28844
+COG	U	23040
+COG	O	21708
+COG	Q	21251
+COG	F	20436
+COG	V	14467
+COG	N	13356
+COG	D	10328
+COG	W	438
+COG	Z	368
+COG	A	213
+COG	B	200
+COG	Y	5
+total_annotated	773034
+with_COG	726652
+with_KEGG_ko	510202
+with_KEGG_module	208719
+with_GO	224180
+with_EC	270562
+with_CAZy_field	23191

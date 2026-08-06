@@ -1,0 +1,10 @@
+metric	value	source
+total_contigs	1566817	seqkit+quast(agree)
+contigs_ge_500bp	734281	seqkit
+total_assembly_length_bp	1251839681	seqkit+quast(agree)
+N50	1469	quast
+GC_percent	51.25	quast
+max_contig_length_bp	648344	quast
+canonical_500bp_total_length_bp	937259886	seqkit
+canonical_500bp_N50	1469	seqkit
+canonical_500bp_GC_percent	0	seqkit

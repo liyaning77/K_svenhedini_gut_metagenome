@@ -1,0 +1,15 @@
+genus	new_est_reads	pct_of_genus_classified
+Pseudomonas	2818526	12.482
+Lelliottia	1908333	8.451
+Enterobacter	1749771	7.749
+Citrobacter	1695815	7.51
+Streptomyces	792023	3.507
+Mycolicibacterium	787790	3.489
+Nocardioides	450148	1.993
+Leclercia	439097	1.945
+Microbacterium	409167	1.812
+Mycobacterium	333163	1.475
+Klebsiella	314936	1.395
+Bacteroides	298641	1.323
+Others	10583724	46.87
+# genus_denominator	22581134

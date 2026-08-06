@@ -1,0 +1,18 @@
+figure	quantity	denominator	analytical_unit	source_path	source_md5	assertion	assertion_status
+Fig1A	read pairs per processing stage	64,617,942 vendor input	read pair	manifest/final_metrics.tsv	ede820976a33ec45	stages 64.6M>62.2M>60.5M read from *_pairs keys	PASS
+Fig2A	Kraken2 classification coverage	60,518,373	read pair (--paired)	figures_v3.../data/fig2a_kraken2_coverage.tsv	75b40f7eabfe337b	classified 22,602,302 + unclassified 37,916,071 == 60,518,373	PASS
+Fig2B (main)	bacterial/archaeal phylum composition	22,147,539	Bracken-est read pair	figures_v3.../data/fig2b_bracken_phylum_bac_arch_main.tsv	dd282a568a8ba986	all-domain 22,601,788 - 12 viral/euk phyla (454,249) == 22,147,539; shares sum 100%	PASS
+Fig2B (supp S2B)	all-domain phylum composition	22,601,788	Bracken-est read pair	figures_v3.../data/fig2b_bracken_phylum_all_domain_supp.tsv	f4cafce3d3b21039	sum(new_est_reads) == 22,601,788	PASS
+Fig2C	genus composition	22,581,134	Bracken-est read pair	figures_v3.../data/fig2c_bracken_genus_top_others.tsv	570f268ac9c0492b	top12 + Others == 22,581,134 (Others 46.9%)	PASS
+Fig3 (all panels)	gene fraction per KEGG pathway	988,084	non-redundant gene	figures_v3.../data/fig3_ecological_modules_audit.tsv	92dade5a6d00f87d	eggNOG annotated 773,034 asserted; % computed over 988,084 nr catalogue	PASS
+Fig4A	gene-to-class assignments	n/a (counts, not fractions)	assignment record	figure_audit/cazyme_multiclass_summary.tsv	dfc3ed085e9bf336	GH+GT+CBM+CE+PL+AA == 17,859; 15,593 unique genes shown separately	PASS
+Fig4B	gene-to-family assignments	n/a (counts, not fractions)	assignment record	figures_v3.../data/cazyme_family_multiplicity_summary.tsv	b2c93e24c7726000	19,112 == 17,859 class + 1,253 intra-class extra; 1,128 genes multi-family-in-class	PASS
+Fig4C	genes per substrate module	n/a (provisional)	gene (non-exclusive)	figures_v3.../data/cazy_family_substrate_map.v3.tsv	f22c160a9b4026d1	high-confidence plant/fungal families only; PROVISIONAL	PROVISIONAL
+Fig5 Panel A	read-based abundance (bac/arch)	22,147,539	Bracken-est read pair	figures_v3.../data/fig5_combined_abundance_function.tsv	20e4dddd37f5bd10	bac/arch denom == main Fig2B 22,147,539; Bacteroidota 5.185%; viral/unresolved = NA	PASS
+Fig5 heatmap	CAZyme-class assignment matrix	17,859 (column-normalized per class)	assignment record	figure_audit/taxon_cazyme_absolute_counts.tsv	66c7ab457d8265c1	column totals sum to 17,859; NO abundance x count multiplication	PASS
+Fig6A	CGC signature-component partition	1,371	CGC	figure_audit/cgc_exact_combination_counts.tsv	62a40eb96a03c913	1194+121+33+23 == 1,371; STS absent	PASS
+Fig6B	CGC size / edge status	1,371	CGC	figures/data/cgc_per_cgc_gene_counts.tsv	0dd374d75b6c3cf3	internal 491 + contig-edge-associated 880 == 1,371	PASS
+Fig6C-E	representative internal CGCs	491 internal (candidate pool)	CGC	figures_v3.../data/cgc_internal_candidate_table.tsv	35f7913d1b5faa5a	3 reps well-contained (both margins >=2kb); substrate PROVISIONAL	PROVISIONAL
+Fig7A	production bin quality landscape	86	bin	manifest/mag_qc_summary.tsv	242e0faa3bf49246	86 production bins; 3 MAGs comp>=50 & cont<10	PASS
+Fig7B	production-MAG carbohydrate-active features	3	MAG	figures/data/prod_mag_functional_summary.tsv	43e853bc8935dc45	bin.15/2/23 CAZyme 30/53/95, CGC 13/20/29	PASS
+Fig7C	post hoc MAGs (separate)	2	MAG	figures/data/posthoc_mag_7C_restricted.tsv	4893b6b9bdd30b83	2 post hoc MAGs; NOT merged with production 3	PASS

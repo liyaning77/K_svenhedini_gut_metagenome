@@ -1,0 +1,14 @@
+phylum	bracken_new_est_reads	bracken_pct_of_bac_arch	GH	GT	CBM	CE	PL	AA	cazyme_row_total
+Bacteroidota	1148336	5.185	3559	824	707	257	172	0	5519
+Pseudomonadota	14427538	65.143	2511	1955	664	190	135	63	5518
+Actinomycetota	5148361	23.246	1442	968	530	213	52	14	3219
+unresolved	NA	NA	445	408	68	58	37	1	1017
+Bacillota	509794	2.302	543	185	132	37	30	0	927
+Verrucomicrobiota	209207	0.945	532	134	84	64	51	0	865
+Planctomycetota	256265	1.157	137	26	47	16	13	1	240
+Thermodesulfobacteriota	117198	0.529	49	116	15	3	0	0	183
+Uroviricota	NA	NA	42	4	1	0	0	0	47
+Elusimicrobiota	4232	0.019	17	22	4	0	0	0	43
+# bracken_bac_arch_denominator	22147539
+# cazyme_assignment_matrix_total	17859
+# note	read-based abundance (bac/arch denom) and gene-assignment counts use DIFFERENT units/denominators; juxtaposition is descriptive only; no enrichment/fold-change

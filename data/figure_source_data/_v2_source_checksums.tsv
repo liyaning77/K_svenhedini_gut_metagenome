@@ -1,0 +1,7 @@
+source_tag	source_path	md5
+step12_overview	/ifs1/User/liyaning/kuanfulong1/production/step12/out/overview.txt	7e5d76652a4d83e2e109bb49b221e4b9
+classifier_denominator_audit	/ifs1/User/liyaning/kuanfulong1/figure_audit/classifier_denominator_audit.tsv	2cdb50a303fd0c93c5d6956a4e294697
+bracken_phylum_plot	/ifs1/User/liyaning/kuanfulong1/figures/data/bracken_phylum_plot.tsv	4be2d6ee22fed6a37e0479bf38b0ba98
+bracken_genus_plot	/ifs1/User/liyaning/kuanfulong1/figure_audit/bracken_genus_plot.tsv	d98e85458dc40c2635e8517b184cd081
+eggnog_annotations	/ifs1/User/liyaning/kuanfulong1/production/step14/eggnog.emapper.annotations	1e3ee2e7ca2979666b13fdedc1796ed0
+taxon_cazyme_absolute_counts	/ifs1/User/liyaning/kuanfulong1/figure_audit/taxon_cazyme_absolute_counts.tsv	66c7ab457d8265c136f8314ae55128cb

@@ -1,0 +1,16 @@
+category	contigs	disposition	disposition_rule	primary_classifier_source
+Human	1637	REMOVED	removed (targeted DB, taxid lineage 9606)	targeted
+PhiX	0	REMOVED	removed (targeted DB, taxid lineage 2886930)	targeted
+Metazoa	764	REMOVED	removed incl. Arthropoda (targeted DB, lineage 33208); top-10 longest spot-checked	targeted
+Fungi	23693	EXCLUDED	excluded from core, exported to removed_or_flagged (targeted DB, lineage 4751)	targeted
+Plantae	80217	EXCLUDED	excluded from core, exported to removed_or_flagged (targeted DB, lineage 33090)	targeted
+Protozoa	0	RETAINED	retained in assembly, excluded from bacterial summary stats	targeted
+Bacteria_Archaea	363775	RETAINED	retained (targeted-unclassified -> k2_standard fallback; lineage 2/2157)	k2_standard fallback (targeted has no bacteria/archaea)
+Viruses	1581	RETAINED	retained for QC only, excluded from bacterial summary stats (lineage 10239)	k2_standard fallback
+Unclassified	262614	RETAINED	retained by default (no positive call from either DB)	neither DB (unclassified in both)
+RETAINED_total	627970	RETAINED	sole input to all downstream primary analyses (canonical_contigs_final.fa)	-
+REMOVED_EXCLUDED_total	106311	REMOVED/EXCLUDED	written to removed_or_flagged_eukaryotic_contigs.{fa,tsv}	-
+#merged_call_source_split				
+source=targeted	127275	-	per-contig winning classifier over all 734,281 input contigs (merged_calls.tsv)	targeted
+source=k2_standard	367093	-	per-contig winning classifier over all 734,281 input contigs (merged_calls.tsv)	k2_standard
+source=unclassified	239913	-	per-contig winning classifier over all 734,281 input contigs (merged_calls.tsv)	unclassified

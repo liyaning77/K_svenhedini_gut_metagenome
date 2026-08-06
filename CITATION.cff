@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the manuscript and this archive."
+title: "Kronopolites svenhedini gut metagenome — reproducibility repository"
+abstract: >-
+  Code, curated provenance tables, figure source data, final figures and Online
+  Resources for the shotgun gut-content metagenomic analysis of the leaf-chafer
+  beetle Kronopolites svenhedini (one pooled library from ten non-fasted adults).
+type: software
+authors:
+  - family-names: "PENDING"
+    given-names: "PENDING"
+    affiliation: "PENDING"
+    # Corresponding-author details to be completed before public release.
+keywords:
+  - metagenomics
+  - Kronopolites svenhedini
+  - gut microbiome
+  - CAZyme
+  - carbohydrate-gene cluster
+  - metagenome-assembled genome
+license: MIT
+version: "1.0.0"
+date-released: "2026-08-06"
+identifiers:
+  - type: other
+    value: "NCBI BioProject PRJNA1473557"
+    description: "BioProject accession"
+  - type: other
+    value: "NCBI BioSample SAMN60564656"
+    description: "BioSample accession"
+  - type: doi
+    value: "PENDING"
+    description: "Zenodo repository DOI (to be added on release)"

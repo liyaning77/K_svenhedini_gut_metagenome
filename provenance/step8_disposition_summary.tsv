@@ -1,0 +1,14 @@
+category	contigs	disposition
+Human	1637	REMOVED
+PhiX	0	REMOVED
+Metazoa	764	REMOVED
+Fungi	23693	EXCLUDED
+Plantae	80217	EXCLUDED
+Protozoa	0	RETAINED
+Bacteria_Archaea	363775	RETAINED
+Viruses	1581	RETAINED
+Unclassified	262614	RETAINED
+RETAINED_total_contigs	627970	-
+REMOVED_EXCLUDED_total_contigs	106311	-
+retained_length_bp	615092205	-
+metazoan_spotcheck_review_worthy	8	-

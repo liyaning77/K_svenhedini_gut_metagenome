@@ -1,0 +1,119 @@
+taxon	n_contigs	n_classified_orfs	pct_contigs	pct_classified_orfs
+Pseudomonadota	177397	275050	28.4239	41.6126
+Actinomycetota	106687	146542	17.0942	22.1705
+Bacteroidota	70327	97483	11.2683	14.7483
+Bacillota	33273	42913	5.3312	6.4923
+unresolved	188661	38062	30.2287	5.7584
+Verrucomicrobiota	13844	18339	2.2182	2.7745
+Thermodesulfobacteriota	10101	13114	1.6185	1.984
+Planctomycetota	8048	9134	1.2895	1.3819
+Uroviricota	2526	4800	0.4047	0.7262
+Elusimicrobiota	2008	2597	0.3217	0.3929
+Chloroflexota	1223	1384	0.196	0.2094
+Acidobacteriota	852	971	0.1365	0.1469
+Spirochaetota	843	960	0.1351	0.1452
+Synergistota	770	887	0.1234	0.1342
+Myxococcota	736	838	0.1179	0.1268
+Ignavibacteriota	629	702	0.1008	0.1062
+Fusobacteriota	535	652	0.0857	0.0986
+Deferribacterota	488	552	0.0782	0.0835
+Chlamydiota	465	543	0.0745	0.0822
+Candidatus Melainabacteria	441	537	0.0707	0.0812
+Euryarchaeota	412	502	0.066	0.0759
+Cyanobacteriota	393	453	0.063	0.0685
+Lentisphaerota	258	285	0.0413	0.0431
+Thermomicrobiota	240	264	0.0385	0.0399
+Nitrospirota	222	254	0.0356	0.0384
+Candidatus Saccharibacteria	224	250	0.0359	0.0378
+Chlorobiota	184	223	0.0295	0.0337
+Bdellovibrionota	171	207	0.0274	0.0313
+Campylobacterota	176	207	0.0282	0.0313
+Armatimonadota	165	180	0.0264	0.0272
+Mycoplasmatota	145	170	0.0232	0.0257
+Gemmatimonadota	145	168	0.0232	0.0254
+Candidatus Hydrogenedentes	111	133	0.0178	0.0201
+Fibrobacterota	109	133	0.0175	0.0201
+Nitrososphaerota	116	133	0.0186	0.0201
+Candidatus Thermoplasmatota	110	122	0.0176	0.0185
+Kiritimatiellota	83	94	0.0133	0.0142
+Deinococcota	80	93	0.0128	0.0141
+Candidatus Omnitrophota	75	79	0.012	0.012
+Thermotogota	56	66	0.009	0.01
+Candidatus Marinimicrobia	47	56	0.0075	0.0085
+Calditrichota	45	50	0.0072	0.0076
+Candidatus Cloacimonadota	43	49	0.0069	0.0074
+Balneolota	43	49	0.0069	0.0074
+Candidatus Bathyarchaeota	37	47	0.0059	0.0071
+Nitrospinota	32	35	0.0051	0.0053
+Rhodothermota	27	34	0.0043	0.0051
+Aquificota	30	34	0.0048	0.0051
+Candidatus Sumerlaeota	28	32	0.0045	0.0048
+Abditibacteriota	27	28	0.0043	0.0042
+Candidatus Eisenbacteria	27	28	0.0043	0.0042
+Candidatus Kapabacteria	23	28	0.0037	0.0042
+Atribacterota	20	26	0.0032	0.0039
+candidate division Zixibacteria	23	24	0.0037	0.0036
+Candidatus Riflebacteria	22	24	0.0035	0.0036
+Caldisericota	24	24	0.0038	0.0036
+Candidatus Delongbacteria	17	21	0.0027	0.0032
+Candidatus Dormibacteraeota	15	20	0.0024	0.003
+Candidatus Aminicenantes	18	18	0.0029	0.0027
+Candidatus Eremiobacterota	16	18	0.0026	0.0027
+Candidatus Margulisbacteria	12	16	0.0019	0.0024
+Candidatus Latescibacteria	14	15	0.0022	0.0023
+Candidatus Poribacteria	14	14	0.0022	0.0021
+Candidatus Gracilibacteria	11	13	0.0018	0.002
+candidate division WOR-3	11	13	0.0018	0.002
+Thermoproteota	11	13	0.0018	0.002
+candidate division NC10	10	11	0.0016	0.0017
+Candidatus Binatota	8	11	0.0013	0.0017
+Candidatus Fermentibacteria	10	10	0.0016	0.0015
+Candidatus Rokubacteria	7	9	0.0011	0.0014
+Chrysiogenota	6	9	0.001	0.0014
+Candidatus Krumholzibacteriota	5	7	0.0008	0.0011
+candidate division FCPU426	5	7	0.0008	0.0011
+Candidatus Lokiarchaeota	5	6	0.0008	0.0009
+Candidatus Blackallbacteria	6	6	0.001	0.0009
+Candidatus Absconditabacteria	5	6	0.0008	0.0009
+Candidatus Dadabacteria	5	6	0.0008	0.0009
+Candidatus Firestonebacteria	4	6	0.0006	0.0009
+Dictyoglomota	5	6	0.0008	0.0009
+Candidatus Thorarchaeota	4	4	0.0006	0.0006
+Candidatus Kryptonia	3	4	0.0005	0.0006
+Candidatus Coatesbacteria	4	4	0.0006	0.0006
+Candidatus Heimdallarchaeota	4	4	0.0006	0.0006
+Candidatus Moranbacteria	4	4	0.0006	0.0006
+Coprothermobacterota	2	4	0.0003	0.0006
+Candidatus Edwardsbacteria	2	3	0.0003	0.0005
+Candidatus Handelsmanbacteria	2	3	0.0003	0.0005
+Nucleocytoviricota	2	3	0.0003	0.0005
+Candidatus Desantisbacteria	2	2	0.0003	0.0003
+Candidatus Verstraetearchaeota	2	2	0.0003	0.0003
+Candidatus Abyssubacteria	2	2	0.0003	0.0003
+Candidatus Goldbacteria	2	2	0.0003	0.0003
+Candidatus Bipolaricaulota	2	2	0.0003	0.0003
+Candidatus Schekmanbacteria	2	2	0.0003	0.0003
+Candidatus Woesebacteria	2	2	0.0003	0.0003
+Cossaviricota	2	2	0.0003	0.0003
+Candidatus Micrarchaeota	2	2	0.0003	0.0003
+Candidatus Mcinerneyibacteriota	1	2	0.0002	0.0003
+Candidatus Nanohaloarchaeota	1	1	0.0002	0.0002
+Candidatus Peregrinibacteria	1	1	0.0002	0.0002
+Candidatus Aerophobetes	1	1	0.0002	0.0002
+Candidatus Daviesbacteria	1	1	0.0002	0.0002
+Candidatus Woesearchaeota	1	1	0.0002	0.0002
+Candidatus Nomurabacteria	1	1	0.0002	0.0002
+Candidatus Diapherotrites	1	1	0.0002	0.0002
+Candidatus Falkowbacteria	1	1	0.0002	0.0002
+Candidatus Raymondbacteria	1	1	0.0002	0.0002
+Preplasmiviricota	1	1	0.0002	0.0002
+Candidatus Altiarchaeota	1	1	0.0002	0.0002
+Candidatus Campbellbacteria	1	1	0.0002	0.0002
+Candidatus Glassbacteria	1	1	0.0002	0.0002
+Candidatus Kaiserbacteria	1	1	0.0002	0.0002
+Candidatus Uhrbacteria	1	1	0.0002	0.0002
+Candidatus Berkelbacteria	1	1	0.0002	0.0002
+Candidatus Hydrothermarchaeota	1	1	0.0002	0.0002
+Candidatus Levybacteria	1	1	0.0002	0.0002
+Hofneiviricota	1	1	0.0002	0.0002
+Candidatus Lindowbacteria	1	1	0.0002	0.0002

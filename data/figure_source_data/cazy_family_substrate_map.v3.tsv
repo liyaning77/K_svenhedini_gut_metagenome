@@ -1,0 +1,61 @@
+cazy_family	functional_category	substrate_module	evidence_source	evidence_strength	catalytic_or_binding_role	dietary_relevance	non_exclusive_membership	main_text_eligible	reviewer_note
+GH13	Starch/glycogen processing	Starch/glycogen (alpha-glucan)	CAZypedia;Lombard2014_NAR	high	catalytic	high	FALSE	TRUE	alpha-amylase clan; acts on dietary starch AND endogenous glycogen - relevance is alpha-glucan, not plant cell wall
+CBM48	Starch/glycogen processing	Starch/glycogen (alpha-glucan)	CAZypedia	high	binding	medium	TRUE	TRUE	appended module of GH13/glycogen enzymes; binding only, not standalone degradation evidence
+GT35	Starch/glycogen processing	Glycogen (intracellular)	CAZypedia	high	catalytic	low	FALSE	FALSE	glycogen phosphorylase - intracellular storage metabolism, NOT dietary degradation
+GH77	Starch/glycogen processing	Maltooligosaccharide (intracellular)	CAZypedia	high	catalytic	low	FALSE	FALSE	4-alpha-glucanotransferase (amylomaltase); intracellular alpha-glucan metabolism
+GH31	Starch/glycogen processing	alpha-glucoside / alpha-xyloside	CAZypedia	medium	catalytic	medium	TRUE	FALSE	broad alpha-glucosidase/alpha-xylosidase; provisional starch link only
+GH3	Plant/fungal substrate degradation-associated	Cellulose/hemicellulose oligomers	CAZypedia;Lombard2014_NAR	high	catalytic	high	TRUE	TRUE	beta-glucosidase/beta-xylosidase; exo-acting on cello/xylo-oligosaccharides
+GH43	Plant/fungal substrate degradation-associated	Arabinoxylan/arabinan (hemicellulose)	CAZypedia	high	catalytic	high	TRUE	TRUE	arabinofuranosidase/xylosidase; classic hemicellulose side-chain removal
+GH51	Plant/fungal substrate degradation-associated	Arabinoxylan (hemicellulose)	CAZypedia	high	catalytic	high	FALSE	TRUE	alpha-L-arabinofuranosidase
+GH127	Plant/fungal substrate degradation-associated	Arabinan/arabinoxylan (hemicellulose)	CAZypedia	high	catalytic	high	FALSE	TRUE	beta-L-arabinofuranosidase
+GH5	Plant/fungal substrate degradation-associated	Cellulose/mannan (broad)	CAZypedia;Lombard2014_NAR	high	catalytic	high	TRUE	TRUE	clan GH-A; endoglucanase/mannanase/beta-glucosidase - broad but plant-cell-wall centred
+GH8	Plant/fungal substrate degradation-associated	Cellulose/chitosan	CAZypedia	medium	catalytic	medium	TRUE	TRUE	endoglucanase/chitosanase
+GH9	Plant/fungal substrate degradation-associated	Cellulose	CAZypedia	high	catalytic	high	FALSE	TRUE	endo/exo-cellulase
+GH10	Plant/fungal substrate degradation-associated	Xylan (hemicellulose)	CAZypedia	high	catalytic	high	FALSE	TRUE	endo-1,4-beta-xylanase
+GH11	Plant/fungal substrate degradation-associated	Xylan (hemicellulose)	CAZypedia	high	catalytic	high	FALSE	TRUE	endo-1,4-beta-xylanase
+GH28	Plant/fungal substrate degradation-associated	Pectin (homogalacturonan)	CAZypedia	high	catalytic	high	FALSE	TRUE	polygalacturonase
+GH78	Plant/fungal substrate degradation-associated	Pectin (rhamnogalacturonan)	CAZypedia	high	catalytic	high	TRUE	TRUE	alpha-L-rhamnosidase
+GH105	Plant/fungal substrate degradation-associated	Pectin (unsaturated rhamnogalacturonan)	CAZypedia	high	catalytic	high	FALSE	TRUE	unsaturated rhamnogalacturonyl hydrolase
+GH106	Plant/fungal substrate degradation-associated	Pectin (rhamnogalacturonan)	CAZypedia	medium	catalytic	medium	TRUE	TRUE	alpha-L-rhamnosidase
+GH36	Plant/fungal substrate degradation-associated	Raffinose/galactoside (plant)	CAZypedia	high	catalytic	high	FALSE	TRUE	alpha-galactosidase; plant storage galactosides
+GH2	Plant/fungal substrate degradation-associated	beta-galactan/beta-mannan/glucuronide	CAZypedia	medium	catalytic	medium	TRUE	TRUE	beta-galactosidase/beta-mannosidase/beta-glucuronidase; broad, includes plant hemicellulose
+GH53	Plant/fungal substrate degradation-associated	Galactan (pectin side chain)	CAZypedia	high	catalytic	high	FALSE	TRUE	endo-beta-1,4-galactanase
+GH67	Plant/fungal substrate degradation-associated	Glucuronoxylan (hemicellulose)	CAZypedia	high	catalytic	high	FALSE	TRUE	alpha-glucuronidase
+GH115	Plant/fungal substrate degradation-associated	Glucuronoxylan (hemicellulose)	CAZypedia	medium	catalytic	medium	FALSE	TRUE	xylan alpha-1,2-glucuronidase
+GH18	Plant/fungal substrate degradation-associated	Chitin-related (fungal wall / other chitin / PG-related)	CAZypedia	medium	catalytic	medium	TRUE	FALSE	chitinase; chitin-related potential but also other chitin-containing or peptidoglycan-related substrates - NOT definitive fungal-cell-wall degradation alone
+GH95	Broad or multi-substrate activity	Fucosylated glycan (host/plant)	CAZypedia	medium	catalytic	low	TRUE	FALSE	alpha-1,2-fucosidase; substrate ambiguous, host-glycan overlap - not dietary evidence
+GH29	Broad or multi-substrate activity	Fucosylated glycan (host/mucin)	CAZypedia	medium	catalytic	low	TRUE	FALSE	alpha-L-fucosidase; host/mucin fucosides - EXCLUDED from dietary story
+GH92	Broad or multi-substrate activity	alpha-mannan (fungal/host)	CAZypedia	medium	catalytic	low	TRUE	FALSE	alpha-1,2-mannosidase; fungal AND host N-glycan mannan - ambiguous, not dietary-specific
+GH38	Broad or multi-substrate activity	alpha-mannoside (N-glycan)	CAZypedia	medium	catalytic	low	TRUE	FALSE	class II alpha-mannosidase; N-glycan processing
+GH1	Broad or multi-substrate activity	beta-glucoside/beta-galactoside	CAZypedia	medium	catalytic	medium	TRUE	FALSE	broad beta-glucosidase; substrate not resolvable to plant cell wall alone
+GH4	Broad or multi-substrate activity	alpha-glucoside/alpha-galactoside	CAZypedia	low	catalytic	low	TRUE	FALSE	broad metal-dependent glycosidase
+GH20	Broad or multi-substrate activity	beta-hexosaminide (chitooligo/host)	CAZypedia	medium	catalytic	low	TRUE	FALSE	beta-hexosaminidase; chitin oligomer AND host glycans
+GH23	Microbial cell-envelope and peptidoglycan turnover	Peptidoglycan	CAZypedia	high	catalytic	none	TRUE	FALSE	lysozyme/membrane-bound lytic transglycosylase - bacterial envelope, NOT diet
+GH24	Microbial cell-envelope and peptidoglycan turnover	Peptidoglycan	CAZypedia	high	catalytic	none	FALSE	FALSE	lysozyme (phage/bacterial) - envelope turnover
+CBM50	Microbial cell-envelope and peptidoglycan turnover	Peptidoglycan/chitin	CAZypedia	high	binding	none	TRUE	FALSE	LysM module; peptidoglycan/chitin binding
+CE4	Microbial cell-envelope and peptidoglycan turnover	Peptidoglycan/chitin/acetyl-xylan	CAZypedia	medium	catalytic	medium	TRUE	FALSE	polysaccharide/xylan deacetylase; mixed envelope + hemicellulose de-O-acetylation
+CE11	Microbial cell-envelope and peptidoglycan turnover	Lipid A (LPS)	CAZypedia	high	catalytic	none	FALSE	FALSE	LpxC UDP-3-O-acyl-GlcNAc deacetylase; LPS biosynthesis
+GT51	Microbial cell-envelope and peptidoglycan turnover	Peptidoglycan	CAZypedia	high	catalytic	none	FALSE	FALSE	murein/peptidoglycan glycosyltransferase - EXCLUDED as plant-degradation evidence
+GT9	Microbial cell-envelope and peptidoglycan turnover	LPS inner core (heptose)	CAZypedia	high	catalytic	none	FALSE	FALSE	LPS heptosyltransferase - EXCLUDED as plant-degradation evidence
+GT28	Microbial cell-envelope and peptidoglycan turnover	Membrane glycolipid/peptidoglycan	CAZypedia	high	catalytic	none	FALSE	FALSE	MurG / glycolipid synthase - envelope biosynthesis
+GT2	Glycan biosynthesis	Diverse (cellulose synthase/EPS/glycolipid)	CAZypedia;Lombard2014_NAR	high	catalytic	none	TRUE	FALSE	nucleotide-sugar transferase; biosynthetic - EXCLUDED as plant-litter degradation evidence
+GT4	Glycan biosynthesis	Diverse (sucrose/EPS/glycolipid)	CAZypedia;Lombard2014_NAR	high	catalytic	none	TRUE	FALSE	nucleotide-sugar transferase; biosynthetic - EXCLUDED as plant-litter degradation evidence
+GT1	Glycan biosynthesis	Secondary-metabolite/glucuronide	CAZypedia	medium	catalytic	none	TRUE	FALSE	UDP-glucuronosyl/glucosyl transferase; biosynthetic
+GT119	Broad or multi-substrate activity	Unresolved glycosyltransferase	CAZypedia	low	catalytic	none	TRUE	FALSE	poorly characterised GT family - EXCLUDED as dietary-substrate evidence
+CBM32	Broad or multi-substrate activity	Galactose/LacNAc/broad	CAZypedia	medium	binding	low	TRUE	FALSE	broad-specificity binding module
+CBM67	Plant/fungal substrate degradation-associated	L-rhamnose (pectin)	CAZypedia	medium	binding	medium	TRUE	FALSE	L-rhamnose binding; usually appended to GH78 - binding evidence only
+CBM13	Plant/fungal substrate degradation-associated	Xylan/mannose (plant)	CAZypedia	medium	binding	medium	TRUE	FALSE	ricin-B lectin fold; xylan/mannose binding - binding only
+CBM2	Plant/fungal substrate degradation-associated	Cellulose/xylan (plant)	CAZypedia	medium	binding	medium	TRUE	FALSE	crystalline cellulose/xylan BINDING module - binding potential only, not standalone catalytic degradation evidence
+CBM91	Broad or multi-substrate activity	Unresolved binding	CAZypedia	low	binding	none	TRUE	FALSE	poorly characterised CBM; specificity uncertain
+PL1	Plant/fungal substrate degradation-associated	Pectin (homogalacturonan)	CAZypedia	high	catalytic	high	FALSE	TRUE	pectate/pectin lyase
+PL9	Plant/fungal substrate degradation-associated	Pectin	CAZypedia	high	catalytic	high	FALSE	TRUE	pectate lyase
+PL10	Plant/fungal substrate degradation-associated	Pectin	CAZypedia	medium	catalytic	medium	FALSE	TRUE	pectate lyase
+PL11	Plant/fungal substrate degradation-associated	Rhamnogalacturonan (pectin)	CAZypedia	high	catalytic	high	FALSE	TRUE	rhamnogalacturonan lyase
+CE1	Plant/fungal substrate degradation-associated	Xylan/feruloylated hemicellulose	CAZypedia	high	catalytic	high	TRUE	TRUE	acetyl xylan esterase/feruloyl esterase
+CE7	Plant/fungal substrate degradation-associated	Acetylated xylan (hemicellulose)	CAZypedia	medium	catalytic	medium	FALSE	TRUE	acetyl xylan esterase
+CE12	Plant/fungal substrate degradation-associated	Pectin/xylan acetyl esters	CAZypedia	medium	catalytic	medium	TRUE	TRUE	pectin/rhamnogalacturonan acetylesterase
+CE15	Plant/fungal substrate degradation-associated	Lignin-carbohydrate complex (glucuronoyl)	CAZypedia	medium	catalytic	medium	FALSE	TRUE	4-O-methyl-glucuronoyl methylesterase; linked to lignin-carbohydrate complex processing - does NOT indicate complete lignin degradation
+CE16	Plant/fungal substrate degradation-associated	Acetylated oligosaccharide	CAZypedia	medium	catalytic	medium	TRUE	TRUE	acetylesterase
+AA10	Plant/fungal substrate degradation-associated	Chitin/cellulose (LPMO)	CAZypedia	high	catalytic	medium	TRUE	TRUE	lytic polysaccharide monooxygenase; oxidative cellulose/chitin cleavage
+GH0	Unclassified or unresolved	Unclassified within GH	dbCAN_label	none	unknown	none	FALSE	FALSE	dbCAN unclassified-within-class label - NOT an informative named family; supplementary only
+GT0	Unclassified or unresolved	Unclassified within GT	dbCAN_label	none	unknown	none	FALSE	FALSE	dbCAN unclassified-within-class label - NOT an informative named family; supplementary only

@@ -1,0 +1,46 @@
+ONLINE RESOURCE CAPTIONS
+Kronopolites svenhedini gut metagenome (kuanfulong1), SOP v19.1
+========================================================================
+
+Online Resource 1. Database manifest and contig-disposition provenance for contig-level screening.
+    3 sheets: database_manifest, contig_disposition, reproducibility_notes. Two-pass Path-B classifier; disposition reconciles to 734,281 contigs.
+
+Online Resource 2. Software versions, source logs and key command-line parameters.
+    Versions verified from binaries (Kraken2 2.1.3, Bracken 2.9, Kaiju 1.10.0, MetaBAT2 2.15, MaxBin2 2.2.7, SemiBin2 1.5.1, dbCAN3 3.0.6). Includes the dbCAN3 CGC-Finder row (command, dbCAN3 version, inputs, --cgc_dis=2 null-gene rule, --cgc_sig_genes=tp signature set, 2-kb internal/edge criterion). MaxBin2/SemiBin2 exploratory-only.
+
+Online Resource 3. Complementary read-pair- and ORF-based taxonomic classification coverage.
+    Kraken2 (read pairs) and Kaiju (ORFs) shown on separate axes/denominators, not a shared quantitative axis.
+
+Online Resource 4. All-domain read-based phylum composition.
+    All-domain Bracken phylum composition incl. viral/eukaryotic, original denominator.
+
+Online Resource 5. Global annotation overview and annotation-scheme coverage.
+    COG categories + annotation-scheme coverage (eggNOG-mapper 2.0.1); denom 773,034 annotated genes.
+
+Online Resource 6. Broad global-metabolism pathways not shown in the main figure.
+    Broad/global pathways relegated from the main ecological-function figure (denom 988,084 genes).
+
+Online Resource 7. Complete KEGG pathway statistics and pathway-selection rule.
+    All 399 KEGG pathways with gene counts and two denominators; selection rule documented (pre-defined descriptive grouping, not enrichment).
+
+Online Resource 8. CAZy family-to-substrate mapping.
+    60 families x 14 columns: class, substrate module, inclusion decision, operational high-confidence rule, evidence, ambiguity notes.
+
+Online Resource 9. Complete top-30 CAZy family ranking.
+    Top-30 CAZy families incl. GH0/GT0 (unclassified-within-class).
+
+Online Resource 10. All-domain read-based abundance of the phyla shown in the taxon-labelled CAZyme panel.
+    All-domain Bracken abundance for the phyla in the taxon-labelled CAZyme panel.
+
+Online Resource 11. Quality-gate metrics for the two bins from the exploratory multi-binner pass.
+    Internal quality-gate metrics for the 2 accepted post hoc (exploratory) MAGs; separate from the frozen 86-bin/3-MAG production set.
+
+Online Resource 12. Biosynthetic gene cluster candidate screening.
+    82 candidate regions (GECCO+antiSMASH). CAVEAT: GECCO emits hard-coded 'intact' status; 'intact' = candidate region, not a validated complete cluster (flagged on README sheet).
+
+Online Resource 13. Antimicrobial resistance marker catalogue.
+    100 AMR hits; AMRFinderPlus v4.2.7, DB 2026-03-24.1, protein-only search.
+
+========================================================================
+Note: old Supplementary Figure/Table S-numbers are intentionally NOT used in these
+captions. See old_to_new_online_resource_mapping.tsv for the cross-reference.

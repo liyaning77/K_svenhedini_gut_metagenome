@@ -1,0 +1,31 @@
+utc_timestamp	tool	check	result	detail
+2026-07-10T09:23:18Z	seqtk_pigz	real_subsample	PASS	2000 records round-tripped
+2026-07-10T09:23:18Z	seqkit	real_stats	PASS	107 seqs
+2026-07-10T09:23:18Z	seqkit	version	INFO	seqkit v2.9.0
+2026-07-10T09:23:20Z	bwa-mem2	real_alignment	PASS	4000 SAM records emitted
+2026-07-10T09:23:21Z	bwa-mem2	version	INFO	2.2.1
+2026-07-10T09:23:25Z	samtools	full_chain	PASS	all 7 artifacts produced; R1==R2 (1922 pairs)
+2026-07-10T09:23:25Z	samtools	version	INFO	samtools 1.21
+2026-07-10T09:26:47Z	kraken2	real_classification	PASS	126/500 reads classified against k2_standard (report non-empty)
+2026-07-10T09:26:47Z	kraken2	version	INFO	Kraken version 2.1.3
+2026-07-10T09:26:47Z	kraken2	db_path	INFO	/ifs1/Database/k2_standard_20240904
+2026-07-10T09:26:47Z	kraken2	db_opts_md5	INFO	2cf50f4dacf5d3436297c32d3a8796cc
+2026-07-10T09:26:50Z	megahit	real_assembly	PASS	final.contigs.fa written, 2 contigs
+2026-07-10T09:26:51Z	megahit	version	INFO	MEGAHIT v1.2.9
+2026-07-10T09:26:55Z	quast	real_report	PASS	report.tsv non-empty (23 rows); N50=13250
+2026-07-10T09:26:55Z	quast	version	INFO	QUAST v5.2.0
+2026-07-10T09:26:55Z	quast	invocation	INFO	env interpreter /share/Software/miniforge3/envs/quast/bin/python + env bin on PATH (bin/quast shebang resolves to base py3.13 lacking joblib)
+2026-07-10T09:26:55Z	CHECK7	verdict	PASS	all Steps 2-7 tools produced real output
+2026-07-16T05:13:40Z	run_dbcan	real_smoke	PASS	rc=0 artifact ok
+2026-07-18T10:32:13Z	hmmscan	real_smoke	PASS	rc=0 artifact ok
+2026-07-24T08:04:58Z	emapper	real_smoke	PASS	rc=0 artifact ok
+2026-07-24T08:04:59Z	amrfinder	real_smoke	PASS	rc=0 artifact ok
+2026-07-25T05:33:04Z	checkm2	real_smoke	PASS	rc=0 artifact ok
+2026-07-25T05:41:40Z	barrnap	real_smoke	PASS	rc=0 artifact ok
+2026-07-25T05:41:40Z	trnascan	real_smoke	PASS	rc=0 artifact ok
+2026-07-25T05:47:58Z	gtdbtk	real_smoke	FAIL	rc=1
+2026-07-26T07:39:07Z	gtdbtk	real_smoke	PASS	rc=0 artifact ok
+2026-07-26T10:52:43Z	antismash	real_smoke	PASS	rc=0 artifact ok
+2026-07-26T10:52:44Z	gecco	real_smoke	PASS	rc=0 artifact ok
+2026-07-26T13:27:26Z	bracken	real_smoke	PASS	rc=0 artifact ok
+2026-07-26T13:54:47Z	kaiju	real_smoke	PASS	rc=0 artifact ok

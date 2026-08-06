@@ -1,0 +1,5 @@
+MAG	completeness	contamination	genome_size_bp	N50	n_contigs	cazyme_genes	CGC_count
+bin.15	59.03	2.76	1616919	5904	341	30	13
+bin.2	53.21	8.97	3695904	7212	692	53	20
+bin.23	50.99	0.75	3331998	5697	706	95	29
+# reconstructed for v5.1; size/N50/contigs computed from production/step22/gtdbtk_in/<bin>.fa

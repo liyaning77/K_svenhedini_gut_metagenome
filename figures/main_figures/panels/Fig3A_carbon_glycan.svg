@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="345.584873pt" height="160.891187pt" viewBox="0 0 345.584873 160.891187" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-03T16:39:43.751274</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 160.891187 
+L 345.584873 160.891187 
+L 345.584873 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 147.905188 135.780562 
+L 343.424873 135.780562 
+L 343.424873 13.812562 
+L 147.905188 13.812562 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc97141cf62" d="M 0 0 
+L 0 2.4 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc97141cf62" x="147.905188" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="147.905188" y="146.753375" transform="rotate(-0 147.905188 146.753375)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc97141cf62" x="173.69832" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="173.69832" y="146.753375" transform="rotate(-0 173.69832 146.753375)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc97141cf62" x="199.491453" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="199.491453" y="146.753375" transform="rotate(-0 199.491453 146.753375)">4000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc97141cf62" x="225.284586" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="225.284586" y="146.753375" transform="rotate(-0 225.284586 146.753375)">6000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mc97141cf62" x="251.077719" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="251.077719" y="146.753375" transform="rotate(-0 251.077719 146.753375)">8000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc97141cf62" x="276.870852" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="276.870852" y="146.753375" transform="rotate(-0 276.870852 146.753375)">10000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mc97141cf62" x="302.663985" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.663985" y="146.753375" transform="rotate(-0 302.663985 146.753375)">12000</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc97141cf62" x="328.457118" y="135.780562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="328.457118" y="146.753375" transform="rotate(-0 328.457118 146.753375)">14000</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="245.66503" y="157.278687" transform="rotate(-0 245.66503 157.278687)">genes (eggNOG KEGG_Pathway)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m01779f2dbb" d="M 0 0 
+L -2.4 0 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m01779f2dbb" x="147.905188" y="122.384545" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="142.005188" y="124.848483" transform="rotate(-0 142.005188 124.848483)">Other glycan degradation</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m01779f2dbb" x="147.905188" y="98.590554" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="142.005188" y="101.054491" transform="rotate(-0 142.005188 101.054491)">Pentose and glucuronate interconversions</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m01779f2dbb" x="147.905188" y="74.796562" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="142.005188" y="77.2605" transform="rotate(-0 142.005188 77.2605)">Galactose metabolism</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m01779f2dbb" x="147.905188" y="51.002571" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="142.005188" y="53.466509" transform="rotate(-0 142.005188 53.466509)">Starch and sucrose metabolism</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m01779f2dbb" x="147.905188" y="27.20858" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="142.005188" y="29.672517" transform="rotate(-0 142.005188 29.672517)">Amino sugar and nucleotide sugar metabolism</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 147.905188 135.780562 
+L 147.905188 13.812562 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 147.905188 135.780562 
+L 343.424873 135.780562 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 147.905188 130.236562 
+L 186.543301 130.236562 
+L 186.543301 114.532528 
+L 147.905188 114.532528 
+z
+" clip-path="url(#p78bf3fec53)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 147.905188 106.442571 
+L 213.097331 106.442571 
+L 213.097331 90.738537 
+L 147.905188 90.738537 
+z
+" clip-path="url(#p78bf3fec53)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 147.905188 82.64858 
+L 237.6266 82.64858 
+L 237.6266 66.944545 
+L 147.905188 66.944545 
+z
+" clip-path="url(#p78bf3fec53)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 147.905188 58.854588 
+L 286.955967 58.854588 
+L 286.955967 43.150554 
+L 147.905188 43.150554 
+z
+" clip-path="url(#p78bf3fec53)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 147.905188 35.060597 
+L 298.304945 35.060597 
+L 298.304945 19.356562 
+L 147.905188 19.356562 
+z
+" clip-path="url(#p78bf3fec53)" style="fill: #0072b2"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="188.799297" y="124.065405" transform="rotate(-0 188.799297 124.065405)">2,996 (0.3%)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="215.353327" y="100.271413" transform="rotate(-0 215.353327 100.271413)">5,055 (0.5%)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="239.882597" y="76.477422" transform="rotate(-0 239.882597 76.477422)">6,957 (0.7%)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="289.211963" y="52.68343" transform="rotate(-0 289.211963 52.68343)">10,782 (1.1%)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="300.560942" y="28.889439" transform="rotate(-0 300.560942 28.889439)">11,662 (1.2%)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="245.66503" y="7.812562" transform="rotate(-0 245.66503 7.812562)">Complex glycan use</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p78bf3fec53">
+   <rect x="147.905188" y="13.812562" width="195.519685" height="121.968"/>
+  </clipPath>
+ </defs>
+</svg>

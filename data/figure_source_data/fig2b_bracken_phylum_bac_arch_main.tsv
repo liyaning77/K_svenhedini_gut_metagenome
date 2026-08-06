@@ -1,0 +1,14 @@
+phylum	new_est_reads	pct_of_bac_arch
+Pseudomonadota	14427538	65.143
+Actinomycetota	5148361	23.246
+Bacteroidota	1148336	5.185
+Bacillota	509794	2.302
+Planctomycetota	256265	1.157
+Verrucomicrobiota	209207	0.945
+Thermodesulfobacteriota	117198	0.529
+Myxococcota	86834	0.392
+Euryarchaeota	50214	0.227
+Cyanobacteriota	34131	0.154
+Others	159661	0.721
+# filtered_bac_arch_denominator	22147539
+# excluded_phyla	Uroviricota;Chordata;Nucleocytoviricota;Peploviricota;Artverviricota;Negarnaviricota;Pisuviricota;Kitrinoviricota;Heterolobosea;Lenarviricota;Preplasmiviricota;Cossaviricota

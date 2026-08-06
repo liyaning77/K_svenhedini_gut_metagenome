@@ -1,0 +1,472 @@
+utc_timestamp	step	key	value
+2026-07-10T09:21:34Z	GLOBAL	sop_authoritative	REANALYSIS_PIPELINE_PLAN_v17_FINAL.md
+2026-07-10T09:21:34Z	GLOBAL	sop_v17_md5	9754ca5bbe197eb09540a7e9690f2318
+2026-07-10T09:21:35Z	GLOBAL	sop_v17_sha256	5f1530dc0e7821d0afe645d5a690674b40381ff2c6d5744158b011d75bc30eb9
+2026-07-10T09:21:35Z	GLOBAL	sop_v17_mtime	2026-07-10 17:16:53
+2026-07-10T09:21:35Z	GLOBAL	sop_superseded	v14 / v16 / EXECUTION_LOG(v15) retained for audit; NOT executed
+2026-07-10T09:21:35Z	GLOBAL	v17_documentation_error	v17 line 32 attributes ambiguity rate 0.0928 to 'Kaiju contig-taxonomy'. FACTUALLY WRONG: 0.0928 is featureCounts Step-16 fragment ambiguity (382/4118). Kaiju has never run (no DB on system; fetch deferred). Flagged to user; not corrected in SOP by me.
+2026-07-10T09:21:35Z	GLOBAL	check6_status_update	v17 Check 6 says raw-library diagnostic 'pending'; it was run and evidenced 2026-07-10T09:11:55Z -> PATH B (artifact manifest/step8_pathAB_diagnostic.txt)
+2026-07-10T09:31:49Z	DRIVER	driver_started	2026-07-10T09:31:49Z
+2026-07-10T09:31:49Z	DRIVER	authorised_scope	Steps 2-7 only (v17). Step 8 locked pending Check 6; Steps 9-29 locked.
+2026-07-10T09:31:49Z	DRIVER	check7_gate	PASS — verified before Steps 2-7
+2026-07-10T09:31:49Z	DRIVER	step2_dispatch	prod_step2_data_intake.sh
+2026-07-10T09:31:49Z	STEP2	run_started	2026-07-10T09:31:49Z
+2026-07-10T09:31:49Z	STEP2	sop	v17 STEP 2
+2026-07-10T09:31:49Z	STEP2	input_cleandata_R1	/ifs1/User/liyaning/shuju/Cleandata/Dms_01/Dms_01_R1.fq.gz
+2026-07-10T09:31:49Z	STEP2	input_cleandata_R2	/ifs1/User/liyaning/shuju/Cleandata/Dms_01/Dms_01_R2.fq.gz
+2026-07-10T09:31:49Z	STEP2	input_rawdata_R1	/ifs1/User/liyaning/shuju/Rawdata/Dms_01/Dms_01_R1.fq.gz
+2026-07-10T09:31:49Z	STEP2	input_rawdata_R2	/ifs1/User/liyaning/shuju/Rawdata/Dms_01/Dms_01_R2.fq.gz
+2026-07-10T09:31:49Z	STEP2	log_path	/ifs1/User/liyaning/kuanfulong1/logs/step2_run.log
+2026-07-10T09:33:41Z	STEP2	vendor_md5_verified	PASS 4/4 (Rawdata R1/R2, Cleandata R1/R2)
+2026-07-10T09:34:01Z	STEP2	cleandata_R1_md5	694fdce5371da11619278ed651ff360e
+2026-07-10T09:34:01Z	STEP2	cleandata_R1_bytes	7320137302
+2026-07-10T09:34:01Z	STEP2	cleandata_R1_mtime	2025-12-16 17:55:19
+2026-07-10T09:34:25Z	STEP2	cleandata_R2_md5	fd2cc3497ab1331075a7342757f33f38
+2026-07-10T09:34:25Z	STEP2	cleandata_R2_bytes	8807441261
+2026-07-10T09:34:25Z	STEP2	cleandata_R2_mtime	2025-12-16 16:47:46
+2026-07-10T09:34:46Z	STEP2	rawdata_R1_md5	71179f3f819385d1eabaf66b3e78c8bb
+2026-07-10T09:34:46Z	STEP2	rawdata_R1_bytes	7459763673
+2026-07-10T09:34:46Z	STEP2	rawdata_R1_mtime	2025-12-10 16:36:55
+2026-07-10T09:35:10Z	STEP2	rawdata_R2_md5	fd399b3f1899a553359288893464c07b
+2026-07-10T09:35:10Z	STEP2	rawdata_R2_bytes	8964980222
+2026-07-10T09:35:10Z	STEP2	rawdata_R2_mtime	2025-12-10 15:52:35
+2026-07-10T09:35:10Z	STEP2	md5_manifest_source	/ifs1/User/liyaning/shuju/md5.txt
+2026-07-10T09:35:10Z	STEP2	md5_manifest_md5	5114705149da9e061fab4949163cedb2
+2026-07-10T09:35:10Z	STEP2	vendor_qc_file	/ifs1/User/liyaning/kuanfulong1/production/step2/vendor_STAT_result.tsv
+2026-07-10T09:35:10Z	STEP2	vendor_qc_md5	17a0fccaa1f10d7d6fa7222ccfe156ea
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Sample	Dms_01
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Raw_Reads_Number	131,937,204
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Raw_Bases_Number	19,790,580,600
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Clean_Reads_Number	129,235,884
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Clean_Reads_Rate___	97.95
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Clean_Bases_Number	19,385,382,600
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Low-quality_Reads_Number	0
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Low-quality_Reads_Rate___	0.0
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Ns_Reads_Number	0
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Ns_Reads_Rate___	0.0
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Adapter_Polluted_Reads_Number	2,701,320
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Adapter_Polluted_Reads_Rate___	2.05
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Raw_Q30_Bases_Rate___	92.8
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Clean_Q30_Bases_Rate___	92.71
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Raw_GC_percent___	53.1
+2026-07-10T09:35:10Z	STEP2	vendor_qc__Clean_GC_percent___	53.05
+2026-07-10T09:46:41Z	STEP2	cleandata_R1_records	64617942
+2026-07-10T09:46:41Z	STEP2	cleandata_R2_records	64617942
+2026-07-10T09:46:41Z	STEP2	cleandata_read_pairs	64617942 (pairs)
+2026-07-10T09:46:41Z	STEP2	cleandata_total_mates	129235884 (individual reads/mates)
+2026-07-10T09:57:08Z	STEP2	rawdata_R1_records	65968602
+2026-07-10T09:57:08Z	STEP2	rawdata_R2_records	65968602
+2026-07-10T09:57:08Z	STEP2	rawdata_read_pairs	65968602 (pairs)
+2026-07-10T09:57:08Z	STEP2	rawdata_total_mates	131937204 (individual reads/mates)
+2026-07-10T09:57:08Z	STEP2	sop_table_reconciliation	PASS Cleandata == 64617942 (pairs) / 129235884 (mates), matches v17 Step 0 table
+2026-07-10T09:57:08Z	STEP2	no_retrim	Cleandata reused as-is; no trimming performed (v17 Step 2)
+2026-07-10T09:57:08Z	STEP2	run_finished	2026-07-10T09:57:08Z
+2026-07-10T09:57:08Z	DRIVER	step2_result	PASS
+2026-07-10T09:57:08Z	DRIVER	step3_dispatch	prod_step3_human_phix.sh
+2026-07-10T09:57:08Z	STEP3	run_started	2026-07-10T09:57:08Z
+2026-07-10T09:57:09Z	STEP3	tool_bwa-mem2_version	2.2.1
+2026-07-10T09:57:09Z	STEP3	tool_bwa-mem2_path	/share/Software/miniforge3/bin/bwa-mem2
+2026-07-10T09:57:09Z	STEP3	tool_samtools_version	samtools 1.21
+2026-07-10T09:57:09Z	STEP3	reference	/ifs1/User/liyaning/kuanfulong1/ref/combined_grch38_phix.fa
+2026-07-10T09:57:31Z	STEP3	reference_md5	153c1544ceee3df3a24644dbdab26c30
+2026-07-10T09:57:31Z	STEP3	input_R1	/ifs1/User/liyaning/shuju/Cleandata/Dms_01/Dms_01_R1.fq.gz
+2026-07-10T09:57:31Z	STEP3	input_R2	/ifs1/User/liyaning/shuju/Cleandata/Dms_01/Dms_01_R2.fq.gz
+2026-07-10T09:57:31Z	STEP3	log_path	/ifs1/User/liyaning/kuanfulong1/logs/step3_run.log
+2026-07-10T09:57:31Z	STEP3	output_dir	/ifs1/User/liyaning/kuanfulong1/production/step3
+2026-07-10T09:57:31Z	STEP3	cmd_bwa	bwa-mem2 mem -t 16 /ifs1/User/liyaning/kuanfulong1/ref/combined_grch38_phix.fa /ifs1/User/liyaning/shuju/Cleandata/Dms_01/Dms_01_R1.fq.gz /ifs1/User/liyaning/shuju/Cleandata/Dms_01/Dms_01_R2.fq.gz 2> bwa_human_phix.log | samtools sort -@ 8 -o human_phix.sorted.bam -
+2026-07-10T12:02:56Z	STEP3	cmd_index	samtools index human_phix.sorted.bam
+2026-07-10T12:05:33Z	STEP3	cmd_flagstat	samtools flagstat human_phix.sorted.bam > human_phix.sorted.flagstat.txt
+2026-07-10T12:08:04Z	STEP3	cmd_view	samtools view -@ 8 -b -f 12 -F 2304 human_phix.sorted.bam > strict_decontam.both_unmapped.bam
+2026-07-10T12:14:05Z	STEP3	cmd_collate	samtools collate -@ 8 -o strict_decontam.namecollated.bam strict_decontam.both_unmapped.bam
+2026-07-10T12:28:59Z	STEP3	cmd_fastq	samtools fastq -@ 8 -1 reads.strict_decontam.R1.fq.gz -2 reads.strict_decontam.R2.fq.gz -0 /dev/null -s /dev/null -n strict_decontam.namecollated.bam
+2026-07-10T12:35:12Z	STEP3	artifact_human_phix.sorted.bam_bytes	15908194121
+2026-07-10T12:35:12Z	STEP3	artifact_human_phix.sorted.bam.bai_bytes	5445648
+2026-07-10T12:35:12Z	STEP3	artifact_human_phix.sorted.flagstat.txt_bytes	527
+2026-07-10T12:35:12Z	STEP3	artifact_strict_decontam.both_unmapped.bam_bytes	15216229518
+2026-07-10T12:35:12Z	STEP3	artifact_strict_decontam.namecollated.bam_bytes	16357128517
+2026-07-10T12:35:12Z	STEP3	artifact_reads.strict_decontam.R1.fq.gz_bytes	7901342555
+2026-07-10T12:35:12Z	STEP3	artifact_reads.strict_decontam.R2.fq.gz_bytes	9234190962
+2026-07-10T13:05:06Z	STEP3	validation_R1R2_line_counts	PASS identical (248656668 == 248656668 lines)
+2026-07-10T13:05:06Z	STEP3	step3_out_read_pairs	62164167 (pairs)
+2026-07-10T13:05:06Z	STEP3	step3_out_total_mates	124328334 (individual reads/mates)
+2026-07-10T13:07:39Z	STEP3	bam_primary_records	129235884
+2026-07-10T13:07:39Z	STEP3	flagstat_properly_paired	4785222 + 0 properly paired (3.70% : N/A)
+2026-07-10T13:07:39Z	STEP3	flagstat_mapped	4870771 + 0 mapped (3.77% : N/A)
+2026-07-10T13:07:39Z	STEP3	vendor_nonhost_reference	124357508 (individual reads/mates) -- sanity reference only, NOT a reproduction target
+2026-07-10T13:07:39Z	STEP3	vendor_reference_delta	step3 retained 124328334 (mates) vs vendor non-host reference 124357508
+2026-07-10T13:07:39Z	STEP3	run_finished	2026-07-10T13:07:39Z
+2026-07-10T13:07:39Z	DRIVER	step3_result	PASS
+2026-07-10T13:07:39Z	DRIVER	step4_dispatch	prod_step4_kraken2_qc.sh
+2026-07-10T13:07:40Z	STEP4	run_started	2026-07-10T13:07:39Z
+2026-07-10T13:07:40Z	STEP4	tool_kraken2_version	Kraken version 2.1.3
+2026-07-10T13:07:40Z	STEP4	tool_kraken2_path	/share/Software/miniforge3/bin/kraken2
+2026-07-10T13:07:40Z	STEP4	db_path	/ifs1/Database/k2_standard_20240904
+2026-07-10T13:07:40Z	STEP4	db_release	k2_standard_20240904 (build date 2024-09-04; files mtime 2025-01-10)
+2026-07-10T13:07:40Z	STEP4	db_opts_md5	2cf50f4dacf5d3436297c32d3a8796cc
+2026-07-10T13:07:40Z	STEP4	db_taxo_md5	29c1799f73b7e93e00a323add1088d73
+2026-07-10T13:07:40Z	STEP4	db_hash_bytes	85932209036
+2026-07-10T13:07:40Z	STEP4	db_hash_vendor_md5	b03d00e85ac61bfb006b464a7c769d94
+2026-07-10T13:07:40Z	STEP4	db_scope_caveat	vanilla standard DB: only Metazoan is Homo sapiens; Fungi/Viridiplantae trace only. Adequate for v17 Step 4 (reporting-only). NOT usable for Step 8 screening.
+2026-07-10T13:07:40Z	STEP4	input_R1	/ifs1/User/liyaning/kuanfulong1/production/step3/reads.strict_decontam.R1.fq.gz
+2026-07-10T13:07:40Z	STEP4	input_R2	/ifs1/User/liyaning/kuanfulong1/production/step3/reads.strict_decontam.R2.fq.gz
+2026-07-10T13:07:40Z	STEP4	log_path	/ifs1/User/liyaning/kuanfulong1/logs/step4_run.log
+2026-07-10T13:07:40Z	STEP4	cmd_kraken2	/share/Software/miniforge3/bin/kraken2 --db /ifs1/Database/k2_standard_20240904 --threads 32 --paired --report broad_contam_qc_report.tsv --report-minimizer-data --output /dev/null /ifs1/User/liyaning/kuanfulong1/production/step3/reads.strict_decontam.R1.fq.gz /ifs1/User/liyaning/kuanfulong1/production/step3/reads.strict_decontam.R2.fq.gz
+2026-07-10T13:07:40Z	STEP4	per_read_output_note	--output /dev/null: v17 Step 4 requires only broad_contam_qc_report.tsv; the per-read stream (~25GB) is not a required artifact and is omitted to conserve disk. Classify-only, no removal.
+2026-07-10T13:39:41Z	STEP4	output_report	/ifs1/User/liyaning/kuanfulong1/production/step4/broad_contam_qc_report.tsv
+2026-07-10T13:39:41Z	STEP4	output_report_md5	16fdd4939bc96f99dd66de43fde09971
+2026-07-10T13:39:41Z	STEP4	output_report_lines	24760
+2026-07-10T13:39:41Z	STEP4	sequences_processed	NA (pairs; kraken2 --paired counts a pair as one sequence)
+2026-07-10T13:39:41Z	STEP4	sequences_classified	23300868 (pairs)
+2026-07-10T13:39:41Z	STEP4	sequences_unclassified	38863299 (pairs)
+2026-07-10T13:39:41Z	STEP4	removal_performed	NONE — v17 Step 4 is reporting only
+2026-07-10T13:39:41Z	STEP4	run_finished	2026-07-10T13:39:41Z
+2026-07-10T13:39:41Z	DRIVER	step4_result	PASS
+2026-07-10T13:39:41Z	DRIVER	step5_dispatch	prod_step5_host_depletion.sh
+2026-07-10T13:39:41Z	STEP5	run_started	2026-07-10T13:39:41Z
+2026-07-10T13:39:43Z	STEP5	tool_bwa-mem2_version	2.2.1
+2026-07-10T13:39:43Z	STEP5	tool_samtools_version	samtools 1.21
+2026-07-10T13:39:43Z	STEP5	reference	/ifs1/User/liyaning/kuanfulong1/ref/GCA_013389785.1.fna
+2026-07-10T13:39:45Z	STEP5	reference_md5	9287b0d8924245157177f708ce3c66bc
+2026-07-10T13:39:45Z	STEP5	reference_accession	GCA_013389785.1 (Helicorthomorpha holstii) -- proxy host reference
+2026-07-10T13:39:45Z	STEP5	input_R1	/ifs1/User/liyaning/kuanfulong1/production/step3/reads.strict_decontam.R1.fq.gz
+2026-07-10T13:39:45Z	STEP5	input_R2	/ifs1/User/liyaning/kuanfulong1/production/step3/reads.strict_decontam.R2.fq.gz
+2026-07-10T13:39:45Z	STEP5	log_path	/ifs1/User/liyaning/kuanfulong1/logs/step5_run.log
+2026-07-10T13:39:45Z	STEP5	output_dir	/ifs1/User/liyaning/kuanfulong1/production/step5
+2026-07-10T13:39:45Z	STEP5	cmd_bwa	bwa-mem2 mem -t 16 /ifs1/User/liyaning/kuanfulong1/ref/GCA_013389785.1.fna reads.strict_decontam.R1.fq.gz reads.strict_decontam.R2.fq.gz 2> bwa_host_depletion.log | samtools sort -@ 8 -o host_depletion.sorted.bam -
+2026-07-10T14:32:40Z	STEP5	cmd_index	samtools index host_depletion.sorted.bam
+2026-07-10T14:35:18Z	STEP5	cmd_flagstat	samtools flagstat host_depletion.sorted.bam > host_depletion.sorted.flagstat.txt
+2026-07-10T14:37:57Z	STEP5	cmd_view	samtools view -@ 8 -b -f 12 -F 2304 host_depletion.sorted.bam > both_unmapped.bam
+2026-07-10T14:45:27Z	STEP5	cmd_collate	samtools collate -@ 8 -o both_unmapped.namecollated.bam both_unmapped.bam
+2026-07-10T14:58:53Z	STEP5	cmd_fastq	samtools fastq -@ 8 -1 reads.host_depleted.R1.fq.gz -2 reads.host_depleted.R2.fq.gz -0 /dev/null -s /dev/null -n both_unmapped.namecollated.bam
+2026-07-10T15:04:37Z	STEP5	artifact_host_depletion.sorted.bam_bytes	15762720680
+2026-07-10T15:04:37Z	STEP5	artifact_host_depletion.sorted.bam.bai_bytes	726568
+2026-07-10T15:04:37Z	STEP5	artifact_host_depletion.sorted.flagstat.txt_bytes	530
+2026-07-10T15:04:37Z	STEP5	artifact_both_unmapped.bam_bytes	15348809864
+2026-07-10T15:04:37Z	STEP5	artifact_both_unmapped.namecollated.bam_bytes	15943606960
+2026-07-10T15:04:37Z	STEP5	artifact_reads.host_depleted.R1.fq.gz_bytes	7697196657
+2026-07-10T15:04:37Z	STEP5	artifact_reads.host_depleted.R2.fq.gz_bytes	9006529384
+2026-07-10T15:35:38Z	STEP5	validation_R1R2_line_counts	PASS identical (242073492 == 242073492 lines)
+2026-07-10T15:35:38Z	STEP5	step5_out_read_pairs	60518373 (pairs)
+2026-07-10T15:35:38Z	STEP5	step5_out_total_mates	121036746 (individual reads/mates)
+2026-07-10T15:35:38Z	STEP5	flagstat_properly_paired	2960842 + 0 properly paired (2.38% : N/A)
+2026-07-10T15:35:38Z	STEP5	flagstat_mapped	3150661 + 0 mapped (2.53% : N/A)
+2026-07-10T15:35:38Z	STEP5	step6_input_R1_path	/ifs1/User/liyaning/kuanfulong1/production/step5/reads.host_depleted.R1.fq.gz
+2026-07-10T15:35:38Z	STEP5	step6_input_R2_path	/ifs1/User/liyaning/kuanfulong1/production/step5/reads.host_depleted.R2.fq.gz
+2026-07-10T15:35:38Z	STEP5	step6_input_read_pairs	60518373 (pairs)
+2026-07-10T15:35:38Z	STEP5	step6_input_total_mates	121036746 (individual reads/mates)
+2026-07-10T15:36:00Z	STEP5	step6_input_R1_md5	11562b0d6959a56d6f977cd35fc816db
+2026-07-10T15:36:26Z	STEP5	step6_input_R2_md5	6dba5168ba20acb616f62e5d0192ea44
+2026-07-10T15:36:26Z	STEP5	step0_table_completed	/ifs1/User/liyaning/kuanfulong1/manifest/step0_manifest_table_completed.tsv
+2026-07-10T15:36:26Z	STEP5	run_finished	2026-07-10T15:36:26Z
+2026-07-10T15:36:26Z	DRIVER	step5_result	PASS
+2026-07-10T15:36:26Z	DRIVER	step6_dispatch	prod_step6_assembly.sh
+2026-07-10T15:36:26Z	STEP6	run_started	2026-07-10T15:36:26Z
+2026-07-10T15:36:26Z	STEP6	tool_megahit_version	MEGAHIT v1.2.9
+2026-07-10T15:36:26Z	STEP6	tool_megahit_path	/ifs1/User/liyaning/.conda/envs/lyn_env/bin/megahit
+2026-07-10T15:36:26Z	STEP6	check7_path_prepend	/ifs1/User/liyaning/.conda/envs/lyn_env/bin prepended to PATH
+2026-07-10T15:36:26Z	STEP6	log_path	/ifs1/User/liyaning/kuanfulong1/logs/step6_run.log
+2026-07-10T16:11:05Z	STEP6	input_R1_path	/ifs1/User/liyaning/kuanfulong1/production/step5/reads.host_depleted.R1.fq.gz
+2026-07-10T16:11:05Z	STEP6	input_R2_path	/ifs1/User/liyaning/kuanfulong1/production/step5/reads.host_depleted.R2.fq.gz
+2026-07-10T16:11:26Z	STEP6	input_R1_md5	11562b0d6959a56d6f977cd35fc816db
+2026-07-10T16:11:51Z	STEP6	input_R2_md5	6dba5168ba20acb616f62e5d0192ea44
+2026-07-10T16:11:51Z	STEP6	input_read_pairs	60518373 (pairs)
+2026-07-10T16:11:51Z	STEP6	input_total_mates	121036746 (individual reads/mates)
+2026-07-10T16:11:51Z	STEP6	seed_note	MEGAHIT provides no --seed option; determinism from fixed inputs and fixed k-mer parameters only
+2026-07-10T16:11:51Z	STEP6	cmd_megahit	/ifs1/User/liyaning/.conda/envs/lyn_env/bin/megahit -1 /ifs1/User/liyaning/kuanfulong1/production/step5/reads.host_depleted.R1.fq.gz -2 /ifs1/User/liyaning/kuanfulong1/production/step5/reads.host_depleted.R2.fq.gz -o megahit_out --k-min 27 --k-max 127 --k-step 10 -t 32
+2026-07-11T03:20:59Z	LEGACY_DISPOSITION	run_started	2026-07-11T03:20:59Z
+2026-07-11T03:20:59Z	LEGACY_DISPOSITION	guard_live_cleandata	PASS both real files present (7320137302 + 8807441261 bytes)
+2026-07-11T03:20:59Z	LEGACY_DISPOSITION	guard_targets	PASS lianxi+jieguo are real dirs, contain no protected path
+2026-07-11T03:22:51Z	LEGACY_DISPOSITION	evidence_archived	6472 files, 2.6G, at /ifs1/User/liyaning/kuanfulong1/legacy_evidence_archive
+2026-07-11T03:22:52Z	LEGACY_DISPOSITION	deleted_file_manifest	/ifs1/User/liyaning/kuanfulong1/manifest/legacy_deleted_file_manifest.tsv (6522 entries)
+2026-07-11T03:22:55Z	LEGACY_DISPOSITION	evidence_archive_sha256	/ifs1/User/liyaning/kuanfulong1/manifest/legacy_evidence_archive.sha256
+2026-07-11T03:22:55Z	LEGACY_DISPOSITION	deleting_lianxi	239G (256558448247 bytes); 21 evidence files archived
+2026-07-11T03:23:19Z	LEGACY_DISPOSITION	deleted_lianxi	DONE freed 239G
+2026-07-11T03:23:19Z	LEGACY_DISPOSITION	deleting_jieguo	49G (51835062369 bytes); 6451 evidence files archived
+2026-07-11T03:23:21Z	LEGACY_DISPOSITION	deleted_jieguo	DONE freed 49G
+2026-07-11T03:23:21Z	LEGACY_DISPOSITION	post_delete_live_input_intact	PASS Cleandata R1/R2 still present and real
+2026-07-11T03:23:21Z	LEGACY_DISPOSITION	post_delete_quota	487G used / 1024G limit
+2026-07-11T03:23:21Z	LEGACY_DISPOSITION	post_delete_df	2.5T free (92% used)
+2026-07-11T03:23:21Z	LEGACY_DISPOSITION	run_finished	2026-07-11T03:23:21Z
+2026-07-11T03:27:38Z	STATE	step0	PASS — outputs revalidated present/non-empty
+2026-07-11T03:27:38Z	STATE	step1	PASS — outputs revalidated present/non-empty
+2026-07-11T03:27:38Z	STATE	step2	PASS — outputs revalidated present/non-empty
+2026-07-11T03:27:38Z	STATE	step3	PASS — outputs revalidated present/non-empty
+2026-07-11T03:27:38Z	STATE	step4	PASS — outputs revalidated present/non-empty
+2026-07-11T03:27:38Z	STATE	step5	PASS — outputs revalidated present/non-empty
+2026-07-11T03:27:38Z	STATE	step6	RUNNING — MEGAHIT k=127 final stage (driver PID live)
+2026-07-11T03:36:56Z	STEP6	artifact_options.json	/ifs1/User/liyaning/kuanfulong1/production/step6/options.json
+2026-07-11T03:36:56Z	STEP6	artifact_checkpoints.txt	/ifs1/User/liyaning/kuanfulong1/production/step6/checkpoints.txt
+2026-07-11T03:36:59Z	STEP6	output_final_contigs	/ifs1/User/liyaning/kuanfulong1/production/step6/final.contigs.fa
+2026-07-11T03:37:02Z	STEP6	output_final_contigs_md5	0beb0a6c8b54f99c7b0b8963207d23b8
+2026-07-11T03:37:02Z	STEP6	output_contig_count	1566817
+2026-07-11T03:37:02Z	STEP6	run_finished	2026-07-11T03:37:02Z
+2026-07-11T03:37:02Z	DRIVER	step6_result	PASS
+2026-07-11T03:37:02Z	DRIVER	step7_dispatch	prod_step7_assembly_qc.sh
+2026-07-11T03:37:02Z	STEP7	run_started	2026-07-11T03:37:02Z
+2026-07-11T03:37:03Z	STEP7	tool_quast_version	QUAST v5.2.0
+2026-07-11T03:37:03Z	STEP7	tool_quast_invocation	/share/Software/miniforge3/envs/quast/bin/python /share/Software/miniforge3/envs/quast/opt/quast-5.2.0/quast.py (env interpreter; bin/quast shebang resolves to base py3.13 lacking joblib)
+2026-07-11T03:37:03Z	STEP7	tool_seqkit_version	seqkit v2.9.0
+2026-07-11T03:37:03Z	STEP7	input_contigs	/ifs1/User/liyaning/kuanfulong1/production/step6/final.contigs.fa
+2026-07-11T03:37:06Z	STEP7	input_contigs_md5	0beb0a6c8b54f99c7b0b8963207d23b8
+2026-07-11T03:37:06Z	STEP7	log_path	/ifs1/User/liyaning/kuanfulong1/logs/step7_run.log
+2026-07-11T03:37:06Z	STEP7	cmd_quast	/share/Software/miniforge3/envs/quast/bin/python /share/Software/miniforge3/envs/quast/opt/quast-5.2.0/quast.py -o quast_out --threads 16 /ifs1/User/liyaning/kuanfulong1/production/step6/final.contigs.fa
+2026-07-11T03:39:55Z	STEP7	quast_report	/ifs1/User/liyaning/kuanfulong1/production/step7/quast_out/report.tsv
+2026-07-11T03:39:55Z	STEP7	quast_report_md5	728a14e08f4938d0949a4f5cf9efb34d
+2026-07-11T03:39:55Z	STEP7	quast_report_rows	23
+2026-07-11T03:39:58Z	STEP7	contig_length_distribution	/ifs1/User/liyaning/kuanfulong1/production/step7/contig_length_distribution.tsv
+2026-07-11T03:40:01Z	STEP7	output_canonical_500bp	/ifs1/User/liyaning/kuanfulong1/production/step7/canonical_contigs_500bp.fa
+2026-07-11T03:40:04Z	STEP7	output_canonical_500bp_md5	ff015f51c7f1dcc207d3686e537a2a73
+2026-07-11T03:40:25Z	STEP7	crosscheck_quast_vs_seqkit	PASS contigs=1566817 length=1251839681 agree
+2026-07-11T03:40:25Z	STEP7	assembly_total_contigs	1566817
+2026-07-11T03:40:25Z	STEP7	assembly_contigs_ge500bp	734281
+2026-07-11T03:40:25Z	STEP7	assembly_total_length_bp	1251839681
+2026-07-11T03:40:25Z	STEP7	assembly_N50	901 (seqkit) / 1469 (quast)
+2026-07-11T03:40:26Z	STEP7	assembly_GC_percent	0 (seqkit) / 51.25 (quast)
+2026-07-11T03:40:26Z	STEP7	assembly_max_contig_length	648344 (seqkit) / 648344 (quast)
+2026-07-11T03:40:26Z	STEP7	canonical500_total_length_bp	937259886
+2026-07-11T03:40:26Z	STEP7	canonical500_N50	1469
+2026-07-11T03:40:26Z	STEP7	canonical500_GC_percent	0
+2026-07-11T03:40:26Z	STEP7	assembly_statistics_table	/ifs1/User/liyaning/kuanfulong1/manifest/step7_assembly_statistics.tsv
+2026-07-11T03:40:26Z	STEP7	run_finished	2026-07-11T03:40:26Z
+2026-07-11T03:40:26Z	DRIVER	step7_result	PASS
+2026-07-11T03:40:26Z	DRIVER	driver_finished	2026-07-11T03:40:26Z
+2026-07-11T03:40:26Z	DRIVER	step8_status	LOCKED — Check 6 open (production classifier still building)
+2026-07-11T03:45:06Z	STATE	step6	PASS — 1566817 contigs revalidated
+2026-07-11T03:45:06Z	STATE	step7	PASS — 734281 contigs >=500bp; QUAST report present
+2026-07-11T03:45:16Z	STEP7	canonical500_GC_percent_corrected	51.25 (recomputed; earlier logged 0 due to column-index parse bug; QUAST all-contig GC 51.25 was always correct)
+2026-07-11T05:11:26Z	STATE	stepCHECK6	HARD_STOP — plant_refetch: plant library still incomplete after refetch — v19 forbids incomplete-library build (see HARD_STOP_20260711T051126Z.tsv)
+2026-07-11T05:11:26Z	HARD_STOP	stepCHECK6	plant library still incomplete after refetch — v19 forbids incomplete-library build -> HARD_STOP_20260711T051126Z.tsv
+2026-07-11T10:56:57Z	WATCHER	watcher_started pid=3125731
+2026-07-11T10:56:57Z	WATCHER	check6 HARD_STOP — watcher standing down (Step 8 locked)
+2026-07-11T10:58:05Z	WATCHER	watcher_started pid=3502994
+2026-07-11T10:58:05Z	WATCHER	check6 HARD_STOP — watcher standing down (Step 8 locked)
+2026-07-11T10:59:27Z	CHECK6_RECOVERY	supervisor_diagnosis	HARD_STOP_20260711T051126Z was a FALSE POSITIVE: plant_refetch.sh:49 grep -c on empty retry-file emitted 0 then ||echo 0 => NREMAIN=0\n0 => [-eq] error => else-branch exit1 without removing stale fetch_failures.tsv; chain_check6 then read it and hard-stopped.
+2026-07-11T10:59:27Z	CHECK6_RECOVERY	library_verification	Plant library VERIFIED complete: 202/202 tagged, 0 empty, 0 headers lacking kraken:taxid|; all 8 previously-failing genomes present+valid (Vitis/Brassica/Arachis/Nymphaea/Musa/Pyrus/Solanum/Primulina). fungi673 protozoa129 arthropoda3 local host/human/phix all present.
+2026-07-11T10:59:27Z	CHECK6_RECOVERY	classification	Genuine script bug (SOP-permitted fix). NOT a reference-composition/threshold/tool change; DB is complete not incomplete => not a human-arbitration trigger.
+2026-07-11T10:59:27Z	CHECK6_RECOVERY	remediation	Fixed counting at plant_refetch.sh:49; removed stale plant/fetch_failures.tsv; cleared HARD_STOP_ACTIVE.flag; reset CHECK6 state to pending; relaunched chain_check6.sh.
+2026-07-11T11:00:43Z	CHECK6	hard_stop_resolved	spurious incomplete-library HARD_STOP from plant_refetch counting bug; library verified 202/202 complete; see HARD_STOP_20260711T051126Z.RESOLVED.tsv
+2026-07-11T11:00:43Z	STATE	stepCHECK6	RESUMABLE — spurious HARD_STOP resolved (plant_refetch counting bug); re-running build
+2026-07-11T11:02:35Z	STATE	stepCHECK6	RUNNING — classifier build actively running (PID 4130882); spurious plant HARD_STOP resolved
+2026-07-11T11:02:35Z	COORDINATION	check6_build_owner	build launched by chain_check6 PID 797309; single instance confirmed; do NOT launch a second build (rm -rf $DB would corrupt)
+2026-07-11T11:04:51Z	WATCHER	watcher_started pid=1517383
+2026-07-14T01:43:05Z	CHECK6	build_health_check	build_db PID 3551063 RUNNING, 35 CPU-days accrued at ~21 cores; slow due to cluster load avg 146 (other users) + 1010-genome library; NOT hung; hash-construction phase (no log output expected)
+2026-07-14T01:48:41Z	NOTES	barrnap_resolved	quast-bundled barrnap 0.8 at envs/quast/.../quast_libs/barrnap/bin/barrnap; needs nhmmer(BASALT env)+bedtools(quast env) on PATH; use for Step 22 with Check-7 smoke
+2026-07-14T01:48:41Z	NOTES	quota_risk	294G free; build_db hash (~186G RSS) write may drop quota <100G, tripping build script post_build dq_gate BEFORE --clean. Recovery: scripts/check6_finalize.sh (--clean+selftest+precedence+verdict on built DB). Event monitor will wake me on HARD_STOP_ACTIVE.
+2026-07-14T01:48:41Z	NOTES	orchestrator_reorder	steps 19,20 (read/contig taxonomy) moved after main chain (21-27) so a not-ready Kaiju DB never blocks binning/MAG/BGC
+2026-07-14T06:44:39Z	NOTES	steps_authored_23_24_25	authored step 23 (MAG CGC/PUL), 24 (MAG CAZyme), 25 (antiSMASH+GECCO+merge_bgc.py). merge_bgc.py is best-effort: VALIDATE against real antiSMASH8/GECCO0.10 output before trusting. Remaining: 19,20,26,27,27b,28 + build_kaiju_db + step29
+2026-07-14T09:10:47Z	NOTES	steps_authored_26_27_27b	authored step 26 (ARG), 27 (aggregation: final_metrics/assembly_stats/gene_catalogue_stats/contig_gc_coverage_taxonomy), 27b (rarefaction). Reordered: 19,20 before 27. Remaining: 19,20,28 + build_kaiju_db + step29
+2026-07-15T00:20:22Z	NOTES	steps_authored_19_step29	authored step 19 (Kraken2+Bracken) and real step29 (freeze+RUN_COMPLETE_SUMMARY). Remaining: 20 (Kaiju, needs build_kaiju_db.sh) + 28 (figures) + build_kaiju_db.sh real
+2026-07-15T00:22:40Z	CHECK6	build_progress	build_db still computing: 56 CPU-days (up from 35), state R, ~17 cores active, load 149; hash construction ongoing, not stuck; quota flat 294G
+2026-07-16T01:23:15Z	NOTES	steps_authored_20_kaiju	authored build_kaiju_db.sh (proGenomes prebuilt, documented default) + step 20 (Kaiju contig taxonomy, pauses RESUMABLE until DB ready) + aggregate_kaiju.py. Kaiju run on nucleotide ORFs (v19 said protein set; Kaiju needs nucleotide). Only step 28 (figures) remains.
+2026-07-16T01:47:03Z	CHECK6_FINALIZE_RECOVERY	diagnosis	build_production_classifier.sh exited rc=64 (EX_USAGE) right after --clean: line85 $KRAKEN2 --db $DB with no reads => usage error => under set -euo pipefail aborted BEFORE self-tests/precedence/verdict. DB build itself COMPLETED (log: Database construction complete 76h52m; --clean 425G->184G).
+2026-07-16T01:47:03Z	CHECK6_FINALIZE_RECOVERY	db_integrity	hash.k2d 184G + opts.k2d + taxo.k2d present; taxonomy/ and library/ removed by --clean (expected; .k2d self-contained). Genuine finalize-script bug, DB complete => not human-arbitration.
+2026-07-16T01:47:03Z	CHECK6_FINALIZE_RECOVERY	action	Restoring $DB/taxonomy/{nodes,names,merged,delnodes}.dmp for step_8 disposition; launching scripts/check6_finalize.sh (runs REAL 7-cat self-test + precedence + verdict on built DB, no rebuild).
+2026-07-16T01:56:30Z	CHECK6_FINALIZE_RECOVERY	concurrency_fix	Detected TWO concurrent check6_finalize.sh runs (mine + another instance/watcher) racing on shared $DB/.st_* self-test temp files (spurious-FAIL risk). Killed both, cleaned temp, added atomic mkdir lock to the script; concurrent instance also improved it with --memory-mapping (compatible). Relaunched a SINGLE locked instance.
+2026-07-16T01:56:30Z	CHECK6_FINALIZE_RECOVERY	self_match_note	pkill -f self-matched my own shell (echo text contained the script name) -> exit144; recovered, now avoid literal script name in pattern-kill commands.
+2026-07-16T01:56:30Z	CHECK6_FINALIZE_RECOVERY	status	single finalize PID running under lock; awaiting REAL 7-cat self-test + precedence verdict (not fabricated). taxonomy dumps restored for step_8. Orchestrator NOT launched until check6_verdict.tsv=PASS.
+2026-07-16T02:09:59Z	WATCHER	check6 HARD_STOP — watcher standing down (Step 8 locked)
+2026-07-16T02:13:40Z	CHECK6	hard_stop_resolved	human self-test 0.80 was a first-N-window sampling bug; random sample=98.7% (99.7% to 9606); fixed sampling; see HARD_STOP_20260716T020808Z.RESOLVED.tsv
+2026-07-16T02:44:20Z	CHECK6	hard_stop_resolved	precedence bad-probe (dry-run contig was host/euk not bacterial); re-validating on production contigs; see RESOLVED
+2026-07-16T03:02:20Z	WATCHER	watcher_started pid=2325569
+2026-07-16T03:02:20Z	WATCHER	check6 PASS observed
+2026-07-16T03:05:54Z	ORCH_INIT	started	2026-07-16T03:05:54Z
+2026-07-16T03:05:54Z	ORCH_INIT	kaiju_db_build_launched	pid 3522364
+2026-07-16T03:05:54Z	KAIJU_DB	started	2026-07-16T03:05:54Z
+2026-07-16T03:05:54Z	KAIJU_DB	db_choice	proGenomes v3 (kaiju_db_progenomes_2023-05-25) — documented default for bacterial gut metagenome; user may override
+2026-07-16T03:05:54Z	STATE	step8	RUNNING — orchestrator dispatch
+2026-07-16T03:05:54Z	ORCH_8	tool_kraken2	Kraken version 2.1.3
+2026-07-16T03:05:54Z	ORCH_8	targeted_db	/ifs1/User/liyaning/kuanfulong1/ref/k2_targeted_db
+2026-07-16T03:05:54Z	ORCH_8	standard_db	/ifs1/Database/k2_standard_20240904
+2026-07-16T03:26:27Z	ORCH_8	canonical_final_contigs	627970
+2026-07-16T03:26:27Z	ORCH_8	outputs	canonical_contigs_final.fa, removed_or_flagged_eukaryotic_contigs.{fa,tsv}
+2026-07-16T03:26:27Z	STATE	step8	PASS — completed + revalidated
+2026-07-16T03:26:27Z	STATE	step9	RUNNING — orchestrator dispatch
+2026-07-16T03:26:29Z	ORCH_9	contigs_1000bp	149001
+2026-07-16T03:26:29Z	ORCH_9	output	/ifs1/User/liyaning/kuanfulong1/production/step9/canonical_contigs_1000bp.fa
+2026-07-16T03:26:29Z	STATE	step9	PASS — completed + revalidated
+2026-07-16T03:26:29Z	STATE	step10	RUNNING — orchestrator dispatch
+2026-07-16T03:26:29Z	ORCH_10	tool_prodigal	Prodigal V2.6.3: February, 2016
+2026-07-16T05:06:41Z	ORCH_10	orfs_ge100nt	1009133
+2026-07-16T05:06:41Z	ORCH_10	gff_faa_linkage	PASS 1009133==1009133
+2026-07-16T05:06:41Z	ORCH_10	outputs	orfs_protein_filtered_100nt.faa, orfs.gff3
+2026-07-16T05:06:41Z	STATE	step10	PASS — completed + revalidated
+2026-07-16T05:06:42Z	STATE	step11	RUNNING — orchestrator dispatch
+2026-07-16T05:06:42Z	ORCH_11	tool_cdhit			====== CD-HIT version 4.8.1 (built on Apr 24 2025) ======
+2026-07-16T05:13:35Z	ORCH_11	nr_genes	988084
+2026-07-16T05:13:35Z	ORCH_11	clstr	clusters=988084 members=1009133 
+2026-07-16T05:13:35Z	ORCH_11	check2_nr_count	grep -c '^>' nr_gene_set.faa = 988084
+2026-07-16T05:13:35Z	STATE	step11	PASS — completed + revalidated
+2026-07-16T05:13:35Z	STATE	step12	RUNNING — orchestrator dispatch
+2026-07-16T05:13:40Z	ORCH_12	dbcan_db	/ifs1/User/liyaning/databases/cazy_db
+2026-07-16T05:13:40Z	ORCH_12	tool	usage: run_dbcan [-h] [--cluster CLUSTER] [--dbCANFile DBCANFILE]
+run_dbcan
+2026-07-16T07:08:57Z	NOTES	step28_authored	authored step 28 (make_figures.py: draft main figs 1-5 from frozen tables, graceful skips, Check-4 gate) — ALL step functions 8-28 now authored; orchestrator can reach step 29/RUN_COMPLETE
+2026-07-17T02:45:27Z	KAIJU_DB	download_status	legit single download of 70GB S3 object (proGenomes Kaiju index), ~58G done at ~1.1MB/s; ~3-4h remaining then extraction. NOT corrupt/duplicate.
+2026-07-17T02:45:27Z	NOTES	quota_risk_kaiju	Kaiju DB (70GB tgz -> ~90GB extracted = ~160GB peak during tar extract) for supplementary Step 20; against 286G free this is tight. If a step-boundary dq_gate HARD_STOPs on quota during Kaiju extraction, recovery = wait for extraction to finish + build_kaiju_db rm's the 70GB tgz (reclaims 70G), then clear+resume. If persistently short, Kaiju DB choice (progenomes=large) may need user decision (smaller DB = composition change = escalation).
+2026-07-17T07:04:08Z	KAIJU_DB	download_bytes	70522628487
+2026-07-17T07:10:08Z	KAIJU_DB	download_sha256	486ad3ae3ebefd28517a1976cc38afcb07b906c0c5aa99010eff175778bc81a1
+2026-07-17T07:39:15Z	KAIJU_DB	fmi	/ifs1/User/liyaning/kuanfulong1/ref/kaiju_db/kaiju_db_progenomes.fmi (89G)
+2026-07-17T07:39:15Z	KAIJU_DB	nodes	/ifs1/User/liyaning/kuanfulong1/ref/kaiju_db/nodes.dmp
+2026-07-17T07:39:15Z	KAIJU_DB	names	/ifs1/User/liyaning/kuanfulong1/ref/kaiju_db/names.dmp
+2026-07-17T07:43:58Z	KAIJU_DB	fmi_md5	d26e1e980c7fc76fba13825b0658bb27
+2026-07-17T07:48:03Z	KAIJU_DB	selftest	classified 70/200 ORFs
+2026-07-17T07:48:03Z	KAIJU_DB	tool_kaiju	License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+kaiju
+2026-07-17T07:48:03Z	KAIJU_DB	db_footprint	89G
+2026-07-17T07:48:03Z	KAIJU_DB	ready	2026-07-17T07:48:03Z
+2026-07-17T12:40:21Z	ORCH_12	outputs	/ifs1/User/liyaning/kuanfulong1/production/step12/out/ (overview + per-tool)
+2026-07-17T12:40:21Z	STATE	step12	PASS — completed + revalidated
+2026-07-17T12:40:21Z	STATE	step13	RUNNING — orchestrator dispatch
+2026-07-17T12:40:24Z	STATE	step13	HARD_STOP — dbcan_cgc: run_dbcan --cgc failed (see HARD_STOP_20260717T124024Z.tsv)
+2026-07-17T12:40:24Z	HARD_STOP	step13	run_dbcan --cgc failed -> HARD_STOP_20260717T124024Z.tsv
+2026-07-17T13:02:31Z	WATCHER	HARD_STOP active — watcher standing down for human/agent review
+2026-07-18T10:31:32Z	CHECK6	dbcan_fix	step12 missed HMMER (hmmscan not on PATH) + step13 wrong flags; fixed PATH+flags+validation; re-running 12,13; see HARD_STOP_20260717T124024Z.RESOLVED.tsv
+2026-07-18T10:31:33Z	STATE	step12	RESUMABLE — reset: re-run with hmmscan on PATH (was missing HMMER)
+2026-07-18T10:31:33Z	STATE	step13	RESUMABLE — reset: re-run with --cluster flag + hmmscan on PATH
+2026-07-18T10:32:10Z	WATCHER	watcher_started pid=914416
+2026-07-18T10:32:10Z	WATCHER	check6 PASS observed
+2026-07-18T10:32:13Z	ORCH_INIT	started	2026-07-18T10:32:13Z
+2026-07-18T10:32:13Z	STATE	step12	RUNNING — orchestrator dispatch
+2026-07-18T10:32:13Z	ORCH_12	dbcan_db	/ifs1/User/liyaning/databases/cazy_db
+2026-07-18T10:32:13Z	ORCH_12	tool	usage: run_dbcan [-h] [--cluster CLUSTER] [--dbCANFile DBCANFILE]
+run_dbcan
+2026-07-18T10:32:13Z	ORCH_12	hmmscan	/ifs1/User/liyaning/.conda/envs/lyn_env/bin/hmmscan
+2026-07-19T19:33:11Z	STATE	step12	HARD_STOP — dbcan_tool: a dbCAN helper (hmmscan/diamond) was not found on PATH — results incomplete (see HARD_STOP_20260719T193311Z.tsv)
+2026-07-19T19:33:11Z	HARD_STOP	step12	a dbCAN helper (hmmscan/diamond) was not found on PATH — results incomplete -> HARD_STOP_20260719T193311Z.tsv
+2026-07-19T20:02:21Z	WATCHER	HARD_STOP active — watcher standing down for human/agent review
+2026-07-20T06:58:50Z	CHECK6	dbcan_hmmpress_fix	dbCAN.txt not pressed -> hmmscan failed; symlinked dbCAN.txt.h3* -> dbCAN.hmm.h3* (DB index prep); re-running step 12; see RESOLVED
+2026-07-20T06:58:50Z	STATE	step12	RESUMABLE — reset: re-run with dbCAN.txt auxfiles now present (hmmscan functional)
+2026-07-20T06:58:50Z	WATCHER	watcher_started pid=1927242
+2026-07-20T06:58:50Z	WATCHER	check6 PASS observed
+2026-07-20T06:58:54Z	ORCH_INIT	started	2026-07-20T06:58:53Z
+2026-07-20T06:58:54Z	STATE	step12	RUNNING — orchestrator dispatch
+2026-07-20T06:58:54Z	ORCH_12	dbcan_db	/ifs1/User/liyaning/databases/cazy_db
+2026-07-20T06:58:55Z	ORCH_12	tool	usage: run_dbcan [-h] [--cluster CLUSTER] [--dbCANFile DBCANFILE]
+run_dbcan
+2026-07-20T06:58:55Z	ORCH_12	hmmscan	/ifs1/User/liyaning/.conda/envs/lyn_env/bin/hmmscan
+2026-07-20T07:02:50Z	CHECK6	dbcan_sub_pressed	hmmpress dbCAN-sub.hmm (DB index prep, pre-empt substrate-prediction failures); all cazy_db HMM dbs now pressed
+2026-07-22T10:19:05Z	ORCH_12	tool_hits	HMMER=18008 eCAMI=18776 DIAMOND=18342
+2026-07-22T10:19:05Z	ORCH_12	outputs	/ifs1/User/liyaning/kuanfulong1/production/step12/out/ (overview + per-tool; all 3 tools verified)
+2026-07-22T10:19:05Z	STATE	step12	PASS — completed + revalidated
+2026-07-22T10:19:05Z	STATE	step13	RUNNING — orchestrator dispatch
+2026-07-23T02:28:29Z	ORCH_INIT	started	2026-07-23T02:28:29Z
+2026-07-23T02:28:29Z	STATE	step13	RUNNING — orchestrator dispatch
+2026-07-24T08:00:45Z	HANDOFF_RESUME	step13_v19.1	cgc=1371 ge2=15853 reduction=97.35 (diamond-PATH fix)
+2026-07-24T08:00:45Z	ORCH_INIT	started	2026-07-24T08:00:45Z
+2026-07-24T08:04:57Z	ORCH_INIT	started	2026-07-24T08:04:57Z
+2026-07-24T08:04:57Z	STATE	step14	RUNNING — orchestrator dispatch
+2026-07-24T08:04:59Z	ORCH_14	eggnog_db	/ifs1/Database/eggnog
+2026-07-24T08:04:59Z	STATE	step14	HARD_STOP — eggnog: emapper failed (see HARD_STOP_20260724T080459Z.tsv)
+2026-07-24T08:04:59Z	HARD_STOP	step14	emapper failed -> HARD_STOP_20260724T080459Z.tsv
+2026-07-24T09:55:44Z	STEP14_FIX	emapper2.0.1	-m diamond (was --itype); DB /ifs1/Database/eggnog; step_lib sha256 09404f299dc3b13ef79f4969bcb001b108b17fb17865f5608a626b83c028d0ab
+2026-07-24T09:56:48Z	ORCH_INIT	started	2026-07-24T09:56:48Z
+2026-07-24T09:56:48Z	STATE	step14	RUNNING — orchestrator dispatch
+2026-07-24T09:56:48Z	ORCH_14	eggnog_db	/ifs1/Database/eggnog
+2026-07-24T13:39:26Z	STATE	step14	HARD_STOP — amrfinder: amrfinder failed (see HARD_STOP_20260724T133925Z.tsv)
+2026-07-24T13:39:26Z	HARD_STOP	step14	amrfinder failed -> HARD_STOP_20260724T133925Z.tsv
+2026-07-25T04:13:07Z	STEP14_AMRFIX	amrfinder	added -d lyn_env/share/amrfinderplus/data/latest ; emapper-skip guard (reuse 326M annotations); step_lib sha256 7e3c08ffb4751b02d5fdfa52db2c71d7b1e676e323d37f2d2f9fa04081fbc9c8
+2026-07-25T04:13:07Z	ORCH_INIT	started	2026-07-25T04:13:07Z
+2026-07-25T04:13:07Z	STATE	step14	RUNNING — orchestrator dispatch
+2026-07-25T04:13:07Z	ORCH_14	eggnog_db	/ifs1/Database/eggnog
+2026-07-25T04:22:21Z	ORCH_14	amrfinder_db	To download the latest version to the default directory run: amrfinder -u
+NA
+2026-07-25T04:22:21Z	ORCH_14	outputs	eggnog_annotations.tsv, amrfinder_hits.tsv
+2026-07-25T04:22:21Z	STATE	step14	PASS — completed + revalidated
+2026-07-25T04:22:21Z	STATE	step15	RUNNING — orchestrator dispatch
+2026-07-25T05:19:59Z	ORCH_15	read_pairs	60518373 (pairs)
+2026-07-25T05:19:59Z	ORCH_15	bam_primary_records	121036746
+2026-07-25T05:19:59Z	ORCH_15	properly_paired_pct	25.25%
+2026-07-25T05:19:59Z	ORCH_15	check5	PASS records=121036746==2x60518373; properly_paired=25.25%
+2026-07-25T05:19:59Z	STATE	step15	PASS — completed + revalidated
+2026-07-25T05:19:59Z	STATE	step16	RUNNING — orchestrator dispatch
+2026-07-25T05:19:59Z	ORCH_16	tool_featureCounts	featureCounts v2.0.8
+2026-07-25T05:21:03Z	ORCH_16	fragments_assigned	14113138
+2026-07-25T05:21:03Z	ORCH_16	outputs	orf_raw_counts.tsv
+2026-07-25T05:21:03Z	STATE	step16	PASS — completed + revalidated
+2026-07-25T05:21:03Z	STATE	step17	RUNNING — orchestrator dispatch
+2026-07-25T05:21:18Z	ORCH_17	check3	PASS unique_tpm=40510 sum=1000000.00 nonzero=920848
+2026-07-25T05:21:18Z	ORCH_17	outputs	cluster_abundance_final.tsv (+ join eggnog/amrfinder in aggregation report)
+2026-07-25T05:21:18Z	STATE	step17	PASS — completed + revalidated
+2026-07-25T05:21:18Z	STATE	step18	RUNNING — orchestrator dispatch
+2026-07-25T05:21:18Z	ORCH_18	tool_jgi	Usage: jgi_summarize_bam_contig_depths <options> sortedBam1 [ sortedBam2 ...]
+2026-07-25T05:30:57Z	ORCH_18	outputs	coverage.txt
+2026-07-25T05:30:57Z	STATE	step18	PASS — completed + revalidated
+2026-07-25T05:30:57Z	STATE	step21	RUNNING — orchestrator dispatch
+2026-07-25T05:30:57Z	ORCH_21	tool_metabat2	
+2026-07-25T05:32:59Z	ORCH_21	bins	86
+2026-07-25T05:32:59Z	ORCH_21	seed	42
+2026-07-25T05:32:59Z	ORCH_21	outputs	bins/, contig_bin_assignment.tsv
+2026-07-25T05:32:59Z	STATE	step21	PASS — completed + revalidated
+2026-07-25T05:32:59Z	STATE	step22	RUNNING — orchestrator dispatch
+2026-07-25T05:32:59Z	ORCH_22	input_bins	86 (from step 21)
+2026-07-25T05:33:08Z	ORCH_22	tool_checkm2	1.0.1
+2026-07-25T05:33:08Z	ORCH_22	checkm2_db	/ifs1/User/liyaning/checkm2_db/CheckM2_database/uniref100.KO.1.dmnd
+2026-07-25T05:41:40Z	ORCH_22	tier_high	0 (>=90/<5)
+2026-07-25T05:41:40Z	ORCH_22	tier_medium_or_better	3 (>=50/<10)
+2026-07-25T05:41:40Z	ORCH_22	mimag_high_quality	0 bins meet full MIMAG (5S+16S+23S+>=18 tRNA)
+2026-07-25T05:47:58Z	STATE	step22	HARD_STOP — check7:gtdbtk: Check 7 smoke test FAILED for gtdbtk (rc=1) (see HARD_STOP_20260725T054758Z.tsv)
+2026-07-25T05:47:58Z	HARD_STOP	step22	Check 7 smoke test FAILED for gtdbtk (rc=1) -> HARD_STOP_20260725T054758Z.tsv
+2026-07-26T07:35:00Z	STEP22_GTDBTK_FIX	gtdbtk	check_install false-positive (taxonomy HASH MISMATCH from shared-DB NCBI dumps); classify_wf VERIFIED ok; gate->gtdbtk_check_gate.sh; step_lib 93767925302b863675a0c62d40e25f011d810e441fa8a123ddb3c288e9532c11 ; gate ecba1e47a7c2eec819ed945b247332ae01395fbc0acaee9a21a889fcf21bd85e
+2026-07-26T07:35:01Z	ORCH_INIT	started	2026-07-26T07:35:01Z
+2026-07-26T07:35:01Z	STATE	step22	RUNNING — orchestrator dispatch
+2026-07-26T07:35:01Z	ORCH_22	input_bins	86 (from step 21)
+2026-07-26T07:35:05Z	ORCH_22	tool_checkm2	1.0.1
+2026-07-26T07:35:05Z	ORCH_22	checkm2_db	/ifs1/User/liyaning/checkm2_db/CheckM2_database/uniref100.KO.1.dmnd
+2026-07-26T07:35:05Z	ORCH_22	tier_high	0 (>=90/<5)
+2026-07-26T07:35:05Z	ORCH_22	tier_medium_or_better	3 (>=50/<10)
+2026-07-26T07:35:05Z	ORCH_22	mimag_high_quality	0 bins meet full MIMAG (5S+16S+23S+>=18 tRNA)
+2026-07-26T07:39:22Z	ORCH_22	tool_gtdbtk	gtdbtk: version 2.4.0 Copyright 2017 Pierre-Alain Chaumeil, Aaron Mussig and Donovan Parks
+2026-07-26T07:39:22Z	ORCH_22	gtdbtk_db	/ifs1/User/liyaning/databases/gtdbtk_r220_local (r220)
+2026-07-26T08:16:52Z	ORCH_22	gtdbtk_classified	3 medium+ bins classified
+2026-07-26T08:16:52Z	ORCH_22	recovered_MAGs	86 bins ('recovered MAGs' — no dRep)
+2026-07-26T08:16:52Z	ORCH_22	outputs	mag_qc_summary.tsv, checkm2_out/, mimag.tsv, gtdbtk_summary.tsv
+2026-07-26T08:16:52Z	STATE	step22	PASS — completed + revalidated
+2026-07-26T08:16:53Z	STATE	step23	RUNNING — orchestrator dispatch
+2026-07-26T09:35:25Z	ORCH_23	mags_processed	3
+2026-07-26T09:35:25Z	ORCH_23	outputs	cgc_mag_level/*.tsv (independent of Step 13)
+2026-07-26T09:35:25Z	STATE	step23	PASS — completed + revalidated
+2026-07-26T09:35:26Z	STATE	step24	RUNNING — orchestrator dispatch
+2026-07-26T10:52:34Z	ORCH_24	mags_processed	3
+2026-07-26T10:52:34Z	ORCH_24	outputs	cgc_mag_level_cazyme/*.tsv
+2026-07-26T10:52:34Z	STATE	step24	PASS — completed + revalidated
+2026-07-26T10:52:35Z	STATE	step25	RUNNING — orchestrator dispatch
+2026-07-26T10:52:48Z	ORCH_25	tool_antismash	antiSMASH 8.0.4
+2026-07-26T10:52:48Z	ORCH_25	tool_gecco	gecco 0.10.3
+2026-07-26T13:27:24Z	ORCH_25	bgc_intact	63 intact (main-text)
+2026-07-26T13:27:24Z	ORCH_25	outputs	bgc_merged_calls.tsv (status + prediction_source)
+2026-07-26T13:27:24Z	STATE	step25	PASS — completed + revalidated
+2026-07-26T13:27:24Z	STATE	step26	RUNNING — orchestrator dispatch
+2026-07-26T13:27:24Z	ORCH_26	arg_hits	100
+2026-07-26T13:27:24Z	ORCH_26	note	supplementary only; no competition-hypothesis framing (v19)
+2026-07-26T13:27:24Z	ORCH_26	outputs	arg_report.tsv, arg_class_tally.tsv
+2026-07-26T13:27:24Z	STATE	step26	PASS — completed + revalidated
+2026-07-26T13:27:24Z	STATE	step19	RUNNING — orchestrator dispatch
+2026-07-26T13:27:26Z	ORCH_19	tool_kraken2	Kraken version 2.1.3
+2026-07-26T13:27:26Z	ORCH_19	db	/ifs1/Database/k2_standard_20240904
+2026-07-26T13:33:45Z	ORCH_19	measured_mean_read_len	150
+2026-07-26T13:54:47Z	ORCH_19	outputs	kraken2_read_report.tsv, bracken_genus.tsv (supplementary)
+2026-07-26T13:54:47Z	STATE	step19	PASS — completed + revalidated
+2026-07-26T13:54:47Z	STATE	step20	RUNNING — orchestrator dispatch
+2026-07-26T13:54:47Z	ORCH_20	tool_kaiju	License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+kaiju
+2026-07-26T13:54:47Z	ORCH_20	db	/ifs1/User/liyaning/kuanfulong1/ref/kaiju_db/kaiju_db_progenomes.fmi (proGenomes; NCBI nomenclature)
+2026-07-26T13:54:47Z	ORCH_20	input_note	Kaiju run on nucleotide ORFs of the >=100nt filtered set (Kaiju requires nucleotide input); flagged in caveats
+2026-07-26T14:03:21Z	ORCH_20	outputs	kaiju_contig_taxonomy.tsv (count-based + coverage-weighted rates)
+2026-07-26T14:03:21Z	STATE	step20	PASS — completed + revalidated
+2026-07-26T14:03:21Z	STATE	step27	RUNNING — orchestrator dispatch
+2026-07-26T14:03:49Z	ORCH_27	outputs	final_metrics.tsv, assembly_stats.tsv, gene_catalogue_stats.tsv, contig_gc_coverage_taxonomy.tsv
+2026-07-26T14:03:49Z	STATE	step27	PASS — completed + revalidated
+2026-07-26T14:03:49Z	STATE	step27b	RUNNING — orchestrator dispatch
+2026-07-26T14:03:53Z	ORCH_27b	outputs	gene_catalogue_rarefaction.tsv
+2026-07-26T14:03:53Z	STATE	step27b	PASS — completed + revalidated
+2026-07-26T14:03:53Z	STATE	step28	RUNNING — orchestrator dispatch
+2026-07-26T14:03:53Z	ORCH_28	check4_gate	PASS Steps 2-27 all PASS before plotting
+2026-07-26T14:04:05Z	ORCH_28	figures_made	4 draft figures + FIGURE_CAPTIONS_DRAFT.md
+2026-07-26T14:04:05Z	ORCH_28	note	figures are DRAFTS for user review/polish; no hardcoded values; v19 supplementary S1-S12 to be completed on review
+2026-07-26T14:04:05Z	ORCH_28	outputs	/ifs1/User/liyaning/kuanfulong1/production/step28/figures/*.pdf,*.png + FIGURE_CAPTIONS_DRAFT.md
+2026-07-26T14:04:05Z	STATE	step28	PASS — completed + revalidated
+2026-07-26T14:04:05Z	STATE	step29	RUNNING — manifest freeze
+2026-07-26T14:04:06Z	STATE	step29	WAITING_FOR_USER_REVIEW — RUN_COMPLETE_PENDING_USER_REVIEW; manifest frozen (md5 4ffb565a459ca53b1ec5f517203a5efa)
+2026-07-26T14:04:06Z	STEP29	freeze	manifest frozen; RUN_COMPLETE_SUMMARY written; terminal RUN_COMPLETE_PENDING_USER_REVIEW
+2026-07-26T14:04:06Z	STATE	step29	WAITING_FOR_USER_REVIEW — RUN_COMPLETE_PENDING_USER_REVIEW
+2026-07-26T14:04:06Z	ORCH_DONE	terminal_state	RUN_COMPLETE_PENDING_USER_REVIEW

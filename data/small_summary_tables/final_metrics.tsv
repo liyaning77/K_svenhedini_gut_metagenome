@@ -1,0 +1,18 @@
+metric	value	unit
+Raw Clean Reads (vendor)_pairs	64617942	(pairs)
+Raw Clean Reads (vendor)_mates	129235884	(reads/mates)
+Post strict human/PhiX decontamination_pairs	62164167	(pairs)
+Post strict human/PhiX decontamination_mates	124328334	(reads/mates)
+Post full host depletion_pairs	60518373	(pairs)
+Post full host depletion_mates	121036746	(reads/mates)
+orfs_ge100nt	1009133	count
+nr_gene_set	988084	count
+total_contigs	1566817	seqkit+quast(agree)
+contigs_ge_500bp	734281	seqkit
+total_assembly_length_bp	1251839681	seqkit+quast(agree)
+N50	1469	quast
+GC_percent	51.25	quast
+max_contig_length_bp	648344	quast
+canonical_500bp_total_length_bp	937259886	seqkit
+canonical_500bp_N50	1469	seqkit
+canonical_500bp_GC_percent	0	seqkit

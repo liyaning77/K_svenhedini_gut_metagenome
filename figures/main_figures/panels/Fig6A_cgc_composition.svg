@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="414.128935pt" height="147.222023pt" viewBox="0 0 414.128935 147.222023" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-03T16:39:48.258112</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 147.222023 
+L 414.128935 147.222023 
+L 414.128935 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 4.106328 122.111398 
+L 406.12995 122.111398 
+L 406.12995 27.863397 
+L 4.106328 27.863397 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m01e3239b46" d="M 0 0 
+L 0 2.4 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m01e3239b46" x="4.106328" y="122.111398" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="4.106328" y="133.08421" transform="rotate(-0 4.106328 133.08421)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m01e3239b46" x="84.511053" y="122.111398" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="84.511053" y="133.08421" transform="rotate(-0 84.511053 133.08421)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m01e3239b46" x="164.915777" y="122.111398" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.915777" y="133.08421" transform="rotate(-0 164.915777 133.08421)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m01e3239b46" x="245.320501" y="122.111398" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="245.320501" y="133.08421" transform="rotate(-0 245.320501 133.08421)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m01e3239b46" x="325.725226" y="122.111398" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="325.725226" y="133.08421" transform="rotate(-0 325.725226 133.08421)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m01e3239b46" x="406.12995" y="122.111398" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="406.12995" y="133.08421" transform="rotate(-0 406.12995 133.08421)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="205.118139" y="143.609522" transform="rotate(-0 205.118139 143.609522)">% of 1,371 CGCs (mutually exclusive component combinations)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 4.106328 122.111398 
+L 406.12995 122.111398 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 4.106328 103.261797 
+L 354.227557 103.261797 
+L 354.227557 46.712997 
+L 4.106328 46.712997 
+z
+" clip-path="url(#pfa5693bced)" style="fill: #0072b2"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(159.454083 73.139604)">CAZyme+TC</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(158.438818 80.248629)">1,194 (87.1%)</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 354.227557 103.261797 
+L 389.708854 103.261797 
+L 389.708854 46.712997 
+L 354.227557 46.712997 
+z
+" clip-path="url(#pfa5693bced)" style="fill: #009e73"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 389.708854 103.261797 
+L 399.385571 103.261797 
+L 399.385571 46.712997 
+L 389.708854 46.712997 
+z
+" clip-path="url(#pfa5693bced)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 399.385571 103.261797 
+L 406.12995 103.261797 
+L 406.12995 46.712997 
+L 399.385571 46.712997 
+z
+" clip-path="url(#pfa5693bced)" style="fill: #cc79a7"/>
+   </g>
+   <g id="legend_1">
+    <g id="patch_8">
+     <path d="M 94.832944 9.470469 
+L 101.332944 9.470469 
+L 101.332944 4.920469 
+L 94.832944 4.920469 
+z
+" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="104.582944" y="9.470469" transform="rotate(-0 104.582944 9.470469)">CAZyme+TC  (1,194, 87.1%)</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 94.832944 18.779687 
+L 101.332944 18.779687 
+L 101.332944 14.229687 
+L 94.832944 14.229687 
+z
+" style="fill: #009e73; stroke: #009e73; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="104.582944" y="18.779687" transform="rotate(-0 104.582944 18.779687)">CAZyme+TC+STP  (121, 8.8%)</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 206.257163 9.470469 
+L 212.757163 9.470469 
+L 212.757163 4.920469 
+L 206.257163 4.920469 
+z
+" style="fill: #e69f00; stroke: #e69f00; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="216.007163" y="9.470469" transform="rotate(-0 216.007163 9.470469)">CAZyme+TC+TF  (33, 2.4%)</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 206.257163 18.779687 
+L 212.757163 18.779687 
+L 212.757163 14.229687 
+L 206.257163 14.229687 
+z
+" style="fill: #cc79a7; stroke: #cc79a7; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="216.007163" y="18.779687" transform="rotate(-0 216.007163 18.779687)">CAZyme+TC+TF+STP  (23, 1.7%)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfa5693bced">
+   <rect x="4.106328" y="27.863397" width="402.023622" height="94.248"/>
+  </clipPath>
+ </defs>
+</svg>

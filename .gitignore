@@ -1,0 +1,53 @@
+# ---- Raw / aligned sequencing data (never commit) ----
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.bai
+
+# ---- Large indexes / databases ----
+*.bt2
+*.dmnd
+*.k2d
+*.idx
+*.db
+*.sqlite
+*.fmi
+*.fna
+*.faa
+
+# ---- Archives ----
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# ---- Transient / logs ----
+*.tmp
+*.log
+*.err
+*.out
+.DS_Store
+__pycache__/
+*.pyc
+
+# ---- Secrets / credentials (defense in depth) ----
+.env
+*.key
+*.pem
+id_rsa
+id_rsa.pub
+.ssh/
+
+# ---- Do NOT ignore curated small provenance/data tables ----
+!provenance/*.tsv
+!config/*.tsv
+!data/**/*.tsv
+!data/**/*.csv
+!data/**/*.xlsx
+!online_resource_tables/*.tsv
+!online_resources/*.tsv
