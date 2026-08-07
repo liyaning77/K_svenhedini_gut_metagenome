@@ -1,10 +1,11 @@
 {
   "title": "Kronopolites svenhedini gut metagenome — reproducibility repository",
   "description": "Code, curated provenance tables, small figure source-data tables, final figures (1-7) and Online Resources (1-13) for the shotgun gut-content metagenomic analysis of the leaf-chafer beetle Kronopolites svenhedini (one pooled library from ten non-fasted adults). Raw reads: NCBI BioProject PRJNA1473557 / BioSample SAMN60564656. Excludes raw/clean FASTQ, BAM/SAM, and large third-party reference databases.",
-  "upload_type": "software",
+  "upload_type": "dataset",
   "access_right": "open",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.0.2",
+  "publication_date": "2026-08-07",
   "keywords": [
     "metagenomics",
     "Kronopolites svenhedini",
@@ -16,23 +17,27 @@
   ],
   "creators": [
     {
-      "name": "PENDING, PENDING",
-      "affiliation": "PENDING"
+      "name": "Li, Yaning"
+    },
+    {
+      "name": "Dong, Yan"
+    },
+    {
+      "name": "Wang, Jiajia"
     }
   ],
   "related_identifiers": [
     {
-      "identifier": "PRJNA1473557",
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473557",
       "relation": "isSupplementTo",
-      "scheme": "other",
+      "scheme": "url",
       "resource_type": "dataset"
     },
     {
-      "identifier": "SAMN60564656",
+      "identifier": "https://www.ncbi.nlm.nih.gov/biosample/SAMN60564656",
       "relation": "isSupplementTo",
-      "scheme": "other",
+      "scheme": "url",
       "resource_type": "dataset"
     }
-  ],
-  "notes": "SRA run accession, corresponding-author details, Zenodo DOI, and collection-permit/voucher metadata are PENDING and will be completed before public release."
+  ]
 }

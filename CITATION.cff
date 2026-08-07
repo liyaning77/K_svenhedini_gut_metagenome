@@ -1,33 +1,32 @@
-cff-version: 1.2.0
+cff-version: 1.1.0
 message: "If you use this repository, please cite the manuscript and this archive."
 title: "Kronopolites svenhedini gut metagenome — reproducibility repository"
 abstract: >-
   Code, curated provenance tables, figure source data, final figures and Online
   Resources for the shotgun gut-content metagenomic analysis of the leaf-chafer
   beetle Kronopolites svenhedini (one pooled library from ten non-fasted adults).
-type: software
 authors:
-  - family-names: "PENDING"
-    given-names: "PENDING"
-    affiliation: "PENDING"
-    # Corresponding-author details to be completed before public release.
+  - family-names: "Li"
+    given-names: "Yaning"
+  - family-names: "Dong"
+    given-names: "Yan"
+  - family-names: "Wang"
+    given-names: "Jiajia"
 keywords:
   - metagenomics
   - Kronopolites svenhedini
-  - gut microbiome
+  - insect gut microbiome
   - CAZyme
   - carbohydrate-gene cluster
   - metagenome-assembled genome
+  - reproducibility
 license: MIT
-version: "1.0.0"
-date-released: "2026-08-06"
+version: "1.0.2"
+date-released: 2026-08-07
 identifiers:
-  - type: other
-    value: "NCBI BioProject PRJNA1473557"
-    description: "BioProject accession"
-  - type: other
-    value: "NCBI BioSample SAMN60564656"
-    description: "BioSample accession"
-  - type: doi
-    value: "PENDING"
-    description: "Zenodo repository DOI (to be added on release)"
+  - type: url
+    value: "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473557"
+    description: "NCBI BioProject accession PRJNA1473557"
+  - type: url
+    value: "https://www.ncbi.nlm.nih.gov/biosample/SAMN60564656"
+    description: "NCBI BioSample accession SAMN60564656"
