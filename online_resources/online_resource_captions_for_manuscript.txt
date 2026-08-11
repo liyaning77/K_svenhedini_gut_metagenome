@@ -6,7 +6,7 @@ Online Resource 1. Database manifest and contig-disposition provenance for conti
     3 sheets: database_manifest, contig_disposition, reproducibility_notes. Two-pass Path-B classifier; disposition reconciles to 734,281 contigs.
 
 Online Resource 2. Software versions, source logs and key command-line parameters.
-    Versions verified from binaries (Kraken2 2.1.3, Bracken 2.9, Kaiju 1.10.0, MetaBAT2 2.15, MaxBin2 2.2.7, SemiBin2 1.5.1, dbCAN3 3.0.6). Includes the dbCAN3 CGC-Finder row (command, dbCAN3 version, inputs, --cgc_dis=2 null-gene rule, --cgc_sig_genes=tp signature set, 2-kb internal/edge criterion). MaxBin2/SemiBin2 exploratory-only.
+    3 sheets: sequencing_QC_report (vendor QC for sample Dms01), software_versions, notes. Versions verified from binaries (Kraken2 2.1.3, Bracken 2.9, Kaiju 1.10.0, MetaBAT2 2.15, MaxBin2 2.2.7, SemiBin2 1.5.1, dbCAN3 3.0.6, antiSMASH 8.0.4, GECCO 0.10.3, eggNOG-mapper 2.0.1/DIAMOND 2.1.9.163). Full commands, DB/model versions and non-default parameters for antiSMASH (3 medium+ MAGs), GECCO (contigs >=1 kb), eggNOG-mapper, and the dbCAN3 CGC-Finder row (--cgc_dis=2, --cgc_sig_genes=tp, 2-kb internal/edge criterion). Also documents the Kaiju ORF->contig aggregation rules (total-ORF-length denominator; >50% length-weighted majority; genus/species unanimity; no cross-rank fallback) and the eCAMI union-prefilter validation (100% concordance scoped to the >=2-of-3 consensus catalogue; 15-contig/9-CGC pilot). MaxBin2/SemiBin2 exploratory-only.
 
 Online Resource 3. Complementary read-pair- and ORF-based taxonomic classification coverage.
     Kraken2 (read pairs) and Kaiju (ORFs) shown on separate axes/denominators, not a shared quantitative axis.
@@ -33,13 +33,13 @@ Online Resource 10. All-domain read-based abundance of the phyla shown in the ta
     All-domain Bracken abundance for the phyla in the taxon-labelled CAZyme panel.
 
 Online Resource 11. Quality-gate metrics for the two bins from the exploratory multi-binner pass.
-    Internal quality-gate metrics for the 2 accepted post hoc (exploratory) MAGs; separate from the frozen 86-bin/3-MAG production set.
+    Internal quality-gate metrics for the 2 accepted post hoc (exploratory) MAGs plus skani v0.3.2 dereplication provenance (command; the ANI>=99% + mutual-AF>=25% redundancy rule; mb.002 and SemiBin_23 both non-redundant carry-forward with no qualifying edge). Separate from the frozen 86-bin/3-MAG production set.
 
 Online Resource 12. Biosynthetic gene cluster candidate screening.
     82 candidate regions (GECCO+antiSMASH). CAVEAT: GECCO emits hard-coded 'intact' status; 'intact' = candidate region, not a validated complete cluster (flagged on README sheet).
 
 Online Resource 13. Antimicrobial resistance marker catalogue.
-    100 AMR hits; AMRFinderPlus v4.2.7, DB 2026-03-24.1, protein-only search.
+    100 AMR protein-hit rows (100 unique proteins, 30 unique gene symbols); 100 AMR, 0 stress-response, 0 virulence, 0 other; 28 partial and 0 exact protein matches. AMRFinderPlus v4.2.7, DB 2026-03-24.1, protein-only search. Sheets: AMR_summary, AMR_markers (full hit-level table), README_provenance.
 
 ========================================================================
 Note: old Supplementary Figure/Table S-numbers are intentionally NOT used in these
