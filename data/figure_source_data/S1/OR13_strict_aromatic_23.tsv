@@ -1,0 +1,24 @@
+module	name	status	steps_satisfied	steps_total
+M00418	Toluene degradation, anaerobic, toluene => benzoyl-CoA	partial	3	6
+M00419	Cymene degradation, p-cymene => p-cumate	partial	1	3
+M00534	Naphthalene degradation, naphthalene => salicylate	undetected	0	6
+M00537	Xylene degradation, xylene => methylbenzoate	partial	2	3
+M00538	Toluene degradation, toluene => benzoate	partial	2	3
+M00539	Cumate degradation, p-cumate => 2-oxopent-4-enoate + 2-methylpropanoate	partial	2	5
+M00540	Benzoate degradation, cyclohexanecarboxylic acid =>pimeloyl-CoA	partial	4	5
+M00541	Benzoyl-CoA degradation, benzoyl-CoA => 3-hydroxypimeloyl-CoA	partial	2	4
+M00543	Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate	partial	1	4
+M00544	Carbazole degradation, carbazole => 2-oxopent-4-enoate + anthranilate	partial	2	3
+M00545	Trans-cinnamate degradation, trans-cinnamate => acetyl-CoA	complete	6	6
+M00547	Benzene/toluene degradation, benzene => catechol / toluene => 3-methylcatechol	undetected	0	2
+M00548	Benzene degradation, benzene => catechol	complete	1	1
+M00551	Benzoate degradation, benzoate => catechol / methylbenzoate => methylcatechol	partial	1	2
+M00568	Catechol ortho-cleavage, catechol => 3-oxoadipate	complete	4	4
+M00569	Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA	complete	5	5
+M00623	Phthalate degradation, phthalate => protocatechuate	complete	3	3
+M00624	Terephthalate degradation, terephthalate => 3,4-dihydroxybenzoate	partial	1	2
+M00636	Phthalate degradation, phthalate => protocatechuate	partial	2	3
+M00637	Anthranilate degradation, anthranilate => catechol	complete	1	1
+M00638	Salicylate degradation, salicylate => gentisate	complete	1	1
+M00878	Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA	complete	7	7
+M00915	Caffeine degradation, caffeine => xanthine	partial	1	3

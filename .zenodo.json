@@ -1,6 +1,6 @@
 {
   "title": "Kronopolites svenhedini gut metagenome — reproducibility repository",
-  "description": "Code, curated provenance tables, small figure source-data tables, final figures (1-7) and Online Resources (1-13) for the shotgun gut-content metagenomic analysis of the leaf-chafer beetle Kronopolites svenhedini (one pooled library from ten non-fasted adults). Raw reads: NCBI BioProject PRJNA1473557 / BioSample SAMN60564656. Excludes raw/clean FASTQ, BAM/SAM, and large third-party reference databases.",
+  "description": "Code, curated provenance tables, small figure source-data tables, final figures (1-7) and Online Resources (1-13) for the shotgun gut-content metagenomic analysis of the millipede Kronopolites svenhedini (one pooled library from ten non-fasted adults). Raw reads: NCBI BioProject PRJNA1473557 / BioSample SAMN60564656. Excludes raw/clean FASTQ, BAM/SAM, and large third-party reference databases.",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "MIT",
@@ -17,13 +17,16 @@
   ],
   "creators": [
     {
-      "name": "Li, Yaning"
+      "name": "Li, Yaning",
+      "affiliation": "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China; School of Life Sciences, Anhui University, Hefei, Anhui, China"
     },
     {
-      "name": "Dong, Yan"
+      "name": "Dong, Yan",
+      "affiliation": "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China"
     },
     {
-      "name": "Wang, Jiajia"
+      "name": "Wang, Jiajia",
+      "affiliation": "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China"
     }
   ],
   "related_identifiers": [

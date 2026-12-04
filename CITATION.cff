@@ -1,17 +1,30 @@
-cff-version: 1.1.0
+cff-version: 1.2.0
 message: "If you use this repository, please cite the manuscript and this archive."
 title: "Kronopolites svenhedini gut metagenome — reproducibility repository"
 abstract: >-
   Code, curated provenance tables, figure source data, final figures and Online
-  Resources for the shotgun gut-content metagenomic analysis of the leaf-chafer
-  beetle Kronopolites svenhedini (one pooled library from ten non-fasted adults).
+  Resources for the shotgun gut-content metagenomic analysis of the millipede
+  Kronopolites svenhedini (one pooled library from ten non-fasted adults).
+type: dataset
 authors:
   - family-names: "Li"
     given-names: "Yaning"
+    affiliation: "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China; School of Life Sciences, Anhui University, Hefei, Anhui, China"
   - family-names: "Dong"
     given-names: "Yan"
+    affiliation: "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China"
   - family-names: "Wang"
     given-names: "Jiajia"
+    affiliation: "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China"
+contact:
+  - family-names: "Dong"
+    given-names: "Yan"
+    affiliation: "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China"
+    email: "dongyan_bio@126.com"
+  - family-names: "Wang"
+    given-names: "Jiajia"
+    affiliation: "School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China"
+    email: "wjchuzhou@163.com"
 keywords:
   - metagenomics
   - Kronopolites svenhedini

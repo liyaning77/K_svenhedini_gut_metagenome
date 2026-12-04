@@ -58,8 +58,8 @@ A **v19.2 post-hoc exploratory branch** re-ran multi-binner refinement (MaxBin2,
 purely for exploration; it does **not** contribute to the frozen 86-bin / 3-MAG production
 count. This distinction is preserved throughout the provenance tables and Online Resources.
 
-Every tool version and verbatim command line is recorded in
-`config/software_versions_and_commands.tsv` (and Online Resource 2).
+Recorded software versions and command lines are summarized in
+`config/software_versions_and_commands.tsv`. [Online Resource 2](online_resources/Online_Resource_02_software_versions_and_commands.xlsx) documents the revised evidence and remaining gaps.
 
 ---
 
@@ -134,6 +134,8 @@ remain available for historical audit. Earlier BGC and AMR tables use different 
 numbering. The revised index is the entry point for the current files.
 
 The production pipeline and its audit scripts document the original analysis.
+See the [revision rendering instructions](scripts/figures/revision_20261203/) for
+Figures 1, 3 and 7, Supplementary Figure S1, and the Figure 6 SVG export.
 Earlier figure and resource builders in `scripts/figures/` and `scripts/online_resources/`
 reproduce earlier outputs and should be run in a separate workspace. They can overwrite
 files or recreate superseded Online Resource numbers.
