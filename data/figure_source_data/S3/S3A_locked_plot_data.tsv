@@ -1,0 +1,4 @@
+panel	category	evidence_layer	plot_metric	plot_value_exact	plot_value_rounded_integer	independent_gene_ids	non_exclusive_categories	status
+S3A_candidate	Cellulose	family_level_candidate	assignment-weighted DNA-derived TPM	706.956980	707	663	yes	candidate_not_promoted
+S3A_candidate	Hemicellulose	family_level_candidate	assignment-weighted DNA-derived TPM	2174.960114	2175	2373	yes	candidate_not_promoted
+S3A_candidate	Pectin	family_level_candidate	assignment-weighted DNA-derived TPM	977.341949	977	1062	yes	candidate_not_promoted

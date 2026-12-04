@@ -1,0 +1,7 @@
+panel	display_group	existing_value	classification_logic	affected_by_cellulose_substring_bug	remaining_caveat
+S3B	Pectin metabolism	5457.519168	explicit PECTIN_KOS set and PECTIN_PATHS set	no	identifier-weighted/non-unique; not independent genes; do not add to family-level pectin TPM
+S3B	Fermentation	3311.166312	explicit FERMENT_KOS set	no	identifier-weighted/non-unique; not independent genes
+S3C	aromatic_initial_transformation (KO)	239.064508	explicit curated aromatic KO/pathway sets; KO and EC layers retained separately	no	non-unique identifier-weighted TPM; KO and EC layers must not be summed
+S3C	aromatic_initial_transformation (EC)	166.346748	explicit curated aromatic KO/pathway sets; KO and EC layers retained separately	no	non-unique identifier-weighted TPM; KO and EC layers must not be summed
+S3C	aromatic_ring_cleavage (KO)	11807.563851	explicit curated aromatic KO/pathway sets; KO and EC layers retained separately	no	non-unique identifier-weighted TPM; KO and EC layers must not be summed
+S3C	aromatic_ring_cleavage (EC)	8483.288476	explicit curated aromatic KO/pathway sets; KO and EC layers retained separately	no	non-unique identifier-weighted TPM; KO and EC layers must not be summed

@@ -1,7 +1,7 @@
 # KEGG pathway selection rule for the main figure (Figure 3)
 
 **Project:** *Kronopolites svenhedini* gut metagenome (`kuanfulong1`), SOP v19.1.
-**Deliverables:** `Online_Resource_full_KEGG_pathway_statistics.tsv` / `.xlsx` (this folder).
+**Current deliverable:** [Online Resource 7 workbook](../online_resources/Online_Resource_07_full_KEGG_pathway_statistics.xlsx).
 **Authoritative selection record:** `figures_v5_1_final_audit_caption_fix/data/fig3_ecological_modules_audit.tsv`.
 
 ## 1. What is counted, and over what denominator

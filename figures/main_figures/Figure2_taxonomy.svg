@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="550.065387pt" height="354.072107pt" viewBox="0 0 550.065387 354.072107" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="425.19685pt" viewBox="0 0 481.889764 425.19685" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Biologia Figure 2 revised</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-08-03T16:39:54.277032</dc:date>
+    <dc:title>Biologia Figure 2 revised</dc:title>
+    <dc:date>2026-11-26T17:51:31.104540</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -21,1188 +23,804 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 354.072107 
-L 550.065387 354.072107 
-L 550.065387 0 
+   <path d="M 0 425.19685 
+L 481.889764 425.19685 
+L 481.889764 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 98.924 69.528559 
-L 500.947622 69.528559 
-L 500.947622 22.723044 
-L 98.924 22.723044 
+    <path d="M 98.787402 81.973987 
+L 469.84252 81.973987 
+L 469.84252 34.015748 
+L 98.787402 34.015748 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
+      <path d="M 98.787402 81.973987 
+L 98.787402 34.015748 
+" clip-path="url(#p90641a3f73)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
       <defs>
-       <path id="ma89b38e64b" d="M 0 0 
-L 0 2.4 
+       <path id="m3c718506be" d="M 0 0 
+L 0 2.5 
 " style="stroke: #000000; stroke-width: 0.6"/>
       </defs>
       <g>
-       <use xlink:href="#ma89b38e64b" x="98.924" y="69.528559" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="98.787402" y="81.973987" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="98.924" y="80.501372" transform="rotate(-0 98.924 80.501372)">0</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="98.787402" y="93.798206" transform="rotate(-0 98.787402 93.798206)">0</text>
      </g>
     </g>
     <g id="xtick_2">
-     <g id="line2d_2">
+     <g id="line2d_3">
+      <path d="M 172.998425 81.973987 
+L 172.998425 34.015748 
+" clip-path="url(#p90641a3f73)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
       <g>
-       <use xlink:href="#ma89b38e64b" x="179.328724" y="69.528559" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="172.998425" y="81.973987" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="179.328724" y="80.501372" transform="rotate(-0 179.328724 80.501372)">20</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="172.998425" y="93.798206" transform="rotate(-0 172.998425 93.798206)">20</text>
      </g>
     </g>
     <g id="xtick_3">
-     <g id="line2d_3">
+     <g id="line2d_5">
+      <path d="M 247.209449 81.973987 
+L 247.209449 34.015748 
+" clip-path="url(#p90641a3f73)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
       <g>
-       <use xlink:href="#ma89b38e64b" x="259.733449" y="69.528559" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="247.209449" y="81.973987" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="259.733449" y="80.501372" transform="rotate(-0 259.733449 80.501372)">40</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="247.209449" y="93.798206" transform="rotate(-0 247.209449 93.798206)">40</text>
      </g>
     </g>
     <g id="xtick_4">
-     <g id="line2d_4">
+     <g id="line2d_7">
+      <path d="M 321.420472 81.973987 
+L 321.420472 34.015748 
+" clip-path="url(#p90641a3f73)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
       <g>
-       <use xlink:href="#ma89b38e64b" x="340.138173" y="69.528559" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="321.420472" y="81.973987" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="340.138173" y="80.501372" transform="rotate(-0 340.138173 80.501372)">60</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="321.420472" y="93.798206" transform="rotate(-0 321.420472 93.798206)">60</text>
      </g>
     </g>
     <g id="xtick_5">
-     <g id="line2d_5">
+     <g id="line2d_9">
+      <path d="M 395.631496 81.973987 
+L 395.631496 34.015748 
+" clip-path="url(#p90641a3f73)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
       <g>
-       <use xlink:href="#ma89b38e64b" x="420.542898" y="69.528559" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="395.631496" y="81.973987" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="420.542898" y="80.501372" transform="rotate(-0 420.542898 80.501372)">80</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="395.631496" y="93.798206" transform="rotate(-0 395.631496 93.798206)">80</text>
      </g>
     </g>
     <g id="xtick_6">
-     <g id="line2d_6">
+     <g id="line2d_11">
+      <path d="M 469.84252 81.973987 
+L 469.84252 34.015748 
+" clip-path="url(#p90641a3f73)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
       <g>
-       <use xlink:href="#ma89b38e64b" x="500.947622" y="69.528559" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="469.84252" y="81.973987" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="500.947622" y="80.501372" transform="rotate(-0 500.947622 80.501372)">100</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="469.84252" y="93.798206" transform="rotate(-0 469.84252 93.798206)">100</text>
      </g>
     </g>
     <g id="text_7">
-     <text style="font-size: 7.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="299.935811" y="91.389028" transform="rotate(-0 299.935811 91.389028)">% of input read pairs</text>
+     <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="284.314961" y="104.306019" transform="rotate(-0 284.314961 104.306019)">Share of read pairs entering classification (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2"/>
    <g id="patch_3">
-    <path d="M 98.924 69.528559 
-L 500.947622 69.528559 
-" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 98.787402 81.973987 
+L 469.84252 81.973987 
+" style="fill: none; stroke: #7b858c; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 98.924 57.82718 
-L 249.071118 57.82718 
-L 249.071118 34.424423 
-L 98.924 34.424423 
+    <path d="M 98.787402 69.330452 
+L 237.368454 69.330452 
+L 237.368454 46.659284 
+L 98.787402 46.659284 
 z
-" clip-path="url(#pb71d091577)" style="fill: #0072b2"/>
+" clip-path="url(#p90641a3f73)" style="fill: #0072b2"/>
    </g>
    <g id="patch_5">
-    <path d="M 249.071118 57.82718 
-L 500.947622 57.82718 
-L 500.947622 34.424423 
-L 249.071118 34.424423 
+    <path d="M 237.368454 69.330452 
+L 469.84252 69.330452 
+L 469.84252 46.659284 
+L 237.368454 46.659284 
 z
-" clip-path="url(#pb71d091577)" style="fill: #8a8a8a"/>
+" clip-path="url(#p90641a3f73)" style="fill: #8a8a8a"/>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(157.464434 40.396083)">Classified</text>
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(156.482247 47.935958)">22,602,302</text>
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(161.743184 55.475833)">(37.3%)</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; fill: #ffffff" transform="translate(149.182928 56.653618)">Classified</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; fill: #ffffff" transform="translate(131.832928 64.269243)">22,602,302  (37.3%)</text>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(354.392183 40.396083)">Unclassified</text>
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(357.494058 47.935958)">37,916,071</text>
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(362.754995 55.475833)">(62.7%)</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; fill: #ffffff" transform="translate(330.042987 56.653618)">Unclassified</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; fill: #ffffff" transform="translate(317.360487 64.269243)">37,916,071  (62.7%)</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #222222" x="90.883528" y="7.9575" transform="rotate(-0 90.883528 7.9575)">(A)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="78.37937" y="20.132145" transform="rotate(-0 78.37937 20.132145)">a</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 7.8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="299.935811" y="16.723044" transform="rotate(-0 299.935811 16.723044)">Kraken2 read-pair classification (denominator = 60,518,373 read pairs)</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="98.787402" y="20.300505" transform="rotate(-0 98.787402 20.300505)">Classified and unclassified read pairs</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #5f6b73" x="98.787402" y="28.974921" transform="rotate(-0 98.787402 28.974921)">Denominator: all 60,518,373 read pairs entering the classification analysis</text>
    </g>
   </g>
   <g id="axes_2">
    <g id="patch_6">
-    <path d="M 98.924 288.835044 
-L 259.733449 288.835044 
-L 259.733449 122.750959 
-L 98.924 122.750959 
+    <path d="M 98.787402 301.889764 
+L 264.579343 301.889764 
+L 264.579343 132.945966 
+L 98.787402 132.945966 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_7">
-     <g id="line2d_7">
-      <g>
-       <use xlink:href="#ma89b38e64b" x="98.924" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
+     <g id="line2d_13">
+      <path d="M 98.787402 301.889764 
+L 98.787402 132.945966 
+" clip-path="url(#pd432a0c6a8)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
      </g>
-     <g id="text_12">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="98.924" y="299.807857" transform="rotate(-0 98.924 299.807857)">0</text>
-     </g>
-    </g>
-    <g id="xtick_8">
-     <g id="line2d_8">
+     <g id="line2d_14">
       <g>
-       <use xlink:href="#ma89b38e64b" x="141.485391" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="98.787402" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="141.485391" y="299.807857" transform="rotate(-0 141.485391 299.807857)">20</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="98.787402" y="313.713983" transform="rotate(-0 98.787402 313.713983)">0</text>
      </g>
     </g>
-    <g id="xtick_9">
-     <g id="line2d_9">
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 144.840719 301.889764 
+L 144.840719 132.945966 
+" clip-path="url(#pd432a0c6a8)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
       <g>
-       <use xlink:href="#ma89b38e64b" x="184.046782" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="144.840719" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_14">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="184.046782" y="299.807857" transform="rotate(-0 184.046782 299.807857)">40</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="144.840719" y="313.713983" transform="rotate(-0 144.840719 313.713983)">20</text>
      </g>
     </g>
-    <g id="xtick_10">
-     <g id="line2d_10">
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 190.894036 301.889764 
+L 190.894036 132.945966 
+" clip-path="url(#pd432a0c6a8)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
       <g>
-       <use xlink:href="#ma89b38e64b" x="226.608173" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="190.894036" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_15">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="226.608173" y="299.807857" transform="rotate(-0 226.608173 299.807857)">60</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="190.894036" y="313.713983" transform="rotate(-0 190.894036 313.713983)">40</text>
      </g>
     </g>
-    <g id="text_16">
-     <text style="font-size: 7.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="179.328724" y="310.695513" transform="rotate(-0 179.328724 310.695513)">% of bacterial/archaeal read pairs</text>
+    <g id="xtick_10">
+     <g id="line2d_19">
+      <path d="M 236.947353 301.889764 
+L 236.947353 132.945966 
+" clip-path="url(#pd432a0c6a8)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m3c718506be" x="236.947353" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="236.947353" y="313.713983" transform="rotate(-0 236.947353 313.713983)">60</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="181.683372" y="326.221795" transform="rotate(-0 181.683372 326.221795)">Relative abundance (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
     <g id="ytick_1">
-     <g id="line2d_11">
-      <defs>
-       <path id="m4b2f9a2629" d="M 0 0 
-L -2.4 0 
-" style="stroke: #000000; stroke-width: 0.6"/>
-      </defs>
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="276.479112" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_17">
-      <text style="font-size: 7.2px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="93.024" y="279.087987" transform="rotate(-0 93.024 279.087987)">Others</text>
+     <g id="line2d_21"/>
+     <g id="text_18">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="148.291855" transform="rotate(-0 94.787402 148.291855)">Pseudomonadota</text>
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_12">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="262.34189" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_18">
-      <!-- $\it{Cyanobacteriota}$ -->
-      <g transform="translate(33.552 265.07789)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">C</tspan>
-        <tspan x="5.018616" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="9.272156" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="13.676605" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">n</tspan>
-        <tspan x="18.231964" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="22.629395" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="27.191772" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="31.596222" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="35.547943" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="38.366089" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="42.788086" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="45.743103" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="47.740021" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="52.137451" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="54.955597" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_22"/>
+     <g id="text_19">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="162.699479" transform="rotate(-0 94.787402 162.699479)">Actinomycetota</text>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_13">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="248.204668" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_19">
-      <!-- $\it{Euryarchaeota}$ -->
-      <g transform="translate(40.248 250.940668)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">E</tspan>
-        <tspan x="4.541321" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="9.09668" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="12.051697" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="16.305237" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="20.709686" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="23.664703" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="27.616425" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">h</tspan>
-        <tspan x="32.171783" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="36.576233" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="40.99823" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="45.39566" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="48.213806" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_23"/>
+     <g id="text_20">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="177.107103" transform="rotate(-0 94.787402 177.107103)">Bacteroidota</text>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_14">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="234.067446" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_20">
-      <!-- $\it{Myxococcota}$ -->
-      <g transform="translate(45.936 236.695446)">
-       <text>
-        <tspan x="0" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">M</tspan>
-        <tspan x="6.201324" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="10.454865" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">x</tspan>
-        <tspan x="14.708405" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="19.105835" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="23.057556" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="27.454987" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="31.406708" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="35.358429" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="39.755859" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="42.574005" y="-0.765625" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_24"/>
+     <g id="text_21">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="191.514727" transform="rotate(-0 94.787402 191.514727)">Bacillota</text>
      </g>
     </g>
     <g id="ytick_5">
-     <g id="line2d_15">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="219.930224" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_21">
-      <!-- $\it{Thermodesulfobacteriota}$ -->
-      <g transform="translate(2.16 222.539099)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">T</tspan>
-        <tspan x="4.390411" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">h</tspan>
-        <tspan x="8.94577" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="13.367767" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="16.322784" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="23.32428" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="27.72171" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="32.284088" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="36.706085" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-        <tspan x="40.450745" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="45.006104" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="47.003021" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">f</tspan>
-        <tspan x="49.533386" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="53.930817" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="58.493195" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="62.897644" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="66.849365" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="69.667511" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="74.089508" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="77.044525" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="79.041443" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="83.438873" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="86.257019" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_25"/>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="205.92235" transform="rotate(-0 94.787402 205.92235)">Planctomycetota</text>
      </g>
     </g>
     <g id="ytick_6">
-     <g id="line2d_16">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="205.793002" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_22">
-      <!-- $\it{Verrucomicrobiota}$ -->
-      <g transform="translate(26.208 208.401877)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">V</tspan>
-        <tspan x="4.91684" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="9.338837" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="12.293854" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="15.248871" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="19.80423" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="23.755951" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="28.153381" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="35.154877" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="37.151794" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="41.103516" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="44.058533" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="48.455963" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="53.018341" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="55.015259" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="59.412689" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="62.230835" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_26"/>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="220.329974" transform="rotate(-0 94.787402 220.329974)">Verrucomicrobiota</text>
      </g>
     </g>
     <g id="ytick_7">
-     <g id="line2d_17">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="191.65578" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_23">
-      <!-- $\it{Planctomycetota}$ -->
-      <g transform="translate(32.328 194.39178)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">P</tspan>
-        <tspan x="4.334259" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="6.331177" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="10.735626" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">n</tspan>
-        <tspan x="15.290985" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="19.242706" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="22.060852" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="26.458282" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="33.459778" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="37.713318" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="41.665039" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="46.087036" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="48.905182" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="53.302612" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="56.120758" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_27"/>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="234.737598" transform="rotate(-0 94.787402 234.737598)">Thermodesulfobacteriota</text>
      </g>
     </g>
     <g id="ytick_8">
-     <g id="line2d_18">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="177.518557" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_24">
-      <!-- $\it{Bacillota}$ -->
-      <g transform="translate(62.064 180.127432)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">B</tspan>
-        <tspan x="4.930878" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="9.335327" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="13.287048" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="15.283966" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="17.280884" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="19.277802" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="23.675232" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="26.493378" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_28"/>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="249.145222" transform="rotate(-0 94.787402 249.145222)">Myxococcota</text>
      </g>
     </g>
     <g id="ytick_9">
-     <g id="line2d_19">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="163.381335" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_25">
-      <!-- $\it{Bacteroidota}$ -->
-      <g transform="translate(46.872 165.99021)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">B</tspan>
-        <tspan x="4.930878" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="9.335327" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="13.287048" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="16.105194" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="20.527191" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="23.482208" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="27.879639" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="29.876556" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="34.438934" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="38.836365" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="41.65451" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_29"/>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="263.552846" transform="rotate(-0 94.787402 263.552846)">Euryarchaeota</text>
      </g>
     </g>
     <g id="ytick_10">
-     <g id="line2d_20">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="149.244113" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_26">
-      <!-- $\it{Actinomycetota}$ -->
-      <g transform="translate(36.216 151.980113)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">A</tspan>
-        <tspan x="4.91684" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="8.868561" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="11.686707" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="13.683624" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">n</tspan>
-        <tspan x="18.238983" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="22.636414" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="29.637909" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="33.891449" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="37.84317" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="42.265167" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="45.083313" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="49.480743" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="52.298889" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_30"/>
+     <g id="text_27">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="277.96047" transform="rotate(-0 94.787402 277.96047)">Cyanobacteriota</text>
      </g>
     </g>
     <g id="ytick_11">
-     <g id="line2d_21">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="98.924" y="135.106891" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_27">
-      <!-- $\it{Pseudomonadota}$ -->
-      <g transform="translate(30.312 137.715766)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">P</tspan>
-        <tspan x="4.334259" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-        <tspan x="8.078918" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="12.500916" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="17.056274" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="21.618652" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="26.016083" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="33.017578" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="37.415009" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">n</tspan>
-        <tspan x="41.970367" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="46.374817" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="50.937195" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="55.334625" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="58.152771" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_31"/>
+     <g id="text_28">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="94.787402" y="292.370359" transform="rotate(-0 94.787402 292.370359)">Other phyla</text>
      </g>
     </g>
    </g>
    <g id="patch_7">
-    <path d="M 98.924 288.835044 
-L 98.924 122.750959 
-" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 98.787402 301.889764 
+L 264.579343 301.889764 
+" style="fill: none; stroke: #7b858c; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_8">
-    <path d="M 98.924 288.835044 
-L 259.733449 288.835044 
-" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 98.787402 140.62523 
+L 248.789963 140.62523 
+L 248.789963 150.134261 
+L 98.787402 150.134261 
+z
+" clip-path="url(#pd432a0c6a8)" style="fill: #0072b2"/>
    </g>
    <g id="patch_9">
-    <path d="M 98.924 281.285768 
-L 100.458338 281.285768 
-L 100.458338 271.672457 
-L 98.924 271.672457 
+    <path d="M 98.787402 155.032854 
+L 152.315172 155.032854 
+L 152.315172 164.541885 
+L 98.787402 164.541885 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #8a8a8a"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #e69f00"/>
    </g>
    <g id="patch_10">
-    <path d="M 98.924 267.148545 
-L 99.251723 267.148545 
-L 99.251723 257.535234 
-L 98.924 257.535234 
+    <path d="M 98.787402 169.440477 
+L 110.726724 169.440477 
+L 110.726724 178.949509 
+L 98.787402 178.949509 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #44aa99"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #009e73"/>
    </g>
    <g id="patch_11">
-    <path d="M 98.924 253.011323 
-L 99.407072 253.011323 
-L 99.407072 243.398012 
-L 98.924 243.398012 
+    <path d="M 98.787402 183.848101 
+L 104.088138 183.848101 
+L 104.088138 193.357133 
+L 98.787402 193.357133 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #aa4499"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #d55e00"/>
    </g>
    <g id="patch_12">
-    <path d="M 98.924 238.874101 
-L 99.758203 238.874101 
-L 99.758203 229.26079 
-L 98.924 229.26079 
+    <path d="M 98.787402 198.255725 
+L 101.451586 198.255725 
+L 101.451586 207.764757 
+L 98.787402 207.764757 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #117733"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #cc79a7"/>
    </g>
    <g id="patch_13">
-    <path d="M 98.924 224.736879 
-L 100.049749 224.736879 
-L 100.049749 215.123568 
-L 98.924 215.123568 
+    <path d="M 98.787402 212.663349 
+L 100.963421 212.663349 
+L 100.963421 222.172381 
+L 98.787402 222.172381 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #8b4513"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #56b4e9"/>
    </g>
    <g id="patch_14">
-    <path d="M 98.924 210.599657 
-L 100.935026 210.599657 
-L 100.935026 200.986346 
-L 98.924 200.986346 
+    <path d="M 98.787402 227.070973 
+L 100.005512 227.070973 
+L 100.005512 236.580005 
+L 98.787402 236.580005 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #56b4e9"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #8b4513"/>
    </g>
    <g id="patch_15">
-    <path d="M 98.924 196.462435 
-L 101.386176 196.462435 
-L 101.386176 186.849124 
-L 98.924 186.849124 
+    <path d="M 98.787402 241.478597 
+L 99.690047 241.478597 
+L 99.690047 250.987629 
+L 98.787402 250.987629 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #cc79a7"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #117733"/>
    </g>
    <g id="patch_16">
-    <path d="M 98.924 182.325213 
-L 103.822816 182.325213 
-L 103.822816 172.711902 
-L 98.924 172.711902 
+    <path d="M 98.787402 255.886221 
+L 99.310107 255.886221 
+L 99.310107 265.395252 
+L 98.787402 265.395252 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #d55e00"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #aa4499"/>
    </g>
    <g id="patch_17">
-    <path d="M 98.924 168.187991 
-L 109.958041 168.187991 
-L 109.958041 158.57468 
-L 98.924 158.57468 
+    <path d="M 98.787402 270.293845 
+L 99.142012 270.293845 
+L 99.142012 279.802876 
+L 98.787402 279.802876 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #009e73"/>
+" clip-path="url(#pd432a0c6a8)" style="fill: #44aa99"/>
    </g>
    <g id="patch_18">
-    <path d="M 98.924 154.050769 
-L 148.393105 154.050769 
-L 148.393105 144.437458 
-L 98.924 144.437458 
+    <path d="M 98.787402 284.701468 
+L 100.447624 284.701468 
+L 100.447624 294.2105 
+L 98.787402 294.2105 
 z
-" clip-path="url(#p82a8091bb0)" style="fill: #e69f00"/>
-   </g>
-   <g id="patch_19">
-    <path d="M 98.924 139.913547 
-L 237.552835 139.913547 
-L 237.552835 130.300236 
-L 98.924 130.300236 
-z
-" clip-path="url(#p82a8091bb0)" style="fill: #0072b2"/>
-   </g>
-   <g id="text_28">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="102.121884" y="278.159971" transform="rotate(-0 102.121884 278.159971)">0.7%</text>
+" clip-path="url(#pd432a0c6a8)" style="fill: #8a8a8a"/>
    </g>
    <g id="text_29">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="100.915269" y="264.022749" transform="rotate(-0 100.915269 264.022749)">0.2%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="250.516963" y="147.450058" transform="rotate(-0 250.516963 147.450058)">65.1%</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="101.070618" y="249.885527" transform="rotate(-0 101.070618 249.885527)">0.2%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="154.042171" y="161.857682" transform="rotate(-0 154.042171 161.857682)">23.2%</text>
    </g>
    <g id="text_31">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="101.421749" y="235.748305" transform="rotate(-0 101.421749 235.748305)">0.4%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="112.453723" y="176.265306" transform="rotate(-0 112.453723 176.265306)">5.2%</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="101.713295" y="221.611083" transform="rotate(-0 101.713295 221.611083)">0.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="105.815138" y="190.67293" transform="rotate(-0 105.815138 190.67293)">2.3%</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="102.598572" y="207.473861" transform="rotate(-0 102.598572 207.473861)">0.9%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="103.178585" y="205.080554" transform="rotate(-0 103.178585 205.080554)">1.2%</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="103.049723" y="193.336639" transform="rotate(-0 103.049723 193.336639)">1.2%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="102.69042" y="219.488177" transform="rotate(-0 102.69042 219.488177)">0.9%</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="105.486362" y="179.199417" transform="rotate(-0 105.486362 179.199417)">2.3%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="101.732511" y="233.895801" transform="rotate(-0 101.732511 233.895801)">0.5%</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="111.621587" y="165.062195" transform="rotate(-0 111.621587 165.062195)">5.2%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="101.417046" y="248.303425" transform="rotate(-0 101.417046 248.303425)">0.4%</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="150.056651" y="150.924973" transform="rotate(-0 150.056651 150.924973)">23.2%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="101.037106" y="262.711049" transform="rotate(-0 101.037106 262.711049)">0.2%</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="239.216381" y="136.787751" transform="rotate(-0 239.216381 136.787751)">65.1%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="100.869012" y="277.118673" transform="rotate(-0 100.869012 277.118673)">0.2%</text>
    </g>
    <g id="text_39">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #222222" x="89.275433" y="117.769277" transform="rotate(-0 89.275433 117.769277)">(B)</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="102.174623" y="291.526297" transform="rotate(-0 102.174623 291.526297)">0.7%</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="37.444383" y="113.312824" transform="rotate(-0 37.444383 113.312824)">b</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="98.787402" y="113.481024" transform="rotate(-0 98.787402 113.481024)">Phylum-level composition</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #5f6b73" x="98.787402" y="123.659901" transform="rotate(-0 98.787402 123.659901)">Bacteria/archaea: n = 22,147,539 read pairs</text>
    </g>
   </g>
   <g id="axes_3">
-   <g id="patch_20">
-    <path d="M 340.138173 288.835044 
-L 500.947622 288.835044 
-L 500.947622 122.750959 
-L 340.138173 122.750959 
+   <g id="patch_19">
+    <path d="M 342.310257 301.889764 
+L 469.84252 301.889764 
+L 469.84252 132.945966 
+L 342.310257 132.945966 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_5">
     <g id="xtick_11">
-     <g id="line2d_22">
+     <g id="line2d_32">
+      <path d="M 342.310257 301.889764 
+L 342.310257 132.945966 
+" clip-path="url(#pd0d6cf86fa)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33">
       <g>
-       <use xlink:href="#ma89b38e64b" x="340.138173" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_40">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="340.138173" y="299.807857" transform="rotate(-0 340.138173 299.807857)">0</text>
-     </g>
-    </g>
-    <g id="xtick_12">
-     <g id="line2d_23">
-      <g>
-       <use xlink:href="#ma89b38e64b" x="369.71548" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_41">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="369.71548" y="299.807857" transform="rotate(-0 369.71548 299.807857)">10</text>
-     </g>
-    </g>
-    <g id="xtick_13">
-     <g id="line2d_24">
-      <g>
-       <use xlink:href="#ma89b38e64b" x="399.292786" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_42">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="399.292786" y="299.807857" transform="rotate(-0 399.292786 299.807857)">20</text>
-     </g>
-    </g>
-    <g id="xtick_14">
-     <g id="line2d_25">
-      <g>
-       <use xlink:href="#ma89b38e64b" x="428.870092" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="342.310257" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_43">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="428.870092" y="299.807857" transform="rotate(-0 428.870092 299.807857)">30</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="342.310257" y="313.713983" transform="rotate(-0 342.310257 313.713983)">0</text>
      </g>
     </g>
-    <g id="xtick_15">
-     <g id="line2d_26">
+    <g id="xtick_12">
+     <g id="line2d_34">
+      <path d="M 365.497941 301.889764 
+L 365.497941 132.945966 
+" clip-path="url(#pd0d6cf86fa)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35">
       <g>
-       <use xlink:href="#ma89b38e64b" x="458.447399" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="365.497941" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_44">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="458.447399" y="299.807857" transform="rotate(-0 458.447399 299.807857)">40</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="365.497941" y="313.713983" transform="rotate(-0 365.497941 313.713983)">10</text>
      </g>
     </g>
-    <g id="xtick_16">
-     <g id="line2d_27">
+    <g id="xtick_13">
+     <g id="line2d_36">
+      <path d="M 388.685625 301.889764 
+L 388.685625 132.945966 
+" clip-path="url(#pd0d6cf86fa)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37">
       <g>
-       <use xlink:href="#ma89b38e64b" x="488.024705" y="288.835044" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m3c718506be" x="388.685625" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_45">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="488.024705" y="299.807857" transform="rotate(-0 488.024705 299.807857)">50</text>
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="388.685625" y="313.713983" transform="rotate(-0 388.685625 313.713983)">20</text>
      </g>
     </g>
-    <g id="text_46">
-     <text style="font-size: 7.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="420.542898" y="310.695513" transform="rotate(-0 420.542898 310.695513)">% of genus-classified read pairs</text>
+    <g id="xtick_14">
+     <g id="line2d_38">
+      <path d="M 411.873309 301.889764 
+L 411.873309 132.945966 
+" clip-path="url(#pd0d6cf86fa)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m3c718506be" x="411.873309" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="411.873309" y="313.713983" transform="rotate(-0 411.873309 313.713983)">30</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_40">
+      <path d="M 435.060994 301.889764 
+L 435.060994 132.945966 
+" clip-path="url(#pd0d6cf86fa)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m3c718506be" x="435.060994" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="435.060994" y="313.713983" transform="rotate(-0 435.060994 313.713983)">40</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_42">
+      <path d="M 458.248678 301.889764 
+L 458.248678 132.945966 
+" clip-path="url(#pd0d6cf86fa)" style="fill: none; stroke: #d9e0e4; stroke-width: 0.55; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m3c718506be" x="458.248678" y="301.889764" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_48">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="458.248678" y="313.713983" transform="rotate(-0 458.248678 313.713983)">50</text>
+     </g>
+    </g>
+    <g id="text_49">
+     <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="406.076388" y="326.221795" transform="rotate(-0 406.076388 326.221795)">Relative abundance (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_6">
     <g id="ytick_12">
-     <g id="line2d_28">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="277.23726" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_47">
-      <text style="font-size: 7.2px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="334.238173" y="279.846135" transform="rotate(-0 334.238173 279.846135)">Others</text>
+     <g id="line2d_44"/>
+     <g id="text_50">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="147.425574" transform="rotate(-0 338.310257 147.425574)">Pseudomonas</text>
      </g>
     </g>
     <g id="ytick_13">
-     <g id="line2d_29">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="265.329883" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_48">
-      <!-- $\it{Bacteroides}$ -->
-      <g transform="translate(291.542173 267.938758)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">B</tspan>
-        <tspan x="4.930878" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="9.335327" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="13.287048" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="16.105194" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="20.527191" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="23.482208" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="27.879639" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="29.876556" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="34.438934" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="38.860931" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-       </text>
-      </g>
+     <g id="line2d_45"/>
+     <g id="text_51">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="159.576307" transform="rotate(-0 338.310257 159.576307)">Lelliottia</text>
      </g>
     </g>
     <g id="ytick_14">
-     <g id="line2d_30">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="253.422507" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_49">
-      <!-- $\it{Klebsiella}$ -->
-      <g transform="translate(299.894173 256.031382)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">K</tspan>
-        <tspan x="4.713287" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="6.710205" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="11.132202" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="15.69458" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-        <tspan x="19.43924" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="21.436157" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="25.858154" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="27.855072" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="29.85199" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_46"/>
+     <g id="text_52">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="171.727041" transform="rotate(-0 338.310257 171.727041)">Enterobacter</text>
      </g>
     </g>
     <g id="ytick_15">
-     <g id="line2d_31">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="241.515131" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_50">
-      <!-- $\it{Mycobacterium}$ -->
-      <g transform="translate(278.654173 244.251131)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">M</tspan>
-        <tspan x="6.201324" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="10.454865" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="14.406586" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="18.804016" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="23.366394" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="27.770844" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="31.722565" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="34.54071" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="38.962708" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="41.917725" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="43.914642" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="48.470001" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-       </text>
-      </g>
+     <g id="line2d_47"/>
+     <g id="text_53">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="183.877774" transform="rotate(-0 338.310257 183.877774)">Citrobacter</text>
      </g>
     </g>
     <g id="ytick_16">
-     <g id="line2d_32">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="229.607754" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_51">
-      <!-- $\it{Microbacterium}$ -->
-      <g transform="translate(277.934173 232.216629)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">M</tspan>
-        <tspan x="6.201324" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="8.198242" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="12.149963" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="15.10498" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="19.502411" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="24.064789" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="28.469238" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="32.420959" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="35.239105" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="39.661102" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="42.616119" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="44.613037" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="49.168396" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-       </text>
-      </g>
+     <g id="line2d_48"/>
+     <g id="text_54">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="196.028507" transform="rotate(-0 338.310257 196.028507)">Streptomyces</text>
      </g>
     </g>
     <g id="ytick_17">
-     <g id="line2d_33">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="217.700378" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_52">
-      <!-- $\it{Leclercia}$ -->
-      <g transform="translate(302.054173 220.309253)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">L</tspan>
-        <tspan x="4.004364" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="8.426361" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="12.378082" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="14.375" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="18.796997" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="21.752014" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="25.703735" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="27.700653" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_49"/>
+     <g id="text_55">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="208.179241" transform="rotate(-0 338.310257 208.179241)">Mycolicibacterium</text>
      </g>
     </g>
     <g id="ytick_18">
-     <g id="line2d_34">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="205.793002" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_53">
-      <!-- $\it{Nocardioides}$ -->
-      <g transform="translate(287.366173 208.401877)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">N</tspan>
-        <tspan x="5.376587" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="9.774017" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="13.725739" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="18.130188" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="21.085205" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="25.647583" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="27.644501" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="32.041931" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="34.038849" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="38.601227" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="43.023224" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-       </text>
-      </g>
+     <g id="line2d_50"/>
+     <g id="text_56">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="220.329974" transform="rotate(-0 338.310257 220.329974)">Nocardioides</text>
      </g>
     </g>
     <g id="ytick_19">
-     <g id="line2d_35">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="193.885625" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_54">
-      <!-- $\it{Mycolicibacterium}$ -->
-      <g transform="translate(268.646173 196.621625)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">M</tspan>
-        <tspan x="6.201324" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="10.454865" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="14.406586" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="18.804016" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="20.800934" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="22.797852" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="26.749573" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="28.74649" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="33.308868" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="37.713318" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="41.665039" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="44.483185" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="48.905182" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="51.860199" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="53.857117" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="58.412476" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-       </text>
-      </g>
+     <g id="line2d_51"/>
+     <g id="text_57">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="232.480708" transform="rotate(-0 338.310257 232.480708)">Leclercia</text>
      </g>
     </g>
     <g id="ytick_20">
-     <g id="line2d_36">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="181.978249" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_55">
-      <!-- $\it{Streptomyces}$ -->
-      <g transform="translate(284.198173 184.678249)">
-       <text>
-        <tspan x="0" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">S</tspan>
-        <tspan x="4.562378" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="7.380524" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="10.335541" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="14.757538" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">p</tspan>
-        <tspan x="19.319916" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="22.138062" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="26.535492" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="33.536987" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">y</tspan>
-        <tspan x="37.790527" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="41.742249" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="46.164246" y="-0.671875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-       </text>
-      </g>
+     <g id="line2d_52"/>
+     <g id="text_58">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="244.631441" transform="rotate(-0 338.310257 244.631441)">Microbacterium</text>
      </g>
     </g>
     <g id="ytick_21">
-     <g id="line2d_37">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="170.070873" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_56">
-      <!-- $\it{Citrobacter}$ -->
-      <g transform="translate(293.846173 172.679748)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">C</tspan>
-        <tspan x="5.018616" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="7.015533" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="9.833679" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="12.788696" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="17.186127" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="21.748505" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="26.152954" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="30.104675" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="32.922821" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="37.344818" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-       </text>
-      </g>
+     <g id="line2d_53"/>
+     <g id="text_59">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="256.782175" transform="rotate(-0 338.310257 256.782175)">Mycobacterium</text>
      </g>
     </g>
     <g id="ytick_22">
-     <g id="line2d_38">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="158.163496" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_57">
-      <!-- $\it{Enterobacter}$ -->
-      <g transform="translate(287.294173 160.772371)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">E</tspan>
-        <tspan x="4.541321" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">n</tspan>
-        <tspan x="9.09668" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="11.914825" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="16.336823" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-        <tspan x="19.29184" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="23.68927" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">b</tspan>
-        <tspan x="28.251648" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="32.656097" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">c</tspan>
-        <tspan x="36.607819" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="39.425964" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="43.847961" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">r</tspan>
-       </text>
-      </g>
+     <g id="line2d_54"/>
+     <g id="text_60">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="268.932908" transform="rotate(-0 338.310257 268.932908)">Klebsiella</text>
      </g>
     </g>
     <g id="ytick_23">
-     <g id="line2d_39">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="146.25612" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_58">
-      <!-- $\it{Lelliottia}$ -->
-      <g transform="translate(303.278173 148.864995)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">L</tspan>
-        <tspan x="4.004364" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="8.426361" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="10.423279" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">l</tspan>
-        <tspan x="12.420197" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="14.417114" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="18.814545" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="21.63269" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">t</tspan>
-        <tspan x="24.450836" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">i</tspan>
-        <tspan x="26.447754" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-       </text>
-      </g>
+     <g id="line2d_55"/>
+     <g id="text_61">
+      <text style="font-style: italic; font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="281.083641" transform="rotate(-0 338.310257 281.083641)">Bacteroides</text>
      </g>
     </g>
     <g id="ytick_24">
-     <g id="line2d_40">
-      <g>
-       <use xlink:href="#m4b2f9a2629" x="340.138173" y="134.348744" style="stroke: #000000; stroke-width: 0.6"/>
-      </g>
-     </g>
-     <g id="text_59">
-      <!-- $\it{Pseudomonas}$ -->
-      <g transform="translate(283.982173 136.957619)">
-       <text>
-        <tspan x="0" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">P</tspan>
-        <tspan x="4.334259" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-        <tspan x="8.078918" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">e</tspan>
-        <tspan x="12.500916" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">u</tspan>
-        <tspan x="17.056274" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">d</tspan>
-        <tspan x="21.618652" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="26.016083" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">m</tspan>
-        <tspan x="33.017578" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">o</tspan>
-        <tspan x="37.415009" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">n</tspan>
-        <tspan x="41.970367" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">a</tspan>
-        <tspan x="46.374817" y="-0.546875" style="font-style: oblique; font-size: 7.2px; font-family: 'DejaVu Sans'">s</tspan>
-       </text>
-      </g>
+     <g id="line2d_56"/>
+     <g id="text_62">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="338.310257" y="293.236641" transform="rotate(-0 338.310257 293.236641)">Other genera</text>
      </g>
     </g>
    </g>
+   <g id="patch_20">
+    <path d="M 342.310257 301.889764 
+L 469.84252 301.889764 
+" style="fill: none; stroke: #7b858c; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
    <g id="patch_21">
-    <path d="M 340.138173 288.835044 
-L 340.138173 122.750959 
-" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 342.310257 140.62523 
+L 371.253124 140.62523 
+L 371.253124 148.401699 
+L 342.310257 148.401699 
+z
+" clip-path="url(#pd0d6cf86fa)" style="fill: #0072b2"/>
    </g>
    <g id="patch_22">
-    <path d="M 340.138173 288.835044 
-L 500.947622 288.835044 
-" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 342.310257 152.775963 
+L 361.906169 152.775963 
+L 361.906169 160.552432 
+L 342.310257 160.552432 
+z
+" clip-path="url(#pd0d6cf86fa)" style="fill: #0072b2"/>
    </g>
    <g id="patch_23">
-    <path d="M 340.138173 281.285768 
-L 478.767008 281.285768 
-L 478.767008 273.188752 
-L 340.138173 273.188752 
+    <path d="M 342.310257 164.926696 
+L 360.278393 164.926696 
+L 360.278393 172.703166 
+L 342.310257 172.703166 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #8a8a8a"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #0072b2"/>
    </g>
    <g id="patch_24">
-    <path d="M 340.138173 269.378391 
-L 344.051251 269.378391 
-L 344.051251 261.281375 
-L 340.138173 261.281375 
+    <path d="M 342.310257 177.07743 
+L 359.724208 177.07743 
+L 359.724208 184.853899 
+L 342.310257 184.853899 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #0072b2"/>
    </g>
    <g id="patch_25">
-    <path d="M 340.138173 257.471015 
-L 344.264207 257.471015 
-L 344.264207 249.373999 
-L 340.138173 249.373999 
+    <path d="M 342.310257 189.228163 
+L 350.442178 189.228163 
+L 350.442178 197.004633 
+L 342.310257 197.004633 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_26">
-    <path d="M 340.138173 245.563639 
-L 344.500826 245.563639 
-L 344.500826 237.466623 
-L 340.138173 237.466623 
+    <path d="M 342.310257 201.378897 
+L 350.40044 201.378897 
+L 350.40044 209.155366 
+L 342.310257 209.155366 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_27">
-    <path d="M 340.138173 233.656262 
-L 345.497581 233.656262 
-L 345.497581 225.559246 
-L 340.138173 225.559246 
+    <path d="M 342.310257 213.52963 
+L 346.931563 213.52963 
+L 346.931563 221.3061 
+L 342.310257 221.3061 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_28">
-    <path d="M 340.138173 221.748886 
-L 345.890959 221.748886 
-L 345.890959 213.65187 
-L 340.138173 213.65187 
+    <path d="M 342.310257 225.680364 
+L 346.820262 225.680364 
+L 346.820262 233.456833 
+L 342.310257 233.456833 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_29">
-    <path d="M 340.138173 209.84151 
-L 346.03293 209.84151 
-L 346.03293 201.744494 
-L 340.138173 201.744494 
+    <path d="M 342.310257 237.831097 
+L 346.511865 237.831097 
+L 346.511865 245.607567 
+L 342.310257 245.607567 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_30">
-    <path d="M 340.138173 197.934133 
-L 350.457695 197.934133 
-L 350.457695 189.837117 
-L 340.138173 189.837117 
+    <path d="M 342.310257 249.981831 
+L 345.73044 249.981831 
+L 345.73044 257.7583 
+L 342.310257 257.7583 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_31">
-    <path d="M 340.138173 186.026757 
-L 350.510935 186.026757 
-L 350.510935 177.929741 
-L 340.138173 177.929741 
+    <path d="M 342.310257 262.132564 
+L 345.544939 262.132564 
+L 345.544939 269.909033 
+L 342.310257 269.909033 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_32">
-    <path d="M 340.138173 174.119381 
-L 362.35073 174.119381 
-L 362.35073 166.022365 
-L 340.138173 166.022365 
+    <path d="M 342.310257 274.283297 
+L 345.377988 274.283297 
+L 345.377988 282.059767 
+L 342.310257 282.059767 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #6baed6"/>
    </g>
    <g id="patch_33">
-    <path d="M 340.138173 162.212004 
-L 363.057628 162.212004 
-L 363.057628 154.114988 
-L 340.138173 154.114988 
+    <path d="M 342.310257 286.434031 
+L 450.990933 286.434031 
+L 450.990933 294.2105 
+L 342.310257 294.2105 
 z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
-   </g>
-   <g id="patch_34">
-    <path d="M 340.138173 150.304628 
-L 365.133955 150.304628 
-L 365.133955 142.207612 
-L 340.138173 142.207612 
-z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
-   </g>
-   <g id="patch_35">
-    <path d="M 340.138173 138.397252 
-L 377.056567 138.397252 
-L 377.056567 130.300236 
-L 340.138173 130.300236 
-z
-" clip-path="url(#p4c5def8ae2)" style="fill: #4c72b0"/>
-   </g>
-   <g id="text_60">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="480.430554" y="278.918119" transform="rotate(-0 480.430554 278.918119)">46.9%</text>
-   </g>
-   <g id="text_61">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="345.714797" y="267.010743" transform="rotate(-0 345.714797 267.010743)">1.3%</text>
-   </g>
-   <g id="text_62">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="345.927753" y="255.103366" transform="rotate(-0 345.927753 255.103366)">1.4%</text>
+" clip-path="url(#pd0d6cf86fa)" style="fill: #8a8a8a"/>
    </g>
    <g id="text_63">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="346.164372" y="243.19599" transform="rotate(-0 346.164372 243.19599)">1.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="372.528447" y="146.583777" transform="rotate(-0 372.528447 146.583777)">12.5%</text>
    </g>
    <g id="text_64">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="347.161127" y="231.288614" transform="rotate(-0 347.161127 231.288614)">1.8%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="363.181492" y="158.73451" transform="rotate(-0 363.181492 158.73451)">8.5%</text>
    </g>
    <g id="text_65">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="347.554505" y="219.381237" transform="rotate(-0 347.554505 219.381237)">1.9%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="361.553716" y="170.885244" transform="rotate(-0 361.553716 170.885244)">7.7%</text>
    </g>
    <g id="text_66">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="347.696476" y="207.473861" transform="rotate(-0 347.696476 207.473861)">2.0%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="360.99953" y="183.035977" transform="rotate(-0 360.99953 183.035977)">7.5%</text>
    </g>
    <g id="text_67">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="352.121241" y="195.566485" transform="rotate(-0 352.121241 195.566485)">3.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="351.717501" y="195.186711" transform="rotate(-0 351.717501 195.186711)">3.5%</text>
    </g>
    <g id="text_68">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="352.174481" y="183.659108" transform="rotate(-0 352.174481 183.659108)">3.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="351.675763" y="207.337444" transform="rotate(-0 351.675763 207.337444)">3.5%</text>
    </g>
    <g id="text_69">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="364.014276" y="171.751732" transform="rotate(-0 364.014276 171.751732)">7.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="348.206885" y="219.488177" transform="rotate(-0 348.206885 219.488177)">2.0%</text>
    </g>
    <g id="text_70">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="364.721174" y="159.844356" transform="rotate(-0 364.721174 159.844356)">7.7%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="348.095584" y="231.638911" transform="rotate(-0 348.095584 231.638911)">1.9%</text>
    </g>
    <g id="text_71">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="366.797501" y="147.936979" transform="rotate(-0 366.797501 147.936979)">8.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="347.787188" y="243.789644" transform="rotate(-0 347.787188 243.789644)">1.8%</text>
    </g>
    <g id="text_72">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="378.720113" y="136.029603" transform="rotate(-0 378.720113 136.029603)">12.5%</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="347.005763" y="255.940378" transform="rotate(-0 347.005763 255.940378)">1.5%</text>
    </g>
    <g id="text_73">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #222222" x="330.489606" y="117.769277" transform="rotate(-0 330.489606 117.769277)">(C)</text>
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="346.820262" y="268.091111" transform="rotate(-0 346.820262 268.091111)">1.4%</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="346.65331" y="280.241845" transform="rotate(-0 346.65331 280.241845)">1.3%</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="452.266255" y="292.392578" transform="rotate(-0 452.266255 292.392578)">46.9%</text>
+   </g>
+   <g id="text_76">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="293.847997" y="113.312824" transform="rotate(-0 293.847997 113.312824)">c</text>
+   </g>
+   <g id="text_77">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="342.310257" y="113.481184" transform="rotate(-0 342.310257 113.481184)">Genus-level composition</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #5f6b73" x="342.310257" y="123.659901" transform="rotate(-0 342.310257 123.659901)">All-domain Bracken: n = 22,581,134</text>
    </g>
   </g>
-  <g id="text_74">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #5f5f5f" transform="translate(38.997731 335.379857)">Denominator cascade (three distinct denominators): (A) Kraken2 read-pair classification over 60,518,373 host-depleted read pairs; (B) 22,147,539 bacterial/archaeal</text>
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #5f5f5f" transform="translate(45.427887 342.919732)">Bracken-estimated phylum-level read pairs; (C) 22,581,134 genus-classified Bracken-estimated read pairs. Reconciliation of (B): 22,601,788 all-domain Bracken</text>
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Nimbus Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #5f5f5f" transform="translate(95.603668 350.459607)">phylum-level read pairs − 454,249 viral/eukaryotic phylum-level read pairs = 22,147,539 bacterial/archaeal phylum denominator.</text>
+  <g id="text_79">
+   <text style="font-size: 8px; font-family: 'Arial'; fill: #5f6b73" transform="translate(98.787402 350.630105)">Distinct read-pair denominators: a 60,518,373; b 22,147,539; c 22,581,134.</text>
+   <text style="font-size: 8px; font-family: 'Arial'; fill: #5f6b73" transform="translate(98.787402 359.337136)">Percentages across panels are not additive.</text>
+  </g>
+  <g id="text_80">
+   <text style="font-size: 8px; font-family: 'Arial'; fill: #5f6b73" transform="translate(98.787402 380.393884)">Panel c is the all-domain Bracken genus-rank total; unclassified and</text>
+   <text style="font-size: 8px; font-family: 'Arial'; fill: #5f6b73" transform="translate(98.787402 389.101072)">sub-threshold read pairs are excluded.</text>
+  </g>
+  <g id="text_81">
+   <text style="font-size: 8px; font-family: 'Arial'; fill: #5f6b73" transform="translate(98.787402 409.307192)">Read-based taxonomic assignments do not represent absolute abundance</text>
+   <text style="font-size: 8px; font-family: 'Arial'; fill: #5f6b73" transform="translate(98.787402 418.014379)">or taxonomic-identification accuracy.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pb71d091577">
-   <rect x="98.924" y="22.723044" width="402.023622" height="46.805515"/>
+  <clipPath id="p90641a3f73">
+   <rect x="98.787402" y="34.015748" width="371.055118" height="47.958239"/>
   </clipPath>
-  <clipPath id="p82a8091bb0">
-   <rect x="98.924" y="122.750959" width="160.809449" height="166.084085"/>
+  <clipPath id="pd432a0c6a8">
+   <rect x="98.787402" y="132.945966" width="165.791941" height="168.943798"/>
   </clipPath>
-  <clipPath id="p4c5def8ae2">
-   <rect x="340.138173" y="122.750959" width="160.809449" height="166.084085"/>
+  <clipPath id="pd0d6cf86fa">
+   <rect x="342.310257" y="132.945966" width="127.532263" height="168.943798"/>
   </clipPath>
  </defs>
 </svg>

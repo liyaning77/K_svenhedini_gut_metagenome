@@ -1,0 +1,8 @@
+aromatic_class	evidence_layer	identifier_type	interpretation	n_identifiers	panel	status	sum_TPM_nonunique	sum_gene_count_nonunique	sum_raw_count_nonunique
+aromatic_initial_transformation	EC_KO	KO	KO is primary abundance layer; EC is linked annotation support and must not be added to KO	24	C		239.064508	290.000000	3383.999999
+aromatic_initial_transformation	EC_KO	EC	KO is primary abundance layer; EC is linked annotation support and must not be added to KO	16	C		166.346748	212.000000	2340.733333
+aromatic_ring_cleavage	EC_KO	KO	KO is primary abundance layer; EC is linked annotation support and must not be added to KO	678	C		11807.563851	21347.000000	169621.000008
+aromatic_ring_cleavage	EC_KO	EC	KO is primary abundance layer; EC is linked annotation support and must not be added to KO	430	C		8483.288476	19720.000000	121775.526587
+aromatic_downstream_KEGG_Module	KEGG_Module	Module_status	complete count among 23 strict aromatic degradation/transformation Modules; M00039 excluded as monolignol biosynthesis background; not additive with EC/KO	8	C	complete			
+aromatic_downstream_KEGG_Module	KEGG_Module	Module_status	partial count among 23 strict aromatic degradation/transformation Modules; M00039 excluded as monolignol biosynthesis background; not additive with EC/KO	13	C	partial			
+aromatic_downstream_KEGG_Module	KEGG_Module	Module_status	undetected count among 23 strict aromatic degradation/transformation Modules; M00039 excluded as monolignol biosynthesis background; not additive with EC/KO	2	C	undetected			

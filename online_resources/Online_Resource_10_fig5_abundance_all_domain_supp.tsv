@@ -1,0 +1,12 @@
+phylum	bracken_new_est_reads	bracken_pct_of_all_domain	cazyme_row_total
+Bacteroidota	1148336	5.081	5519
+Pseudomonadota	14427538	63.834	5518
+Actinomycetota	5148361	22.779	3219
+unresolved	NA	NA	1017
+Bacillota	509794	2.256	927
+Verrucomicrobiota	209207	0.926	865
+Planctomycetota	256265	1.134	240
+Thermodesulfobacteriota	117198	0.519	183
+Uroviricota	417407	1.847	47
+Elusimicrobiota	4232	0.019	43
+# all_domain_denominator	22601788

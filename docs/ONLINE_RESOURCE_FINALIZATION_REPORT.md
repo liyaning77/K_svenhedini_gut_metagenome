@@ -1,5 +1,7 @@
 # Online Resource finalization report
 
+> Historical report. For the December 2026 revision, see the [current index or captions](../online_resources/online_resource_index.md).
+
 **Project:** *Kronopolites svenhedini* gut metagenome (`kuanfulong1`), SOP v19.1.
 **Output folder (new):** `~/kuanfulong1/manuscript_final_support/online_resources_final/`
 **Date:** 2026-08-03.

@@ -1,46 +1,29 @@
 ONLINE RESOURCE CAPTIONS
-Kronopolites svenhedini gut metagenome (kuanfulong1), SOP v19.1
-========================================================================
+Kronopolites svenhedini gut metagenome
 
-Online Resource 1. Database manifest and contig-disposition provenance for contig-level screening.
-    3 sheets: database_manifest, contig_disposition, reproducibility_notes. Two-pass Path-B classifier; disposition reconciles to 734,281 contigs.
 
-Online Resource 2. Software versions, source logs and key command-line parameters.
-    3 sheets: sequencing_QC_report (vendor QC for sample Dms01), software_versions, notes. Versions verified from binaries (Kraken2 2.1.3, Bracken 2.9, Kaiju 1.10.0, MetaBAT2 2.15, MaxBin2 2.2.7, SemiBin2 1.5.1, dbCAN3 3.0.6, antiSMASH 8.0.4, GECCO 0.10.3, eggNOG-mapper 2.0.1/DIAMOND 2.1.9.163). Full commands, DB/model versions and non-default parameters for antiSMASH (3 medium+ MAGs), GECCO (contigs >=1 kb), eggNOG-mapper, and the dbCAN3 CGC-Finder row (--cgc_dis=2, --cgc_sig_genes=tp, 2-kb internal/edge criterion). Also documents the Kaiju ORF->contig aggregation rules (total-ORF-length denominator; >50% length-weighted majority; genus/species unanimity; no cross-rank fallback) and the eCAMI union-prefilter validation (100% concordance scoped to the >=2-of-3 consensus catalogue; 15-contig/9-CGC pilot). MaxBin2/SemiBin2 exploratory-only.
+Online Resource 1. Database manifest and contig-disposition provenance for contig-level screening. This resource provides the reproducibility materials for the contig-level eukaryotic and host-screening workflow, including the database manifest, sequence sources, accession numbers or database versions, download dates, database-build commands, precedence-rule implementation and the complete contig-disposition log.
 
-Online Resource 3. Complementary read-pair- and ORF-based taxonomic classification coverage.
-    Kraken2 (read pairs) and Kaiju (ORFs) shown on separate axes/denominators, not a shared quantitative axis.
+Online Resource 2. Software versions, run logs and key command-line parameters. This resource provides the complete software-version inventory, database provenance, command lines, run logs, checksums and key parameters for the read-processing, assembly, gene-prediction, dereplication, taxonomic, functional, CAZyme, CGC and genome-binning workflows, including Kraken2, Bracken, Kaiju, MEGAHIT, Prodigal, CD-HIT, eggNOG-mapper, DIAMOND, HMMER, dbCAN3/eCAMI, MetaBAT2, CheckM2, GTDB-Tk, MaxBin2, SemiBin2 and skani.
 
-Online Resource 4. All-domain read-based phylum composition.
-    All-domain Bracken phylum composition incl. viral/eukaryotic, original denominator.
+Online Resource 3. Complementary taxonomic classification coverage at the read-pair and ORF levels. This resource shows two complementary classification-coverage summaries with different units and denominators: Kraken2 read-pair classification over 60,518,373 read pairs and Kaiju protein-coding-ORF classification over 1,009,133 ORFs.
 
-Online Resource 5. Global annotation overview and annotation-scheme coverage.
-    COG categories + annotation-scheme coverage (eggNOG-mapper 2.0.1); denom 773,034 annotated genes.
+Online Resource 4. All-domain read-based phylum composition. This resource provides the full all-domain Bracken phylum-level composition using the 22,601,788 read-pair denominator, including viral and eukaryotic phyla excluded from the bacterial and archaeal-restricted main-text phylum summary.
 
-Online Resource 6. Broad global-metabolism pathways not shown in the main figure.
-    Broad/global pathways relegated from the main ecological-function figure (denom 988,084 genes).
+Online Resource 5. Global annotation overview and annotation-scheme coverage. This resource summarises non-exclusive COG functional-category occurrences, GO coverage across biological-process, molecular-function and cellular-component domains, and the coverage of each eggNOG-mapper annotation scheme relative to the full representative-gene catalogue.
 
-Online Resource 7. Complete KEGG pathway statistics and pathway-selection rule.
-    All 399 KEGG pathways with gene counts and two denominators; selection rule documented (pre-defined descriptive grouping, not enrichment).
+Online Resource 6. Additional KEGG pathway annotations. This resource reports additional KEGG pathway annotations not highlighted in Results 3.3, including purine metabolism, pyrimidine metabolism, nicotinate and nicotinamide metabolism, and toluene degradation. These annotations indicate pathway-associated gene assignments rather than experimentally validated pathway activity.
 
-Online Resource 8. CAZy family-to-substrate mapping.
-    60 families x 14 columns: class, substrate module, inclusion decision, operational high-confidence rule, evidence, ambiguity notes.
+Online Resource 7. Complete KEGG pathway statistics and descriptive selection criteria. This resource provides the full KEGG pathway statistics table and documents the descriptive criteria used to select the pathway examples highlighted in Results 3.3.
 
-Online Resource 9. Complete top-30 CAZy family ranking.
-    Top-30 CAZy families incl. GH0/GT0 (unclassified-within-class).
+Online Resource 8. CAZy family-to-substrate mapping. This resource provides the curated substrate-family assignments, inclusion and exclusion decisions, evidence tiers, non-exclusive category memberships and supporting annotations used for Supplementary Figs. S2c and S3a.
 
-Online Resource 10. All-domain read-based abundance of the phyla shown in the taxon-labelled CAZyme panel.
-    All-domain Bracken abundance for the phyla in the taxon-labelled CAZyme panel.
+Online Resource 9. Complete top-30 CAZy family ranking. This resource extends the family-level ranking shown in Supplementary Fig. S2b to the top 30 non-exclusive gene-to-family assignments and includes unresolved-family categories for genes assigned to a CAZyme class but not resolved to a named family within that class.
 
-Online Resource 11. Quality-gate metrics for the two bins from the exploratory multi-binner pass.
-    Internal quality-gate metrics for the 2 accepted post hoc (exploratory) MAGs plus skani v0.3.2 dereplication provenance (command; the ANI>=99% + mutual-AF>=25% redundancy rule; mb.002 and SemiBin_23 both non-redundant carry-forward with no qualifying edge). Separate from the frozen 86-bin/3-MAG production set.
+Online Resource 10. All-domain read-based abundance of the phyla shown in the taxon-labelled CAZyme panel. This resource reports read-based abundances for the phyla shown in the taxon-labelled CAZyme analysis using the all-domain Bracken-classified read-pair denominator.
 
-Online Resource 12. Biosynthetic gene cluster candidate screening.
-    82 candidate regions (GECCO+antiSMASH). CAVEAT: GECCO emits hard-coded 'intact' status; 'intact' = candidate region, not a validated complete cluster (flagged on README sheet).
+Online Resource 11. Quality-gate metrics for the two bins from the exploratory multi-binner pass. This resource reports quality-gate metrics for mb.002 and SemiBin_23, including bacterial read and contig assignment fractions, coverage coefficient of variation, GC-weighted standard deviation and full MD5 checksum of each FASTA file.
 
-Online Resource 13. Antimicrobial resistance marker catalogue.
-    100 AMR protein-hit rows (100 unique proteins, 30 unique gene symbols); 100 AMR, 0 stress-response, 0 virulence, 0 other; 28 partial and 0 exact protein matches. AMRFinderPlus v4.2.7, DB 2026-03-24.1, protein-only search. Sheets: AMR_summary, AMR_markers (full hit-level table), README_provenance.
+Online Resource 12. Comparative summary of selected published millipede gut-associated microbiome studies. The table contrasts study taxa, sampling material, analytical approaches, principal findings and relevance to the present whole-gut-content metagenomic dataset.
 
-========================================================================
-Note: old Supplementary Figure/Table S-numbers are intentionally NOT used in these
-captions. See old_to_new_online_resource_mapping.tsv for the cross-reference.
+Online Resource 13. Candidate enzyme evidence, KEGG Module coverage and mcr fragment audit. The workbook provides per-Gene-ID matching CAZy, EC and KO evidence and evidence-tier counts for 15 candidate enzyme groups. It includes community-level coverage and logical step details for 583 KEGG Modules, the strict 23-Module aromatic-transformation set, M00039 as separate biosynthetic background, and the frozen conserved-domain search and MAG-assignment records for four short mcr fragments.

@@ -1,0 +1,4 @@
+post_hoc_MAG	source_binner	gtdb_taxonomy	completeness	contamination	acceptance_category	frac_bacteria	cov_CV	GC_wSD	fasta_md5
+maxbin2_mb.002	MaxBin2	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__;s__	54.90	8.17	REFINED_MAG_ACCEPTED	0.9382	0.191	1.86	fe5674f30d0da03140f65662ee6b4d5d
+semibin2_SemiBin_23	SemiBin2	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__JAJYRW01;g__;s__	57.39	5.64	REFINED_MAG_ACCEPTED	0.6874	0.187	1.98	4aeab3f4b0327c4231a7e8dfcf98faef
+# reconstructed for v5.1 from v19.2 exploratory sources + v5 S9 SVG; fasta_md5 computed

@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="666.141732pt" viewBox="0 0 481.889764 666.141732" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T09:59:55.390017</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 666.141732 
+L 481.889764 666.141732 
+L 481.889764 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.430236 248.470866 
+L 162.63151 248.470866 
+L 162.63151 228.486614 
+L 44.430236 228.486614 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #238b75; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 162.63151 248.470866 
+L 354.708579 248.470866 
+L 354.708579 228.486614 
+L 162.63151 228.486614 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #e9a23b; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 354.708579 248.470866 
+L 384.258898 248.470866 
+L 384.258898 228.486614 
+L 354.708579 228.486614 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #9aa0a6; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="36.141732" y="29.694656" transform="rotate(-0 36.141732 29.694656)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="67.223622" y="30.115554" transform="rotate(-0 67.223622 30.115554)">Aromatic-compound evidence boundaries</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 50.232189 144.819213 
+L 129.801827 144.819213 
+Q 138.090331 144.819213 138.090331 139.490079 
+L 138.090331 93.659528 
+Q 138.090331 88.330394 129.801827 88.330394 
+L 50.232189 88.330394 
+Q 41.943685 88.330394 41.943685 93.659528 
+L 41.943685 139.490079 
+Q 41.943685 144.819213 50.232189 144.819213 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #f8f2ea; stroke: #9b7042; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 186.992504 152.812913 
+L 299.716157 152.812913 
+Q 308.004661 152.812913 308.004661 147.48378 
+L 308.004661 85.665827 
+Q 308.004661 80.336693 299.716157 80.336693 
+L 186.992504 80.336693 
+Q 178.704 80.336693 178.704 85.665827 
+L 178.704 147.48378 
+Q 178.704 152.812913 186.992504 152.812913 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #f7f7f7; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 361.051087 144.819213 
+L 436.476472 144.819213 
+Q 444.764976 144.819213 444.764976 139.490079 
+L 444.764976 93.659528 
+Q 444.764976 88.330394 436.476472 88.330394 
+L 361.051087 88.330394 
+Q 352.762583 88.330394 352.762583 93.659528 
+L 352.762583 139.490079 
+Q 352.762583 144.819213 361.051087 144.819213 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #eef4f8; stroke: #4c78a8; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 95.818961 203.439685 
+L 225.119622 203.439685 
+Q 233.408126 203.439685 233.408126 198.110551 
+L 233.408126 165.602835 
+Q 233.408126 160.273701 225.119622 160.273701 
+L 95.818961 160.273701 
+Q 87.530457 160.273701 87.530457 165.602835 
+L 87.530457 198.110551 
+Q 87.530457 203.439685 95.818961 203.439685 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #ffffff; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #e9a23b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 261.589039 203.439685 
+L 390.889701 203.439685 
+Q 399.178205 203.439685 399.178205 198.110551 
+L 399.178205 165.602835 
+Q 399.178205 160.273701 390.889701 160.273701 
+L 261.589039 160.273701 
+Q 253.300535 160.273701 253.300535 165.602835 
+L 253.300535 198.110551 
+Q 253.300535 203.439685 261.589039 203.439685 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #ffffff; stroke-dasharray: 1.1,1.815; stroke-dashoffset: 0; stroke: #e9a23b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="44.430236" y="223.15748" transform="rotate(-0 44.430236 223.15748)">Strict aromatic-transformation Modules (n = 23)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="103.530873" y="240.8596" transform="rotate(-0 103.530873 240.8596)">8 Complete</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; text-anchor: middle; fill: #24323d" x="258.670045" y="240.8596" transform="rotate(-0 258.670045 240.8596)">13 Partial</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="369.483738" y="240.8596" transform="rotate(-0 369.483738 240.8596)">2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.8px; font-family: 'Arial'; text-anchor: start; fill: #667681" x="390.06085" y="240.756084" transform="rotate(-0 390.06085 240.756084)">Undetected</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 50.232189 290.03811 
+L 436.476472 290.03811 
+Q 444.764976 290.03811 444.764976 284.708976 
+L 444.764976 266.856378 
+Q 444.764976 261.527244 436.476472 261.527244 
+L 50.232189 261.527244 
+Q 41.943685 261.527244 41.943685 266.856378 
+L 41.943685 284.708976 
+Q 41.943685 290.03811 50.232189 290.03811 
+z
+" clip-path="url(#p0021e9d7f5)" style="fill: #f5f6f7; stroke: #9aa0a6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; fill: #80572e" transform="translate(47.246336 113.647732)">Lignin-containing</text>
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; fill: #80572e" transform="translate(56.859039 124.722999)">plant material</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'Arial'; fill: #24323d" transform="translate(207.347581 109.652022)">No evidence for</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'Arial'; fill: #24323d" transform="translate(197.219581 119.058803)">lignin-specific initial</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'Arial'; fill: #24323d" transform="translate(203.883331 129.361084)">depolymerization</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; fill: #4c78a8" transform="translate(376.658467 114.661357)">Aromatic</text>
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; fill: #4c78a8" transform="translate(365.60342 125.669687)">intermediates</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.8px; font-family: 'Arial'; fill: #24323d" transform="translate(104.950229 174.63631)">129 DyP/laccase candidates</text>
+    <text style="font-size: 8.8px; font-family: 'Arial'; fill: #24323d" transform="translate(116.931979 184.080068)">Broad candidates only</text>
+    <text style="font-size: 8.8px; font-family: 'Arial'; fill: #24323d" transform="translate(115.471041 193.631076)">not lignin-specific proof</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.8px; font-family: 'Arial'; fill: #24323d" transform="translate(263.383995 174.63631)">26 CE15/LCC-associated genes</text>
+    <text style="font-size: 8.8px; font-family: 'Arial'; fill: #24323d" transform="translate(268.521683 184.080068)">Lignin–carbohydrate-complex</text>
+    <text style="font-size: 8.8px; font-family: 'Arial'; fill: #24323d" transform="translate(302.760558 193.577451)">context only</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; fill: #24323d" transform="translate(112.748112 273.198636)">M00039 · Monolignol biosynthesis background · Partial 4/10</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; fill: #24323d" transform="translate(117.344518 283.127718)">Shown separately; excluded from the strict 23-Module set</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="36.141732" y="342.581427" transform="rotate(-0 36.141732 342.581427)">b</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="67.223622" y="343.002092" transform="rotate(-0 67.223622 343.002092)">Methanogenesis evidence boundaries</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="36.141732" y="374.904567" transform="rotate(-0 36.141732 374.904567)">Pathway Modules</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 41.943685 435.336945 
+L 229.263874 435.336945 
+Q 237.552378 435.336945 237.552378 429.741354 
+L 237.552378 384.417071 
+Q 237.552378 378.82148 229.263874 378.82148 
+L 41.943685 378.82148 
+Q 33.655181 378.82148 33.655181 384.417071 
+L 33.655181 429.741354 
+Q 33.655181 435.336945 41.943685 435.336945 
+z
+" style="fill: #fff7e8; stroke: #e9a23b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 253.300535 435.336945 
+L 440.620724 435.336945 
+Q 448.909228 435.336945 448.909228 429.741354 
+L 448.909228 384.417071 
+Q 448.909228 378.82148 440.620724 378.82148 
+L 253.300535 378.82148 
+Q 245.012031 378.82148 245.012031 384.417071 
+L 245.012031 429.741354 
+Q 245.012031 435.336945 253.300535 435.336945 
+z
+" style="fill: #fff7e8; stroke: #e9a23b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 41.943685 491.29285 
+L 229.263874 491.29285 
+Q 237.552378 491.29285 237.552378 485.69726 
+L 237.552378 440.372976 
+Q 237.552378 434.777386 229.263874 434.777386 
+L 41.943685 434.777386 
+Q 33.655181 434.777386 33.655181 440.372976 
+L 33.655181 485.69726 
+Q 33.655181 491.29285 41.943685 491.29285 
+z
+" style="fill: #fff7e8; stroke: #e9a23b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 253.300535 491.29285 
+L 440.620724 491.29285 
+Q 448.909228 491.29285 448.909228 485.69726 
+L 448.909228 440.372976 
+Q 448.909228 434.777386 440.620724 434.777386 
+L 253.300535 434.777386 
+Q 245.012031 434.777386 245.012031 440.372976 
+L 245.012031 485.69726 
+Q 245.012031 491.29285 253.300535 491.29285 
+z
+" style="fill: #fff7e8; stroke: #e9a23b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; text-anchor: start; fill: #24323d" x="36.141732" y="511.996535" transform="rotate(-0 36.141732 511.996535)">mcr annotation-level fragments</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 41.943685 565.434425 
+L 436.476472 565.434425 
+Q 444.764976 565.434425 444.764976 559.838835 
+L 444.764976 525.705732 
+Q 444.764976 520.110142 436.476472 520.110142 
+L 41.943685 520.110142 
+Q 33.655181 520.110142 33.655181 525.705732 
+L 33.655181 559.838835 
+Q 33.655181 565.434425 41.943685 565.434425 
+z
+" style="fill: #f6f6f6; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 41.943685 621.390331 
+L 436.476472 621.390331 
+Q 444.764976 621.390331 444.764976 615.79474 
+L 444.764976 581.661638 
+Q 444.764976 576.066047 436.476472 576.066047 
+L 41.943685 576.066047 
+Q 33.655181 576.066047 33.655181 581.661638 
+L 33.655181 615.79474 
+Q 33.655181 621.390331 41.943685 621.390331 
+z
+" style="fill: #f5f6f7; stroke: #9aa0a6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(119.885326 400.761262)">M00356</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(59.679967 409.277322)">Methanogenesis, methanol → methane</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(116.019264 419.58028)">Partial 2/3</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(331.242177 400.761262)">M00357</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(274.662271 409.277322)">Methanogenesis, acetate → methane</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(327.376114 419.582319)">Partial 4/5</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(119.885326 447.32771)">M00563</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(102.475811 455.843769)">Methanogenesis,</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(46.64424 465.286243)">methylamine/dimethylamine/trimethylamine →</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(118.676842 475.487248)">methane</text>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(116.019264 484.925644)">Partial 3/4</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(331.242177 456.719207)">M00567</text>
+    <!-- Methanogenesis, CO$_2$ → methane -->
+    <g style="fill: #24323d" transform="translate(280.53613 465.253618)">
+     <text>
+      <tspan x="0" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">M</tspan>
+      <tspan x="7.236755" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">e</tspan>
+      <tspan x="12.068329" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">t</tspan>
+      <tspan x="14.481995" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">h</tspan>
+      <tspan x="19.313568" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">a</tspan>
+      <tspan x="24.145142" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">n</tspan>
+      <tspan x="28.976715" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">o</tspan>
+      <tspan x="33.808289" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">g</tspan>
+      <tspan x="38.639862" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">e</tspan>
+      <tspan x="43.471436" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">n</tspan>
+      <tspan x="48.303009" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">e</tspan>
+      <tspan x="53.134583" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">s</tspan>
+      <tspan x="57.478333" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">i</tspan>
+      <tspan x="59.408417" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">s</tspan>
+      <tspan x="63.752167" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">,</tspan>
+      <tspan x="66.165833" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d"> </tspan>
+      <tspan x="68.579498" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">C</tspan>
+      <tspan x="74.853333" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">O</tspan>
+      <tspan x="85.2966" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d"> </tspan>
+      <tspan x="87.710266" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">→</tspan>
+      <tspan x="96.397766" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d"> </tspan>
+      <tspan x="98.811431" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">m</tspan>
+      <tspan x="106.048187" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">e</tspan>
+      <tspan x="110.87976" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">t</tspan>
+      <tspan x="113.293426" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">h</tspan>
+      <tspan x="118.124999" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">a</tspan>
+      <tspan x="122.956573" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">n</tspan>
+      <tspan x="127.788146" y="-0.671875" style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d">e</tspan>
+      <tspan x="81.689498" y="0.678125" style="font-size: 6.09px; font-family: 'Arial'; fill: #24323d">2</tspan>
+     </text>
+    </g>
+    <text style="font-size: 8.7px; font-family: 'Arial'; fill: #24323d" transform="translate(327.376114 475.538225)">Partial 5/8</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Arial'; fill: #24323d" transform="translate(89.495782 535.387801)">Four short fragments: mcrA (77 and 173 aa), mcrB (112 aa), mcrG (123 aa)</text>
+    <text style="font-size: 9px; font-family: 'Arial'; fill: #24323d" transform="translate(178.932579 545.098924)">No conserved-domain support</text>
+    <text style="font-size: 9px; font-family: 'Arial'; fill: #24323d" transform="translate(197.696876 554.814266)">No MAG assignment</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; fill: #24323d" transform="translate(148.687657 591.343707)">M00617 — Undetected (0/1 required steps)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; fill: #24323d" transform="translate(121.443672 601.056939)">Each of the four alternative pathway Modules is partial.</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; fill: #24323d" transform="translate(124.938907 610.829234)">The nested OR therefore has no complete alternative.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0021e9d7f5">
+   <rect x="36.141732" y="36.637795" width="414.425197" height="266.456693"/>
+  </clipPath>
+ </defs>
+</svg>

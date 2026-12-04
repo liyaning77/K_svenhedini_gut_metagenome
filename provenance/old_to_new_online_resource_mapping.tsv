@@ -1,12 +1,12 @@
-old_label	new_label
-Supplementary Figure S2	Online Resource 3
-Supplementary Figure S2B	Online Resource 4
-Supplementary Figure S3	Online Resource 5
-Supplementary Figure S3B	Online Resource 6
-Supplementary Figure S4	Online Resource 9
-Supplementary Figure S5B	Online Resource 10
-Supplementary Figure S9	Online Resource 11
-Supplementary Table S10	Online Resource 12
-Supplementary Table S1	Online Resource 12
-Supplementary Table S11	Online Resource 13
-Supplementary Table S2	Online Resource 13
+old_label	current_online_resource	historical_online_resource
+Supplementary Figure S2	Online Resource 3	Online Resource 3
+Supplementary Figure S2B	Online Resource 4	Online Resource 4
+Supplementary Figure S3	—	Online Resource 5
+Supplementary Figure S3B	Online Resource 6	Online Resource 6
+Supplementary Figure S4	Online Resource 9	Online Resource 9
+Supplementary Figure S5B	Online Resource 10	Online Resource 10
+Supplementary Figure S9	Online Resource 11	Online Resource 11
+Supplementary Table S10	—	Online Resource 12
+Supplementary Table S1	—	Online Resource 12
+Supplementary Table S11	—	Online Resource 13
+Supplementary Table S2	—	Online Resource 13

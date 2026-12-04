@@ -1,0 +1,4 @@
+assembly	contigs	length_bp	N50_bp	GC_pct	min_bp	max_bp	production_source
+Raw assembly	1566817	1251839681	901	52.394601	200	648344	production/step6/final.contigs.fa
+Length-filtered (≥500 bp)	734281	937259886	1469	51.252281	500	648344	production/step7/canonical_contigs_500bp.fa
+Screened canonical assembly	627970	615092205	966	54.187149	500	583838	production/step8/canonical_contigs_final.fa

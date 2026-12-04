@@ -1,7 +1,7 @@
 # CAZy family-to-substrate mapping — methods & decision notes
 
 **Organism / project:** *Kronopolites svenhedini* gut metagenome (`kuanfulong1`), SOP v19.1.
-**Deliverables:** `Online_Resource_CAZy_family_substrate_mapping.tsv` / `.xlsx` (this folder).
+**Current deliverables:** [Online Resource 8 workbook](../online_resources/Online_Resource_08_CAZy_family_substrate_mapping_unified.xlsx) and [companion TSV](../online_resources/Online_Resource_08_CAZy_family_substrate_mapping_unified.tsv).
 **Builder:** `build_cazy_mapping.py` (this folder). Run with
 `/ifs1/User/liyaning/.conda/envs/bigscape/bin/python3 build_cazy_mapping.py`.
 

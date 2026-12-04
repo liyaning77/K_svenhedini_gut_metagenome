@@ -1,0 +1,4 @@
+category	frozen_S2C_family_set	frozen_S2C_n_families	frozen_S2C_displayed_nonexclusive_family_assignment_count	frozen_S2C_independent_gene_union_not_displayed	candidate_S3A_family_set	candidate_S3A_n_families	candidate_S3A_nonexclusive_family_assignment_count	candidate_S3A_independent_gene_union	shared_gene_ids	S2C_only_gene_ids	S3A_only_gene_ids
+Cellulose	AA10;GH9	2	65	65	GH3;GH5;GH9	3	663	663	31	34	632
+Hemicellulose	GH3;GH43;GH5;GH51;CE1;GH127;GH10;GH67;GH11	9	1547	1526	GH2;GH3;GH43;GH5;GH51;CE1;GH127;CE12;GH10;CE7;GH115;GH67;GH11	13	2405	2373	1526	0	847
+Pectin	GH78;GH105;GH28;PL1;PL9;PL11;GH53	7	884	857	GH78;GH105;GH28;GH106;PL1;CE12;PL9;PL11;GH53;PL10	10	1103	1062	857	0	205

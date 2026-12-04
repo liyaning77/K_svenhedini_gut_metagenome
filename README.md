@@ -1,8 +1,6 @@
 # *Kronopolites svenhedini* gut metagenome — reproducibility repository
 
-**Manuscript (working title):** Gut-content metagenomics of the leaf-chafer beetle
-*Kronopolites svenhedini*: taxonomic composition, carbohydrate-active enzyme repertoire,
-carbohydrate-gene clusters and metagenome-assembled genomes.
+**Manuscript:** A shotgun metagenomic gene catalogue of *Kronopolites svenhedini* gut contents from a single pooled library.
 
 This repository holds the code, curated provenance tables, small figure source-data tables,
 final figures and Online Resources needed to reproduce and audit the bioinformatic analysis
@@ -16,7 +14,7 @@ intermediate files, or third-party reference databases (see
 
 | Item | Value |
 |------|-------|
-| Study organism | *Kronopolites svenhedini* (Coleoptera: Scarabaeidae, Rutelinae) |
+| Study organism | *Kronopolites svenhedini* (millipede) |
 | Sample material | Gut-content metagenome |
 | Sample design | **One pooled gut-content library** from **ten non-fasted adults** |
 | Sequencing | Illumina paired-end shotgun metagenomics (150 bp) |
@@ -28,7 +26,7 @@ intermediate files, or third-party reference databases (see
 Headline frozen metrics (from `data/small_summary_tables/final_metrics.tsv`):
 
 - 64,617,942 vendor clean read pairs → 60,518,373 read pairs after full host depletion
-- 1,566,817 total contigs; 734,281 contigs ≥ 500 bp (canonical set)
+- 1,566,817 raw contigs; 734,281 contigs ≥ 500 bp before screening; 627,970 screened canonical contigs
 - 1,009,133 ORFs (≥ 100 nt) → 988,084 non-redundant genes
 - 15,593 canonical CAZyme genes; 1,371 carbohydrate-gene clusters (CGCs)
 - 86 production bins → 3 medium-or-better production MAGs (+ 2 post-hoc exploratory MAGs)
@@ -46,11 +44,10 @@ The production pipeline (SOP v19.1) proceeds in numbered steps:
 2. **Steps 2–3** — data intake and strict human/PhiX decontamination.
 3. **Step 4** — Kraken2 read-level contamination QC scan (reporting only).
 4. **Step 5** — full host depletion → 60,518,373 clean read pairs.
-5. **Steps 6–7** — metaSPAdes/MEGAHIT assembly and QUAST/seqkit assembly QC; canonical
-   contigs filtered to ≥ 500 bp (734,281 contigs).
+5. **Steps 6–7** — MEGAHIT production assembly and QUAST/seqkit assembly QC; the ≥ 500 bp input to screening contains 734,281 contigs.
 6. **Step 8** — two-pass ("Path B") contig-level taxonomic screening: pass 1 against a
    targeted database, pass 2 against `k2_standard`, merged by a documented precedence rule
-   (`scripts/pipeline/apply_precedence.py`). Disposition reconciles to 734,281 contigs.
+   (`scripts/pipeline/apply_precedence.py`). The screened canonical set contains 627,970 contigs, including 1,581 virus-classified contigs.
 7. **Steps 10–14** — gene prediction, CD-HIT non-redundant gene set (988,084 genes),
    dbCAN3 CAZyme/CGC calling, eggNOG-mapper functional annotation, AMRFinderPlus.
 8. **Steps 15–21** — coverage, MetaBAT2 production binning (86 bins), CheckM2/GTDB-Tk,
@@ -75,8 +72,8 @@ K_svenhedini_gut_metagenome/
 ├── CITATION.cff                   # how to cite this repository
 ├── .gitignore                     # excludes large/binary/secret file types
 ├── .zenodo.json                   # Zenodo deposition metadata
-├── docs/                          # captions, method notes, audit reports, policies
-│   ├── figure_captions.md
+├── docs/                          # captions, methods, and audit reports
+│   ├── submission_figure_captions.md
 │   ├── reproducibility_notes.md   # paths needing local adaptation
 │   ├── large_files_not_included.md
 │   ├── environment_summary.md     # software stack (no conda YAML existed upstream)
@@ -89,12 +86,13 @@ K_svenhedini_gut_metagenome/
 ├── config/                        # software versions, command params, DB manifest
 ├── provenance/                    # provenance_master, disposition log, OR index/mapping
 ├── data/
-│   ├── figure_source_data/        # small TSVs behind Figures 1–7 and OR figures
-│   ├── online_resource_tables/    # OR table sources (xlsx + tsv)
+│   ├── figure_source_data/        # frozen TSVs used in figures and figure audits
+│   ├── online_resource_tables/    # historical table inputs and working copies
 │   └── small_summary_tables/      # frozen headline metrics
 ├── figures/
-│   ├── main_figures/              # Figures 1–7 (composites + panels; PDF/SVG/PNG)
-│   └── online_resource_figures/   # OR figures 3,4,5,6,9,10,11 + supplementary panels
+│   ├── main_figures/              # revised Figures 1–7 and historical panels
+│   ├── supplementary_figures/     # revised Supplementary Figures S1–S3
+│   └── online_resource_figures/   # historical exports and source panels
 └── online_resources/              # canonical Online Resources 1–13 + index + captions
 ```
 
@@ -121,47 +119,47 @@ record of what was run. To re-run on another system, adapt the paths as describe
 4. Verify with the mechanical checks in `scripts/audit/` (e.g. `step1d_mechanical_checks.sh`,
    the `figure_audit/b*.py` reconciliation scripts).
 
-## 5. How to reproduce figures and Online Resources
+## 5. Revised figures and Online Resources
 
-```bash
-# Main figures 1–7 and supplementary/OR figures (reads data/figure_source_data + provenance)
-cd scripts/figures && python3 render_final.py && python3 render_supp_final.py
+The December 2026 revision contains [13 Online Resources](online_resources/online_resource_index.md),
+including six companion files, and [ten submission figures](docs/submission_figure_captions.md).
+Use the [resource checksums](online_resources/online_resource_checksums.tsv) and
+[figure checksums](figures/submission_figure_checksums.tsv) to identify the files used for the revision.
 
-# Online Resource tables 1, 2, 7, 8, 12, 13
-python3 scripts/online_resources/build_task1.py        # OR1 database manifest + disposition
-python3 scripts/online_resources/build_task2.py        # OR2 software versions + commands
-python3 scripts/online_resources/build_kegg_table.py   # OR7 KEGG pathway statistics
-python3 scripts/online_resources/build_cazy_mapping.py # OR8 CAZy family–substrate mapping
-python3 scripts/online_resources/_build_or12_or13.py   # OR12 BGC + OR13 AMR
-python3 scripts/online_resources/_build_index.py        # OR index + old→new mapping
-```
+Current figure composites are in [main figures](figures/main_figures) and
+[supplementary figures](figures/supplementary_figures). The earlier panel exports under
+`figures/main_figures/panels/`, the older Online Resource exports under
+`figures/online_resource_figures/`, and the working tables under `data/online_resource_tables/`
+remain available for historical audit. Earlier BGC and AMR tables use different Online Resource
+numbering. The revised index is the entry point for the current files.
 
-Figure renderers read the frozen source tables in `data/figure_source_data/`, `provenance/`
-and `config/`. Values are read-only; no counts are recomputed.
+The production pipeline and its audit scripts document the original analysis.
+Earlier figure and resource builders in `scripts/figures/` and `scripts/online_resources/`
+reproduce earlier outputs and should be run in a separate workspace. They can overwrite
+files or recreate superseded Online Resource numbers.
 
 ---
 
 ## 6. Citation
 
 If you use this repository, please cite both the manuscript and this repository/Zenodo
-archive. See [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). The repository
-DOI (Zenodo) is **PENDING** and will be added on release.
+archive. See [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.21883713) is cited for historical
+reference. Use the GitHub index and checksums to identify the files accompanying the current revision.
 
 Sequencing data: NCBI BioProject **PRJNA1473557**, BioSample **SAMN60564656**
 (SRA run accession **PENDING**).
 
 ## 7. Contact
 
-- **Corresponding author(s):** *PENDING* — name, affiliation and email to be completed by the
-  authors before public release.
+- **Corresponding authors:** Yan Dong (dongyan_bio@126.com) and Jiajia Wang (wjchuzhou@163.com), School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China.
 - Repository/technical issues: please open a GitHub issue once the repository is public.
 
 ## 8. Pending items before public release
 
 - SRA run accession (SRR…) once the reads are released from NCBI hold.
-- Zenodo repository DOI.
-- Corresponding-author name, affiliation and email.
-- Collection-permit number and museum voucher/specimen accession for the beetles.
+- DOI for the revised archive.
+- Collection-permit number and museum voucher/specimen accession for the millipedes.
 
 ## 9. Licensing
 

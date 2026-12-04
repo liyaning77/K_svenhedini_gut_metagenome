@@ -1,5 +1,7 @@
 # v5.1 caption notes (audit/caption micro-fixes)
 
+> Historical report. For the December 2026 revision, see the [current index or captions](submission_figure_captions.md).
+
 These caption notes are the recommended manuscript text for the v5.1 audit fixes. Where noted they
 are also rendered directly onto the figure (composite caption or in-panel note). No figure values,
 denominators, thresholds, inclusion rules, or representative-CGC selections were changed to add them

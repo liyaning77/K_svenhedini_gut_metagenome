@@ -1,0 +1,104 @@
+100.00	22601809	0	R	1	root
+98.14	22181744	0	R1	131567	  cellular organisms
+97.69	22079630	0	D	2	    Bacteria
+63.83	14427538	0	P	1224	      Pseudomonadota
+25.33	5724173	0	D1	1783272	      Terrabacteria group
+22.78	5148361	0	P	201174	        Actinomycetota
+2.26	509794	0	P	1239	        Bacillota
+0.15	34131	0	D2	1798711	        Cyanobacteriota/Melainabacteria group
+0.15	34131	0	P	1117	          Cyanobacteriota
+0.06	13539	0	P	1297	        Deinococcota
+0.03	7474	0	P	544448	        Mycoplasmatota
+0.03	7170	0	P	200795	        Chloroflexota
+0.01	1656	0	P	3027942	        Thermomicrobiota
+0.01	1385	0	P	67819	        Armatimonadota
+0.00	660	0	P	1154676	        Vulcanimicrobiota
+5.13	1159860	0	D1	1783270	      FCB group
+5.11	1155397	0	D2	68336	        Bacteroidota/Chlorobiota group
+5.08	1148336	0	P	976	          Bacteroidota
+0.02	3449	0	P	1090	          Chlorobiota
+0.01	2382	0	P	1853220	          Rhodothermota
+0.00	842	0	P	1134404	          Ignavibacteriota
+0.00	386	0	P	1936987	          Balneolota
+0.02	4096	0	P	142182	        Gemmatimonadota
+0.00	241	0	P	65842	        Fibrobacterota
+0.00	125	0	P	456828	        Candidatus Cloacimonadota
+2.08	470336	0	D1	1783257	      PVC group
+1.13	256265	0	P	203682	        Planctomycetota
+0.93	209207	0	P	74201	        Verrucomicrobiota
+0.01	3102	0	P	204428	        Chlamydiota
+0.01	1463	0	P	134625	        Kiritimatiellota
+0.00	178	0	P	256845	        Lentisphaerota
+0.00	120	0	P	67812	        Candidatus Omnitrophota
+0.52	117198	0	P	200940	      Thermodesulfobacteriota
+0.38	86834	0	P	2818505	      Myxococcota
+0.10	21500	0	P	57723	      Acidobacteriota
+0.07	14710	0	P	29547	      Campylobacterota
+0.06	12801	0	P	203691	      Spirochaetota
+0.05	12410	0	P	3018035	      Bdellovibrionota
+0.04	8910	0	P	32066	      Fusobacteriota
+0.02	4232	0	P	74152	      Elusimicrobiota
+0.02	3596	0	P	508458	      Synergistota
+0.03	5932	0	P	40117	      Nitrospirota
+0.02	4005	0	P	200918	      Thermotogota
+0.01	1642	0	D1	2323	      Bacteria incertae sedis
+0.01	1642	0	D2	1783234	        Bacteria candidate phyla
+0.01	1190	0	P	95818	          Candidatus Saccharibacteria
+0.00	264	0	P	67810	          Candidatus Bipolaricaulota
+0.00	97	0	P	1383058	          Candidatus Fervidibacterota
+0.00	91	0	P	221235	          Candidatus Absconditabacteria
+0.01	1149	0	P	200930	      Deferribacterota
+0.01	1139	0	P	200783	      Aquificota
+0.00	377	0	P	1930617	      Calditrichota
+0.00	338	0	D1	1802340	      Nitrospinota/Tectimicrobiota group
+0.00	338	0	P	1293497	        Nitrospinota
+0.00	271	0	P	200938	      Chrysiogenota
+0.00	200	0	P	68297	      Dictyoglomota
+0.00	176	0	P	67818	      Atribacterota
+0.00	124	0	P	3002442	      Thermodesulfobiota
+0.00	80	0	P	3123113	      Thermosulfidibacterota
+0.00	48	0	D1	2498710	      Caldisericota/Cryosericota group
+0.00	48	0	P	67814	        Caldisericota
+0.00	42	0	P	2138240	      Coprothermobacterota
+0.30	67927	0	D	2157	    Archaea
+0.22	50214	0	P	28890	      Euryarchaeota
+0.08	17111	0	D1	1783275	      TACK group
+0.07	15946	0	P	651137	        Nitrososphaerota
+0.01	1154	0	P	28889	        Thermoproteota
+0.00	11	0	P	51967	        Candidatus Korarchaeota
+0.00	375	0	P	2283796	      Candidatus Thermoplasmatota
+0.00	172	0	D1	1935183	      Asgard group
+0.00	172	0	P	1655434	        Candidatus Lokiarchaeota
+0.00	53	0	D1	1783276	      DPANN group
+0.00	23	0	P	1462430	        Candidatus Nanohalarchaeota
+0.00	16	0	P	1801631	        Candidatus Micrarchaeota
+0.00	14	0	P	192989	        Nanoarchaeota
+0.15	34185	0	D	2759	    Eukaryota
+0.15	34153	0	D1	33154	      Opisthokonta
+0.15	34153	0	K	33208	        Metazoa
+0.15	34153	0	K1	6072	          Eumetazoa
+0.15	34153	0	K2	33213	            Bilateria
+0.15	34153	0	K3	33511	              Deuterostomia
+0.15	34153	34153	P	7711	                Chordata
+0.00	32	0	D1	2611352	      Discoba
+0.00	32	32	P	5752	        Heterolobosea
+1.86	420064	0	D	10239	  Viruses
+1.85	417637	0	D1	2731341	    Duplodnaviria
+1.85	417637	0	K	2731360	      Heunggongvirae
+1.85	417407	0	P	2731618	        Uroviricota
+0.00	230	0	P	2731361	        Peploviricota
+0.01	2044	0	D1	2732004	    Varidnaviria
+0.01	2044	0	K	2732005	      Bamfordvirae
+0.01	2020	0	P	2732007	        Nucleocytoviricota
+0.00	24	0	P	2732008	        Preplasmiviricota
+0.00	367	0	D1	2559587	    Riboviria
+0.00	196	0	K	2732396	      Orthornavirae
+0.00	92	92	P	2497569	        Negarnaviricota
+0.00	42	0	P	2732408	        Pisuviricota
+0.00	33	0	P	2732406	        Kitrinoviricota
+0.00	29	0	P	2732407	        Lenarviricota
+0.00	171	0	K	2732397	      Pararnavirae
+0.00	171	0	P	2732409	        Artverviricota
+0.00	16	0	D1	2731342	    Monodnaviria
+0.00	16	0	K	2732092	      Shotokuvirae
+0.00	16	0	P	2732415	        Cossaviricota

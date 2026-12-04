@@ -1,5 +1,7 @@
 # GitHub release package — readiness report
 
+> Historical report. For the December 2026 revision, see the [current index or captions](online_resources/online_resource_index.md).
+
 **Package:** `K_svenhedini_gut_metagenome/`
 **Study:** *Kronopolites svenhedini* gut-content metagenome (one pooled library, ten non-fasted adults)
 **BioProject:** PRJNA1473557 · **BioSample:** SAMN60564656 · **SRA run:** PENDING
