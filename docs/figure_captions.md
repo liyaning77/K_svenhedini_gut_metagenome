@@ -73,4 +73,4 @@ v5.1 pass.
 Panel C intentionally lists **only** provenance, binner, GTDB taxonomy, completeness, contamination
 and acceptance status for the 2 accepted post hoc MAGs. It carries **no** CAZyme/CGC/KEGG/pathway
 columns (no production-equivalent annotation was performed). Coverage and other quality-gate metrics
-remain in Supplementary Figure S9. See `FIGURE_REVIEWER_DEFENSE_NOTES.md` §3.
+are listed in [Online Resource 11](../online_resources/Online_Resource_11_exploratory_bin_quality_gates.pdf).

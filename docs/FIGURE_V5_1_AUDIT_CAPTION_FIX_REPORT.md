@@ -20,9 +20,9 @@ to Figure 5B (item 4). See §Confirmation.
 | 3 | Figure 4C excluded-substrate note | `Figure4_cazyme` caption; `CAPTIONS_V5_1.md` |
 | 4 | Figure 5 column-total reconciliation table | `fig5_column_total_reconciliation.tsv` (+ `scripts/reconcile_fig5_columns.py`) |
 | 5 | Figure 5 residual row (reconciles to Fig 4A) | `Fig5_abundance_vs_cazyme`, `Figure5_taxon_cazyme` |
-| 6 | Figure 5 redesign-ratification note | `FIGURE_REVIEWER_DEFENSE_NOTES.md` §2 |
-| 7 | Figure 7C intentional-restriction note | `FIGURE_REVIEWER_DEFENSE_NOTES.md` §3 |
-| 8 | Kraken2 unclassified discussion | `FIGURE_REVIEWER_DEFENSE_NOTES.md` §1 |
+| 6 | Figure 5 display rationale | §2 |
+| 7 | Figure 7C display scope | §2 |
+| 8 | Kraken2 classification coverage | §2 |
 | 9 | Updated source/output/checksum manifest | `SOURCE_OUTPUT_MANIFEST_V5_1.tsv` |
 | 10 | Confirmation of no source/threshold/rule changes | §Confirmation (below) |
 
@@ -73,30 +73,27 @@ significance is computed.* No enrichment ratios or statistical tests were comput
 > **canonical Figure 4A totals**, not from that table, so the reconciliation is exact and
 > self-consistent. Fixing the 2× auxiliary table is out of scope for this caption/audit pass.
 
-### Item 6 — Figure 5 redesign ratification
-Logged in `FIGURE_REVIEWER_DEFENSE_NOTES.md` §2: Figure 5 shows *taxon-level contributions to CAZyme
-class assignments* rather than taxon-by-substrate, because the latter would compound taxonomic and
-provisional-substrate uncertainty; the class-level heatmap is more defensible.
+### Item 6 — Figure 5 display rationale
 
-### Item 7 — Figure 7C intentional restriction
-Logged in `FIGURE_REVIEWER_DEFENSE_NOTES.md` §3. Figure 7C keeps only provenance, binner, GTDB
-taxonomy, completeness, contamination and acceptance status for the 2 post hoc MAGs. **No CAZyme/CGC/
-KEGG/pathway column was added** (no production-equivalent annotation). Coverage was **not** added (it
-adds clutter without changing the message and remains in Supplementary S9). Figure 7C is unchanged.
+Figure 5 shows taxon-level contributions to CAZyme class assignments. Substrate associations are provisional.
 
-### Item 8 — Kraken2 unclassified discussion
-`FIGURE_REVIEWER_DEFENSE_NOTES.md` §1 provides the prepared explanation for the 62.7% unclassified
-rate (non-model gut novelty; incomplete reference representation; residual non-bacterial/eukaryotic/
-dietary DNA; conservative exact-k-mer classification), and advises against over-interpreting the
-classified fraction as the complete community. No literature comparisons were invented.
+### Item 7 — Figure 7C display scope
+
+Figure 7C reports the provenance, binner, taxonomy, completeness, contamination and acceptance
+status of the two exploratory bins. Coverage and other quality-gate metrics are listed in
+[Online Resource 11](../online_resources/Online_Resource_11_exploratory_bin_quality_gates.pdf).
+
+### Item 8 — Kraken2 classification coverage
+
+Kraken2 classified 37.3% of host-depleted read pairs. The classified fraction describes the
+reference-based classification results for this library.
 
 ### Item 9 — CGC category documentation correction
 A repo-wide scan (`*.md`, `*.py`, `*.tsv`) for "CAZyme+STP" / "CAZyme+TF" **without TC** found **no
 mislabel** in current data or documentation. The authoritative categories
 (`figure_audit/cgc_exact_combination_counts.tsv`) are the four mutually exclusive combinations, all
 sharing the TC base: **CAZyme+TC** (1,194), **CAZyme+TC+STP** (121), **CAZyme+TC+TF** (33),
-**CAZyme+TC+TF+STP** (23). The correct form is recorded in `FIGURE_REVIEWER_DEFENSE_NOTES.md` §4 and
-here so it is unambiguous going forward.
+**CAZyme+TC+TF+STP** (23).
 
 ### Item — Final export (watermarks)
 PDF and SVG are the clean **final-candidate** vector deliverables and contain **no watermark** of any
@@ -147,8 +144,8 @@ Supplementary S3 only and no main-figure quantity.
 ## 5. Reproduce
 
 ```bash
-PY=/ifs1/User/liyaning/.conda/envs/bigscape/bin/python3
-cd /ifs1/User/liyaning/kuanfulong1/figures_v5_1_final_audit_caption_fix/scripts
+PY=$CONDA_ENVS_DIR/bigscape/bin/python3
+cd $PROJECT_ROOT/figures_v5_1_final_audit_caption_fix/scripts
 $PY reconstruct_missing_inputs.py   # restore the 4 deleted figures/data inputs into ../data
 $PY reconcile_fig5_columns.py       # Fig5B column-total reconciliation table (asserts exact closure)
 $PY render_v5_1.py                  # 20 panels + 7 composites (clean pdf+svg + png review copy)
@@ -162,7 +159,6 @@ $PY build_manifest_v5_1.py          # SOURCE_OUTPUT_MANIFEST_V5_1.tsv + data-int
 - `SOURCE_OUTPUT_MANIFEST_V5_1.tsv` — output checksums + data-integrity proof (17/17 original identical)
 - `fig5_column_total_reconciliation.tsv` — Figure 5B → Figure 4A reconciliation (exact)
 - `CAPTIONS_V5_1.md` — caption notes (items 1–3, 5, 7)
-- `FIGURE_REVIEWER_DEFENSE_NOTES.md` — Kraken2 defense + Fig 5 / Fig 7C ratification + CGC categories
 - `FIGURE_V5_1_AUDIT_CAPTION_FIX_REPORT.md` — this file
 - `scripts/figlib_v5_1.py`, `render_v5_1.py`, `render_supp_v5_1.py`, `build_manifest_v5_1.py`,
   `reconcile_fig5_columns.py`, `reconstruct_missing_inputs.py`

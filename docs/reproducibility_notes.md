@@ -27,6 +27,12 @@ The exact software versions and verbatim commands are in
 accessions/versions and build commands are in `config/database_manifest.tsv` (and Online
 Resource 1).
 
+The current Online Resource workbooks use portable prefixes. `$PROJECT_ROOT` denotes the project
+working directory, `$SOFTWARE_ROOT` the shared tool installations, `$DATABASE_ROOT` the reference
+database directory, `$CONDA_ENVS_DIR` the directory containing Conda environments, and
+`$DBCAN_DB_DIR` the dbCAN database directory.
+Substitute paths from your environment when adapting the recorded commands.
+
 ## Known non-recoverable metadata (do not back-fill)
 
 Carried over from the upstream deliverable report; these were searched for and not found in the
