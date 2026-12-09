@@ -7,7 +7,7 @@ are **not** committed here. Each entry states where the data is (or should be) a
 
 | Item | Approx. scale | Where to obtain |
 |------|---------------|-----------------|
-| Raw FASTQ (vendor) | ~64.6 M read pairs | **NCBI SRA** — BioProject **PRJNA1473557**, BioSample **SAMN60564656** (SRA run accession **PENDING**) |
+| Raw FASTQ (vendor) | ~64.6 M read pairs | **NCBI SRA** — BioProject **PRJNA1473557**, BioSample **SAMN60564656** (SRA run accession **SRR38947159**) |
 | Clean / host-depleted FASTQ | ~60.5 M read pairs | Regenerate from raw reads with `scripts/pipeline/prod_step3_human_phix.sh` and `prod_step5_host_depletion.sh` |
 
 ## Alignments and binary intermediates

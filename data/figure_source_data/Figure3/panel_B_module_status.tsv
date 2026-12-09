@@ -1,10 +1,10 @@
 panel	focus_area	status	n_modules	denominator_modules	percent	counting_note
-B	cellulose_monomer_proxy	complete	6	6	100.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
-B	cellulose_monomer_proxy	partial	0	6	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
-B	cellulose_monomer_proxy	undetected	0	6	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
-B	hemicellulose_monomer_proxy	complete	3	5	60.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
-B	hemicellulose_monomer_proxy	partial	2	5	40.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
-B	hemicellulose_monomer_proxy	undetected	0	5	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
+B	Hexose-monomer-utilisation proxy group	complete	6	6	100.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
+B	Hexose-monomer-utilisation proxy group	partial	0	6	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
+B	Hexose-monomer-utilisation proxy group	undetected	0	6	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
+B	Pentose-/hexose-monomer-utilisation proxy group	complete	3	5	60.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
+B	Pentose-/hexose-monomer-utilisation proxy group	partial	2	5	40.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
+B	Pentose-/hexose-monomer-utilisation proxy group	undetected	0	5	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
 B	pectin_uronate	complete	4	6	66.666667	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
 B	pectin_uronate	partial	2	6	33.333333	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive
 B	pectin_uronate	undetected	0	6	0.000000	shared proxy modules are counted once within each assigned focus area; areas are not mutually exclusive

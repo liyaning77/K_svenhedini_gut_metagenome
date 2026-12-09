@@ -628,15 +628,15 @@ L 452.976378 527.244094
     <g id="ytick_18">
      <g id="line2d_52"/>
      <g id="text_54">
-      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(84.03002 553.926909)">Cellulose-associated</text>
-      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(80.93377 562.633941)">monomer metabolism</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(94.264395 553.926909)">Hexose-monomer</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(102.705801 562.633941)">utilisation proxy</text>
      </g>
     </g>
     <g id="ytick_19">
      <g id="line2d_53"/>
      <g id="text_55">
-      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(67.14002 571.660763)">Hemicellulose-associated</text>
-      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(80.93377 580.367794)">monomer metabolism</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(61.350333 571.660763)">Pentose-/hexose-monomer</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(102.705801 580.367794)">utilisation proxy</text>
      </g>
     </g>
     <g id="ytick_20">

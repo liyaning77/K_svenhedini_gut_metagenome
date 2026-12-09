@@ -34,6 +34,9 @@ FOCUS_STATUS = DATA / "Figure3" / "panel_B_module_status.tsv"
 FOCUS_ROWS = DATA / "Figure3" / "panel_B_module_rows.tsv"
 ENZYME_AUDIT = DATA / "Figure3" / "module_status_crosscheck.tsv"
 
+HEXOSE_PROXY = "Hexose-monomer-utilisation proxy group"
+PENTOSE_HEXOSE_PROXY = "Pentose-/hexose-monomer-utilisation proxy group"
+
 DENOMINATOR = 988_084
 EGGNOG_ANNOTATED = 773_034
 
@@ -194,8 +197,8 @@ def load_and_validate():
             if candidate["focus_area"] == row["focus_area"]
         )
     expected_focus = {
-        "cellulose_monomer_proxy": {"complete": 6, "partial": 0, "undetected": 0},
-        "hemicellulose_monomer_proxy": {"complete": 3, "partial": 2, "undetected": 0},
+        HEXOSE_PROXY: {"complete": 6, "partial": 0, "undetected": 0},
+        PENTOSE_HEXOSE_PROXY: {"complete": 3, "partial": 2, "undetected": 0},
         "pectin_uronate": {"complete": 4, "partial": 2, "undetected": 0},
         "aromatic_transformation": {"complete": 8, "partial": 13, "undetected": 2},
         "fermentation_acetate": {"complete": 5, "partial": 0, "undetected": 0},
@@ -214,17 +217,21 @@ def load_and_validate():
     for focus, expected in expected_focus.items():
         assert detail_aggregate[focus] == {key: value for key, value in expected.items() if value}
 
-    module_lookup = {row["module"]: row["status"] for row in modules}
-    assert all(module_lookup[row["module"]] == row["status"] for row in detail_rows)
-    audit_lookup = {row["module"]: row["status"] for row in read_tsv(ENZYME_AUDIT)}
+    module_lookup = {row["module"]: row for row in modules}
+    assert all(module_lookup[row["module"]]["status"] == row["status"] for row in detail_rows)
+    audit_rows = read_tsv(ENZYME_AUDIT)
+    for row in audit_rows:
+        final_row = module_lookup[row["module"]]
+        assert all(row[field] == final_row[field] for field in ("status", "satisfied", "required"))
+    audit_lookup = {row["module"]: row["status"] for row in audit_rows}
     audited_detail = [row for row in detail_rows if row["module"] in audit_lookup]
     assert len(audited_detail) == 36
     assert all(audit_lookup[row["module"]] == row["status"] for row in audited_detail)
 
     module_rows = [
         ("All Modules", *(global_status[state] for state in ("complete", "partial", "undetected"))),
-        ("Cellulose-associated monomer metabolism", 6, 0, 0),
-        ("Hemicellulose-associated monomer metabolism", 3, 2, 0),
+        (HEXOSE_PROXY, 6, 0, 0),
+        (PENTOSE_HEXOSE_PROXY, 3, 2, 0),
         ("Pectin/uronate", 4, 2, 0),
         ("Aromatic transformation", 8, 13, 2),
         ("Acetate/acetyl-CoA-related group", 5, 0, 0),
@@ -318,8 +325,8 @@ def draw_panel_b(fig, ax, rows) -> None:
 
 def draw_panel_c(fig, ax, rows) -> None:
     wrapped_names = {
-        "Cellulose-associated monomer metabolism": "Cellulose-associated\nmonomer metabolism",
-        "Hemicellulose-associated monomer metabolism": "Hemicellulose-associated\nmonomer metabolism",
+        HEXOSE_PROXY: "Hexose-monomer\nutilisation proxy",
+        PENTOSE_HEXOSE_PROXY: "Pentose-/hexose-monomer\nutilisation proxy",
     }
     names = [wrapped_names.get(row[0], row[0]) for row in rows]
     y = list(range(len(rows)))

@@ -1,54 +1,60 @@
-module	status
-M00001	complete
-M00002	complete
-M00004	complete
-M00006	complete
-M00007	complete
-M00008	complete
-M00009	complete
-M00010	complete
-M00011	complete
-M00014	partial
-M00039	partial
-M00061	complete
-M00081	complete
-M00307	complete
-M00308	partial
-M00309	partial
-M00356	partial
-M00357	partial
-M00377	complete
-M00418	partial
-M00419	partial
-M00422	complete
-M00534	undetected
-M00537	partial
-M00538	partial
-M00539	partial
-M00540	partial
-M00541	partial
-M00543	partial
-M00544	partial
-M00545	complete
-M00547	undetected
-M00548	complete
-M00551	partial
-M00552	complete
-M00563	partial
-M00567	partial
-M00568	complete
-M00569	complete
-M00579	complete
-M00617	complete
-M00618	complete
-M00623	complete
-M00624	partial
-M00630	partial
-M00631	complete
-M00632	complete
-M00633	partial
-M00636	partial
-M00637	complete
-M00638	complete
-M00878	complete
-M00915	partial
+module	status	satisfied	required
+M00001	complete	9	9
+M00002	complete	5	5
+M00004	complete	6	6
+M00006	complete	2	2
+M00007	complete	4	4
+M00008	complete	4	4
+M00009	complete	8	8
+M00010	complete	3	3
+M00011	complete	5	5
+M00014	partial	5	9
+M00039	partial	4	10
+M00061	complete	5	5
+M00081	complete	3	3
+M00307	complete	1	1
+M00308	partial	4	5
+M00309	partial	1	3
+M00356	partial	2	3
+M00357	partial	4	5
+M00377	complete	7	7
+M00418	partial	3	6
+M00419	partial	1	3
+M00422	complete	2	2
+M00534	undetected	0	6
+M00537	partial	2	3
+M00538	partial	2	3
+M00539	partial	2	5
+M00540	partial	4	5
+M00541	partial	2	4
+M00543	partial	1	4
+M00544	partial	2	3
+M00545	complete	6	6
+M00547	undetected	0	2
+M00548	complete	1	1
+M00551	partial	1	2
+M00552	complete	5	5
+M00563	partial	3	4
+M00567	partial	5	8
+M00568	complete	4	4
+M00569	complete	5	5
+M00574	undetected	0	4
+M00579	complete	2	2
+M00611	partial	1	2
+M00613	partial	1	2
+M00614	partial	1	2
+M00617	undetected	0	1
+M00618	complete	2	2
+M00623	complete	3	3
+M00624	partial	1	2
+M00630	partial	1	4
+M00631	complete	5	5
+M00632	complete	4	4
+M00633	partial	1	4
+M00636	partial	2	3
+M00637	complete	1	1
+M00638	complete	1	1
+M00810	undetected	0	4
+M00853	undetected	0	4
+M00878	complete	7	7
+M00915	partial	1	3

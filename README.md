@@ -20,7 +20,7 @@ intermediate files, or third-party reference databases (see
 | Sequencing | Illumina paired-end shotgun metagenomics (150 bp) |
 | BioProject | **PRJNA1473557** |
 | BioSample | **SAMN60564656** |
-| SRA run accession | **PENDING** — to be added on public release (see §8) |
+| SRA run accession | **SRR38947159** |
 | Pipeline SOP | v19.1 (production), with a v19.2 post-hoc exploratory MAG-refinement branch |
 
 Headline frozen metrics (from `data/small_summary_tables/final_metrics.tsv`):
@@ -150,7 +150,7 @@ The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.21883713) is cited f
 reference. Use the GitHub index and checksums to identify the files accompanying the current revision.
 
 Sequencing data: NCBI BioProject **PRJNA1473557**, BioSample **SAMN60564656**
-(SRA run accession **PENDING**).
+(SRA run accession **SRR38947159**).
 
 ## 7. Contact
 
@@ -159,7 +159,6 @@ Sequencing data: NCBI BioProject **PRJNA1473557**, BioSample **SAMN60564656**
 
 ## 8. Pending items before public release
 
-- SRA run accession (SRR…) once the reads are released from NCBI hold.
 - DOI for the revised archive.
 - Collection-permit number and museum voucher/specimen accession for the millipedes.
 
