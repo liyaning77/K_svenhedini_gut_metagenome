@@ -41,12 +41,11 @@ These are public databases owned by third parties; they retain their original li
 | AMRFinderPlus DB | 2026-03-24.1 | https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/ |
 | Targeted host/eukaryote/plant libraries (fungi, protozoa, plant, arthropoda, host, human, PhiX) | see manifest | NCBI Assembly / RefSeq (accessions/MD5s in manifest and `ref/k2_targeted_src/`) |
 
-## Recommended deposition for large derived products
+## Archive for large derived products
 
-If reviewers or readers need the large derived products (assembly, gene catalogue, MAG FASTAs,
-full annotation tables), deposit them at **Zenodo**, **Figshare** or **OSF** and link the DOI
-from the README. The MAG nucleotide FASTAs may also be submitted to NCBI under the same
-BioProject.
+The complete gene catalogue, screened canonical contigs, three production-bin FASTA files,
+cluster mapping, and complete eggNOG-mapper annotation table are available in
+`Gene_Catalogue_and_Genomes.rar`. [Zenodo dataset DOI 10.5281/zenodo.24819133](https://doi.org/10.5281/zenodo.24819133).
 
 ## Conda / mamba environment directories
 

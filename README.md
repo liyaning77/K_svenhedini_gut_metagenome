@@ -144,22 +144,31 @@ files or recreate superseded Online Resource numbers.
 
 ## 6. Citation
 
-If you use this repository, please cite both the manuscript and this repository/Zenodo
-archive. See [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
-The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.21883713) is cited for historical
-reference. Use the GitHub index and checksums to identify the files accompanying the current revision.
+If you use these resources, please cite the manuscript and the repository or dataset
+you used. See [`CITATION.cff`](CITATION.cff) for the repository citation.
 
-Sequencing data: NCBI BioProject **PRJNA1473557**, BioSample **SAMN60564656**
-(SRA run accession **SRR38947159**).
+**Data availability.** Raw reads are deposited in the NCBI Sequence Read Archive under
+BioProject **PRJNA1473557**, BioSample **SAMN60564656**, and SRA run **SRR38947159**.
+The complete gene catalogue and genome sequence data are archived as
+`Gene_Catalogue_and_Genomes.rar`. The archive includes the representative nucleotide and
+protein catalogues, CD-HIT cluster mapping, complete eggNOG-mapper annotations, screened
+canonical contigs, and FASTA files for the three production bins.
+[Zenodo dataset DOI 10.5281/zenodo.24819133](https://doi.org/10.5281/zenodo.24819133).
+
+**Code availability.** The reproducibility repository includes analysis scripts, environment
+specifications, database provenance records, checksums, figure source data, and Online
+Resources 1–13. [GitHub repository](https://github.com/liyaning77/K_svenhedini_gut_metagenome).
+
+The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.21883713) is retained for
+historical reference.
 
 ## 7. Contact
 
 - **Corresponding authors:** Yan Dong (dongyan_bio@126.com) and Jiajia Wang (wjchuzhou@163.com), School of Modern Agriculture and Food Engineering, Chuzhou University, Chuzhou, Anhui, China.
-- Repository/technical issues: please open a GitHub issue once the repository is public.
+- For repository or technical issues, please open a GitHub issue.
 
-## 8. Pending items before public release
+## 8. Pending documentation
 
-- DOI for the revised archive.
 - Collection-permit number and museum voucher/specimen accession for the millipedes.
 
 ## 9. Licensing
